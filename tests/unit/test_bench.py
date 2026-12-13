@@ -74,3 +74,32 @@ def test_committed_experiments_load(name: str) -> None:
     exp = Experiment.load(ROOT / "experiments" / f"{name}.toml")
     assert exp.name == name
     assert set(exp.systems) <= set(SYSTEMS)
+
+
+def test_projection_counts_the_matrix_and_reduces_in_order() -> None:
+    from bench.project import Pilot, plan, project  # noqa: PLC0415
+
+    pilots = [
+        Pilot("warm_latency", "cpython", 7.0, 0.3, 8, "p"),  # 1 s per launch, 7 launches
+        Pilot("cold_latency", "cpython", 30.0, 1.0, 8, "p"),
+        Pilot("wrapper_control", "cpython", 28.0, 1.0, 8, "p"),
+    ]
+    builds = {("cpython", "trigram"): 100.0}
+    hours = project(pilots, builds, {("cpython", "trigram"): 360.0})["hours"]
+    assert hours["warm_latency"] == pytest.approx(7.0 * 240 * 3 / 3600)
+    assert hours["cold_latency"] == pytest.approx(30.0 * 40 * 3 / 3600)
+    assert hours["wrapper_control"] == pytest.approx(28.0 * 24 / 3600)
+    assert hours["builds"] == pytest.approx(300 / 3600)
+    assert hours["gates"] == pytest.approx(0.1)
+    base = sum(v for k, v in hours.items() if k != "reruns")
+    assert hours["reruns"] == pytest.approx(0.15 * base)
+
+    small = plan(pilots, builds, {})
+    assert small["verdict"] == "full matrix"
+    assert [s["applied"] for s in small["steps"]] == ["none"]
+
+    heavy = [Pilot("warm_latency", "cpython", 140.0, 20.0, 8, "p"), *pilots[1:]]
+    big = plan(heavy, builds, {})
+    applied = [s["applied"] for s in big["steps"]]
+    assert applied[:2] == ["none", "warm samples per block from 5 to 3"]
+    assert big["steps"][1]["hours"]["warm_latency"] == pytest.approx(140.0 / 7 * 5 * 240 * 3 / 3600)
