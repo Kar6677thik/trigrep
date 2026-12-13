@@ -56,7 +56,7 @@ def host_load() -> dict[str, Any]:
     """
     if sys.platform == "win32":
         return {}
-    busy = []
+    busy: list[dict[str, Any]] = []
     for line in _cmd("ps", "-eo", "pcpu=,comm=", "--sort=-pcpu").splitlines():
         pcpu, _, comm = line.strip().partition(" ")
         try:
