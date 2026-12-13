@@ -10,6 +10,7 @@ from __future__ import annotations
 import os
 import sys
 import threading
+import time
 from pathlib import Path
 
 SAMPLE_INTERVAL_S = 0.1
@@ -42,19 +43,29 @@ def _pss_kb(pid: int) -> int:
     return 0
 
 
-def tree_pss_kb(root: int) -> int:
-    """Summed PSS (kB) of ``root`` and every descendant right now."""
-    total = 0
+def tree_pss(root: int) -> dict[int, int]:
+    """PSS (kB) of ``root`` and of every descendant right now, by pid."""
+    out: dict[int, int] = {}
     stack = [root]
-    seen: set[int] = set()
     while stack:
         pid = stack.pop()
-        if pid in seen:
+        if pid in out:
             continue
-        seen.add(pid)
-        total += _pss_kb(pid)
+        out[pid] = _pss_kb(pid)
         stack.extend(_children(pid))
-    return total
+    return out
+
+
+def tree_pss_kb(root: int) -> int:
+    """Summed PSS (kB) of ``root`` and every descendant right now."""
+    return sum(tree_pss(root).values())
+
+
+def _comm(pid: int) -> str:
+    try:
+        return Path(f"/proc/{pid}/comm").read_text().strip()
+    except OSError:
+        return "?"
 
 
 class TreeMemorySampler:
@@ -67,13 +78,26 @@ class TreeMemorySampler:
         self._thread = threading.Thread(target=self._loop, daemon=True)
         self.peak_kb: int | None = None if not sys.platform.startswith("linux") else 0
         self.samples = 0
+        self.peak_at_s: float | None = None
+        self.peak_breakdown: list[dict[str, object]] = []
+        self.trace: list[tuple[float, int]] = []  # one point per second, for diagnostics
+        self._t0 = time.monotonic()
 
     def _loop(self) -> None:
         while not self._stop.is_set():
-            value = tree_pss_kb(self._root)
+            by_pid = tree_pss(self._root)
+            value = sum(by_pid.values())
+            now = time.monotonic() - self._t0
             self.samples += 1
+            if not self.trace or now - self.trace[-1][0] >= 1.0:
+                self.trace.append((round(now, 1), value))
             if self.peak_kb is not None and value > self.peak_kb:
                 self.peak_kb = value
+                self.peak_at_s = now
+                self.peak_breakdown = [
+                    {"pid": pid, "comm": _comm(pid), "pss_kb": kb, "root": pid == self._root}
+                    for pid, kb in sorted(by_pid.items(), key=lambda kv: -kv[1])
+                ]
             self._stop.wait(self._interval)
 
     def __enter__(self) -> TreeMemorySampler:
