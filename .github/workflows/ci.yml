@@ -68,7 +68,7 @@ jobs:
           uv run python scripts/gate.py --corpus cpython --index indexes/cpython
           --backend sparse --expect ci-seals/cpython-sparse.json --host-label github-ci
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: gate-cpython
           path: results/gate/
