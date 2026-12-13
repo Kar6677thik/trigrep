@@ -7,7 +7,7 @@ is above the budget, the reductions of SPEC 6.10 are applied in order until it
 fits, and every one applied is listed.
 
     python bench/project.py --pilot results/warm_latency/<dir> ... \\
-        --build cpython:trigram:60 --gate cpython:trigram:300 --host-label kaggle-cpu
+        --build kaggle/cpython/trigram:60 --gate vm/cpython/trigram:300 --host-label kaggle-cpu
 """
 
 from __future__ import annotations
@@ -69,27 +69,28 @@ def load_pilot(path: Path) -> Pilot:
     )
 
 
-def _triples(values: list[str]) -> dict[tuple[str, str], float]:
+def _labelled(values: list[str]) -> dict[str, float]:
+    """``label:seconds`` pairs; a label names host, corpus and backend (kaggle/cpython/sparse)."""
     out = {}
     for v in values:
-        corpus, backend, seconds = v.split(":")
-        out[(corpus, backend)] = float(seconds)
+        label, seconds = v.rsplit(":", 1)
+        out[label] = float(seconds)
     return out
 
 
 def project(
     pilots: list[Pilot],
-    builds: dict[tuple[str, str], float],
-    gates: dict[tuple[str, str], float],
+    builds: dict[str, float],
+    gates: dict[str, float],
     *,
     warm_samples: int = WARM_SAMPLES,
     cold_corpora: tuple[str, ...] = ("cpython", "kubernetes"),
-    build_reps: dict[tuple[str, str], int] | None = None,
+    build_reps: dict[str, int] | None = None,
     controls: tuple[str, ...] = ("C1", "C2", "C3", "C4"),
 ) -> dict[str, Any]:
     """Hours per item of SPEC 6.10 under one set of reductions."""
     by: dict[tuple[str, str], Pilot] = {(p.experiment, p.corpus): p for p in pilots}
-    corpora = sorted({c for c, _ in builds})
+    corpora = sorted({p.corpus for p in pilots})
     items: dict[str, float] = defaultdict(float)
     notes: list[str] = []
     for corpus in corpora:
@@ -131,9 +132,7 @@ def project(
     return {"hours": hours, "H": sum(hours.values()), "notes": notes}
 
 
-def plan(
-    pilots: list[Pilot], builds: dict[tuple[str, str], float], gates: dict[tuple[str, str], float]
-) -> dict[str, Any]:
+def plan(pilots: list[Pilot], builds: dict[str, float], gates: dict[str, float]) -> dict[str, Any]:
     """Apply the reductions of SPEC 6.10 in order until H fits the budget."""
     steps: list[dict[str, Any]] = []
     kwargs: dict[str, Any] = {}
@@ -174,14 +173,14 @@ def main() -> int:
     parser.add_argument("--host-label", required=True)
     args = parser.parse_args()
     pilots = [load_pilot(p) for p in args.pilot]
-    builds, gates = _triples(args.build), _triples(args.gate)
+    builds, gates = _labelled(args.build), _labelled(args.gate)
     result = plan(pilots, builds, gates)
     out = ROOT / "results" / "host_time" / f"{utc_stamp()}-{args.host_label}"
     out.mkdir(parents=True)
     record = {
         "pilots": [p.__dict__ for p in pilots],
-        "builds_s": {f"{c}:{b}": s for (c, b), s in builds.items()},
-        "gates_s": {f"{c}:{b}": s for (c, b), s in gates.items()},
+        "builds_s": builds,
+        "gates_s": gates,
         "sources": args.source,
         **result,
     }

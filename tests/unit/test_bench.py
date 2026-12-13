@@ -84,8 +84,8 @@ def test_projection_counts_the_matrix_and_reduces_in_order() -> None:
         Pilot("cold_latency", "cpython", 30.0, 1.0, 8, "p"),
         Pilot("wrapper_control", "cpython", 28.0, 1.0, 8, "p"),
     ]
-    builds = {("cpython", "trigram"): 100.0}
-    hours = project(pilots, builds, {("cpython", "trigram"): 360.0})["hours"]
+    builds = {"host/cpython/trigram": 100.0}
+    hours = project(pilots, builds, {"host/cpython/trigram": 360.0})["hours"]
     assert hours["warm_latency"] == pytest.approx(7.0 * 240 * 3 / 3600)
     assert hours["cold_latency"] == pytest.approx(30.0 * 40 * 3 / 3600)
     assert hours["wrapper_control"] == pytest.approx(28.0 * 24 / 3600)
