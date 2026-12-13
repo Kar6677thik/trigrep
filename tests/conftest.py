@@ -19,11 +19,11 @@ from trigrep.bootstrap import build_use_case, checked_engine, search_use_case
 from trigrep.domain.grams.trigram import TrigramScheme
 from trigrep.settings import Settings
 
-settings.register_profile(
-    "ci", max_examples=300, derandomize=True, suppress_health_check=[HealthCheck.too_slow]
-)
-settings.register_profile("thorough", max_examples=5000)
-settings.register_profile("dev", max_examples=100)
+# Differential examples spawn ripgrep, whose run time is not a correctness signal.
+_COMMON = {"deadline": None, "suppress_health_check": [HealthCheck.too_slow]}
+settings.register_profile("ci", max_examples=300, derandomize=True, **_COMMON)  # type: ignore[arg-type]
+settings.register_profile("thorough", max_examples=5000, **_COMMON)  # type: ignore[arg-type]
+settings.register_profile("dev", max_examples=100, **_COMMON)  # type: ignore[arg-type]
 settings.load_profile(os.environ.get("HYPOTHESIS_PROFILE", "ci"))
 
 

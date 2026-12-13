@@ -88,7 +88,6 @@ def test_absent_literal_is_validated_not_scanned(
     ("pattern", "flags"),
     [
         ("a(b", []),  # invalid regex: ripgrep's own error, exit 2
-        ("foo|bar", []),  # regex: scanned until the planner lands
         ("foo", ["-c"]),
         ("foo", ["-l"]),
         ("foo", ["-w"]),
