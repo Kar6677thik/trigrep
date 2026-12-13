@@ -1,0 +1,1 @@
+python scripts/gate.py --corpus cpython --index indexes/cpython --backend sparse --expect kaggle-seals/cpython-sparse.json --host-label kaggle-cpu

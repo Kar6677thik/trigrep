@@ -1,0 +1,1 @@
+python scripts/gate.py --corpus cpython --index indexes/cpython --backend trigram --expect kaggle-seals/cpython-trigram.json --host-label kaggle-cpu

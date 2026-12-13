@@ -1,0 +1,1 @@
+{"backend":"trigram","backend_params":{"key":"be24","len":3},"built_utc":"2026-12-13T14:41:46Z","commit":"f28b4c9efbca5c5c0af716d9f2d5702667ee8a45","format_version":1,"manifest_digest":"88284915bc51e5fc1971efcdcae9f088a19ea09349165222548b5bb5a681cfae","seal":"cceef70fb690cf095250fc894b9bf9749d399eedcd53427a8f8e5a4d976a210e","trigrep_version":"0.1.0"}
