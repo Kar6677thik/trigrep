@@ -1,0 +1,132 @@
+# Trigrep design
+
+The full specification is `docs/SPEC.md` (revision 3). This document is the
+working design for the current milestone, as `AGENTS.md` §4 requires, and
+points into the spec instead of repeating it.
+
+Current milestone: **M1, reference and bounded trigram build**
+(`docs/roadmap.md`).
+
+## Requirements
+
+Functional (M1):
+
+- `trigrep index` exports the tracked text files of one commit into a
+  read-only tree, builds a trigram index over it, and writes a seal record
+  outside the index directory.
+- `trigrep verify --expect FILE` performs the trusted verification of spec
+  §4.7; bare `verify` is diagnostic only.
+- `trigrep search` prints exactly what the pinned ripgrep prints for the same
+  pattern and flags on the same tree. In M1 only `-F` without `-i` is
+  planned; everything else accepted by the flag matrix runs the reference
+  scan.
+
+Non-functional, with numbers:
+
+| Requirement | Target | Where it is checked |
+| --- | --- | --- |
+| Soundness `T(p) ⊆ C(p)` | 0 missed files | differential tests (M1: fixed strings on `corpus-mini`); full gate in M2 |
+| Output | byte-identical to ripgrep 16.0.0 (executable SHA-256 pinned) | `tests/differential/`, `tests/e2e/` |
+| Build memory | peak summed PSS of the build's process tree ≤ 2,097,152 kB on Kubernetes with 3 workers | `scripts/measure_build.py`, `results/build_cost/` |
+| Runtime dependencies | none | `pyproject.toml` |
+| Coverage | ≥ 85% on `domain/` and `application/` | CI |
+| Platforms | Linux and Windows, same manifest digest | CI matrix |
+
+## API contracts
+
+CLI (spec §3.7):
+
+```
+trigrep index  --repo PATH --commit REV --out DIR --backend trigram --seal-out FILE [--workers N] [--force]
+trigrep search --index DIR [--backend B] [-F] [scan-only flags] [-e] PATTERN
+trigrep verify --index DIR --backend B [--expect FILE]
+```
+
+Exit codes follow ripgrep: 0 match, 1 no match, 2 error (usage, corrupt or
+stale index, failed trust check, wrong ripgrep binary, or ripgrep's own
+error, passed through).
+
+On-disk format: ADR-0004. Seal record: ADR-0002.
+
+## Data flow
+
+```mermaid
+flowchart LR
+  subgraph build["trigrep index"]
+    G[git ls-tree / cat-file --batch] --> PD[path domain + content checks]
+    PD -->|text files| T[tree/ read-only]
+    PD --> FT[files.bin, paths.bin, snapshot.json]
+    T --> B[batches of descriptors] --> W[workers: chunked trigram extraction]
+    W --> R[sorted runs] --> M[k-way merge] --> IX[lookup.bin, postings.bin, meta.json]
+    IX --> S[seal record outside the directory]
+  end
+  subgraph query["trigrep search"]
+    Q[pattern + flags] --> P{plannable?}
+    P -->|no| SCAN[rg reference scan over tree/]
+    P -->|yes| L[lookup + intersect] --> C{candidates}
+    C -->|none| V0[rg on empty stdin: validate pattern]
+    C -->|too many| SCAN
+    C -->|some| V[rg --in0 over candidate paths]
+  end
+  S -. trusted verify .-> query
+```
+
+## Failure modes
+
+| Failure | Behaviour |
+| --- | --- |
+| `rg` at the configured path is not the pinned binary | exit 2 before anything runs (`EnginePinError`) |
+| Index damaged on disk | structural checks on open and on every list read; exit 2 `corrupt index` |
+| Index or tree altered and resealed | detected only by `verify --expect` against the external record; a single search cannot detect it (documented) |
+| Candidate file changed since the build | size or `mtime_ns` differs from `files.bin`; exit 2 `stale index` |
+| Index from another format version or parameters | exit 2 with a message to rebuild |
+| Pattern that ripgrep rejects | ripgrep's own error and exit 2, also when the index finds no candidates |
+| ripgrep hangs | subprocess timeout `TRIGREP_VERIFY_TIMEOUT_S` (default 60 s), exit 2 |
+| Huge file or single huge line | chunked with carry-over and mid-file spill; no size limit |
+| Build interrupted | `snapshot.json` and `<backend>/meta.json` are written last, so a partial export or backend is never read as complete: search and verify refuse it. Rebuild a partial backend with `--force`, and a partial export into a fresh directory |
+
+## Capacity estimates
+
+The planning bounds are in spec §4.4: trigram postings ≤ text bytes. The
+measured M1 numbers are below. They come from the **instabox VM** (AMD EPYC,
+4 vCPU, 8 GiB, Debian 13), which is not the benchmark host of spec §6.1. They
+size the work; they are not benchmark results.
+
+| Measure (instabox VM, 3 workers) | CPython v3.14.0 | Kubernetes v1.34.0 |
+| --- | --- | --- |
+| manifest files / text bytes | 5,054 / 103,762,264 | 27,022 / 236,191,938 |
+| excluded (binary, not UTF-8, symlink) | 143, 19, 4 | 568, 2, 5 |
+| build wall time (export + index) | 14.4 s (0.9 + 13.5) | 41.7 s (3.8 + 38.0) |
+| peak summed PSS of the build tree | 481,933 kB | 727,908 kB (gate 2,097,152 kB: pass) |
+| keys / postings | 280,471 / 8,810,521 | 312,308 / 26,099,369 |
+| lookup.bin + postings.bin, share of text bytes | 6.5% + 9.3% | 3.2% + 11.9% |
+| runs / merge passes / temporary run bytes | 14 / 1 / 105.7 MB | 44 / 1 / 313.2 MB |
+| trusted verification | 1.6 s | 4.4 s |
+
+Capacity pilot (`results/capacity_pilot/`), checked against the builds above:
+
+- Postings, stratified projection (largest 20 files counted once, seeded 2%
+  sample scaled to the remaining bytes): 10.37 M for CPython (measured 8.81 M,
+  +18%) and 21.70 M for Kubernetes (measured 26.10 M, -17%). The first
+  estimator, byte-scaling the whole subset, gave 1.81 M and 3.89 M, 4.9 and 6.7
+  times too low, because the largest files have few distinct trigrams per
+  byte. It is kept in the record as `byte_scaled_*`.
+- Time projections are not reliable from this pilot: stratified gives 28 s and
+  57 s (measured 13.5 s and 38.0 s), byte-scaled gives 6.9 s and 15.0 s. The
+  pilot's small builds are dominated by fixed costs. Use the measured builds.
+- Throwaway sparse `build_all` (cap 16, single process, not the M3
+  implementation): projected 33.8 M postings and 148 s for CPython, 61.4 M and
+  354 s for Kubernetes. That is far below the 3-hour rule of spec §4.4, so M3
+  plans for cap 16.
+
+Import time (`results/import_time/`, fresh interpreter, 30 samples): floor
+`python -c pass` 11.6 ms p50; trigrep's search path 65.2 ms p50 (p95 69.9);
+importing only typer, pydantic-settings and structlog 187.4 ms p50 (p95
+199.0).
+
+## Out of scope for M1
+
+The regex planner, `-i`, `--stats`, workload A and the gate on the corpora
+(M2); the sparse backend and the benchmark harness (M3); all latency
+measurements (M4). Everything in spec §2.6 stays out of scope for the whole
+project.

@@ -1,0 +1,88 @@
+"""Composition root: the only module that constructs concrete adapters."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+from trigrep import __version__
+from trigrep.adapters.disk_index_writer import BuildCaps, DiskPostingBuilder
+from trigrep.adapters.git_snapshot import GitSnapshotSource
+from trigrep.adapters.mmap_index_reader import MmapIndexReader
+from trigrep.adapters.ripgrep import RipgrepEngine, RipgrepPin, check_pin
+from trigrep.adapters.snapshot_dir import SnapshotDir
+from trigrep.application.build_index import BuildIndex
+from trigrep.application.search import Search
+from trigrep.application.verify_index import VerifyIndex
+from trigrep.domain.errors import TrustError, UsageError
+from trigrep.domain.grams.registry import SUPPORTED_BACKENDS, scheme_from_params
+from trigrep.settings import Settings
+
+
+def checked_engine(settings: Settings, tree_root: Path, *, capture: bool) -> RipgrepEngine:
+    """The pinned ripgrep, after its executable hash has been checked."""
+    check_pin(settings.rg_path, RipgrepPin.load(settings.rg_lock))
+    return RipgrepEngine(
+        settings.rg_path,
+        tree_root,
+        settings.verify_timeout_s,
+        capture=capture,
+        extra_args=settings.rg_extra_args,
+    )
+
+
+def pick_backend(store: SnapshotDir, backend: str | None) -> str:
+    """The requested backend, or the only one present."""
+    if backend is not None:
+        return backend
+    present = [b for b in SUPPORTED_BACKENDS if (store.backend_dir(b) / "meta.json").is_file()]
+    if len(present) != 1:
+        raise UsageError(f"--backend is required; this index has {present or 'no backend'}")
+    return present[0]
+
+
+def build_use_case(
+    repo: Path, out: Path, workers: int, caps: BuildCaps | None = None
+) -> tuple[BuildIndex, SnapshotDir]:
+    """Wire ``trigrep index``."""
+    store = SnapshotDir(out)
+    builder = DiskPostingBuilder(store.tree().root, workers, caps)
+    verifier = VerifyIndex(store, lambda b: MmapIndexReader(store, b))
+    use_case = BuildIndex(GitSnapshotSource(repo), store, builder, verifier, __version__)
+    return use_case, store
+
+
+def search_use_case(
+    index: Path, backend: str | None, settings: Settings, *, capture: bool
+) -> tuple[Search, MmapIndexReader]:
+    """Wire ``trigrep search``; the scheme comes only from the stored parameters."""
+    store = SnapshotDir(index)
+    name = pick_backend(store, backend)
+    reader = MmapIndexReader(store, name)
+    try:
+        scheme = scheme_from_params(
+            str(reader.meta.get("backend")), dict(reader.meta.get("backend_params") or {})
+        )
+        engine = checked_engine(settings, store.tree().root, capture=capture)
+        return Search(reader, engine, scheme, store.tree()), reader
+    except BaseException:
+        reader.close()
+        raise
+
+
+def verify_use_case(index: Path) -> tuple[VerifyIndex, SnapshotDir]:
+    """Wire ``trigrep verify``."""
+    store = SnapshotDir(index)
+    return VerifyIndex(store, lambda b: MmapIndexReader(store, b)), store
+
+
+def load_seal_record(path: Path) -> dict[str, Any]:
+    """Read a seal record kept outside the index."""
+    try:
+        record = json.loads(path.read_bytes())
+    except (OSError, json.JSONDecodeError) as exc:
+        raise TrustError(f"cannot read seal record {path}: {exc}") from exc
+    if not isinstance(record, dict):
+        raise TrustError(f"seal record {path} is not an object")
+    return record

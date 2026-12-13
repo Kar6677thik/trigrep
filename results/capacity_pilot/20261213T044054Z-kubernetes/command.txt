@@ -1,0 +1,1 @@
+python scripts/pilot_capacity.py --corpus kubernetes --index /var/tmp/trigrep/indexes/kubernetes --host-label instabox-vm

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs the hooks in .pre-commit-config.yaml. core.hooksPath points at this
+# directory, so `pre-commit install` is not used.
+exec uv run pre-commit run --hook-stage pre-commit

@@ -1,0 +1,75 @@
+[project]
+name = "trigrep"
+version = "0.1.0"
+description = "Exact indexed regex search over a pinned git snapshot, verified against ripgrep."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+trigrep = "trigrep.entrypoints.cli:main"
+
+[dependency-groups]
+dev = [
+    "ruff==0.17.7",
+    "mypy==2.4.1",
+    "pytest==9.2.0",
+    "hypothesis==6.173.2",
+    "pytest-cov==7.1.0",
+    "pre-commit==4.7.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "scripts", "bench"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F", "I", "B", "UP", "N", "S", "C4", "SIM", "RUF", "PT", "PL",
+    "PERF", "TRY", "RET", "ARG", "PTH", "ANN", "BLE", "A", "ERA", "T20", "D",
+]
+ignore = [
+    "D100", "D104", "D105", "D107", "D203", "D213", "D401", "D413",
+    "S603", "S607",   # subprocess calls to git and the pinned rg are the point of the tool
+    "PLR2004",        # small literal constants in tests and byte arithmetic
+    "TRY003",
+    "PLR0913",
+    "PLR0917",
+    "PTH",            # long-path (\\?\) handling on Windows needs os-level string paths
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "D", "ANN", "PLR0915", "S108", "PT011", "T20", "S311", "RUF001"]
+"scripts/**" = ["T20", "D", "S311", "E402"]
+"bench/**" = ["T20"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+mypy_path = "src"
+files = ["src", "tests", "scripts", "bench"]
+explicit_package_bases = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "slow: long-running tests, excluded from the default local run with -m 'not slow'",
+]
+
+[tool.coverage.run]
+source = ["trigrep"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

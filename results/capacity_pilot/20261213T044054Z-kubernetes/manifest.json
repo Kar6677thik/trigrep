@@ -1,0 +1,17 @@
+{
+  "host_label": "instabox-vm",
+  "utc": "20261213T044054Z",
+  "cpu": "AMD EPYC",
+  "cpu_count": 4,
+  "mem_total_kb": 8155548,
+  "os": "Linux-6.18.60-instabox-x86_64-with-glibc2.41",
+  "kernel": "6.18.60-instabox",
+  "python": "3.12.15 (main, Oct  3 2026, 01:03:07) [Clang 22.1.3 ]",
+  "git": "git version 2.47.3",
+  "trigrep_head": "1d875557c9a348e231b6c919384ba73d22b4b8fb",
+  "trigrep_dirty": false,
+  "ripgrep_version": "16.0.0",
+  "ripgrep_executable_sha256": "a60f4ad2206cb0234c077d9789231fd8a0f9895ff2e2dbbb3d2c944dc14b2613",
+  "storage": "NAME ROTA MODEL SIZE\nvda     1        16G\nvdb     1        20G",
+  "governor": ""
+}

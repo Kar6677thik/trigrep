@@ -1,0 +1,20 @@
+{
+  "floor: python -c pass": {
+    "p50_ms": 11.566708,
+    "p95_ms": 12.630068999999999,
+    "min_ms": 11.041148,
+    "max_ms": 12.876909
+  },
+  "trigrep search path (stdlib only)": {
+    "p50_ms": 65.2265415,
+    "p95_ms": 69.880755,
+    "min_ms": 62.134344,
+    "max_ms": 70.12413
+  },
+  "alternative: typer + pydantic_settings + structlog": {
+    "p50_ms": 187.440588,
+    "p95_ms": 198.96243594999999,
+    "min_ms": 175.761805,
+    "max_ms": 199.139322
+  }
+}

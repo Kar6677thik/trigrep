@@ -1,0 +1,16 @@
+# Pinned ripgrep. archive_sha256 was copied from the release's .sha256 asset;
+# executable_sha256 is the SHA-256 of the binary extracted from an archive that
+# passed that check. Every trigrep command refuses an rg whose hash differs.
+version = "16.0.0"
+
+[platform.x86_64-unknown-linux-musl]
+archive = "ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz"
+archive_sha256 = "54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0"
+executable = "rg"
+executable_sha256 = "a60f4ad2206cb0234c077d9789231fd8a0f9895ff2e2dbbb3d2c944dc14b2613"
+
+[platform.x86_64-pc-windows-msvc]
+archive = "ripgrep-16.0.0-x86_64-pc-windows-msvc.zip"
+archive_sha256 = "f418ae83e63046a94a7b5f3a44bf3a169f66e689164856ecee02547131c73931"
+executable = "rg.exe"
+executable_sha256 = "a140ac0ec5346e6aa59e13bdb09f001237632bafcede54c13b885e08efcecf64"
