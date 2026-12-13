@@ -37,7 +37,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from bench.manifest import host_load, manifest, utc_stamp
 from trigrep.adapters.fs_tree import make_writable
 from trigrep.adapters.ripgrep import COMMON_FLAGS
-from trigrep.bootstrap import build_use_case, load_seal_record, verify_use_case
+from trigrep.bootstrap import build_use_case, checked_engine, load_seal_record, verify_use_case
 from trigrep.domain.grams.registry import build_scheme
 from trigrep.settings import Settings
 
@@ -478,6 +478,11 @@ def _cold_with_retries(
     raise RunVoided(msg)
 
 
+def require_pinned(settings: Settings, index: Path) -> None:
+    """Refuse to time anything but the pinned ripgrep executable (SPEC 5.1)."""
+    checked_engine(settings, index / "tree", capture=True)
+
+
 def trusted_verify(
     index: Path, corpus: str, seal_dir: Path, backends: Sequence[str]
 ) -> dict[str, Any]:
@@ -514,6 +519,7 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
 
     exp = Experiment.load(args.experiment)
     settings = Settings.from_env()
+    require_pinned(settings, args.index)
     rows = [
         json.loads(x)
         for x in (ROOT / "workloads" / "A" / f"{args.corpus}.jsonl")
