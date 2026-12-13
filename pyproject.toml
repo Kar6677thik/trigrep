@@ -49,6 +49,8 @@ ignore = [
 "scripts/**" = ["T20", "D", "S311", "E402"]
 "bench/**" = ["T20"]
 "bench/run.py" = ["E402", "S311"]  # sys.path set before imports; seeded order, not crypto
+"analysis/report.py" = ["E402"]
+"analysis/stats.py" = ["S311"]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
@@ -57,7 +59,7 @@ convention = "google"
 strict = true
 python_version = "3.12"
 mypy_path = "src"
-files = ["src", "tests", "scripts", "bench"]
+files = ["src", "tests", "scripts", "bench", "analysis"]
 explicit_package_bases = true
 
 [tool.pytest.ini_options]

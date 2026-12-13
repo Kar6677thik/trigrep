@@ -1,0 +1,1 @@
+python scripts/gate.py --corpus kubernetes --index indexes/kubernetes --backend trigram --expect kaggle-seals/kubernetes-trigram.json --host-label kaggle-cpu

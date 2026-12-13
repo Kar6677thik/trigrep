@@ -68,6 +68,7 @@ def main() -> int:
     )
     parser.add_argument("--out", type=Path, default=ROOT / "indexes")
     parser.add_argument("--fresh", action="store_true", help="delete any existing export first")
+    parser.add_argument("--rep", type=int, default=1, help="repetition number (SPEC 6.9)")
     parser.add_argument("--seal-dir", type=Path, default=ROOT / "results" / "seals")
     args = parser.parse_args()
 
@@ -103,6 +104,7 @@ def main() -> int:
     text_bytes = snapshot["text_bytes"]
     record = {
         "experiment": "build_cost",
+        "rep": args.rep,
         "corpus": args.corpus,
         "commit": corpus.commit,
         "backend": args.backend,

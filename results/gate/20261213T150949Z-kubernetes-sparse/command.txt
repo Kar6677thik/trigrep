@@ -1,0 +1,1 @@
+python scripts/gate.py --corpus kubernetes --index indexes/kubernetes --backend sparse --expect kaggle-seals/kubernetes-sparse.json --host-label kaggle-cpu

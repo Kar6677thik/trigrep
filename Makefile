@@ -64,7 +64,7 @@ bench: ## Run experiments/$(EXP).toml (from M3)
 	@test -n "$(EXP)" || (echo "usage: make bench EXP=<name>" && false)
 	$(UV) run python -m bench.run experiments/$(EXP).toml
 
-report: ## Rebuild tables and plots from results/ (from M4)
+report: ## Rebuild results/report/ from the runs at the commits in analysis/measuring_commits.txt
 	$(UV) run python -m analysis.report
 
 reproduce: report ## Rebuild every headline table from committed raw data

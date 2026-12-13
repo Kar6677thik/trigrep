@@ -1,0 +1,1 @@
+python bench/run.py --experiment experiments/warm_latency.toml --corpus cpython --index /var/tmp/trigrep/indexes/cpython --host-label instabox-vm --run 1 --per-stratum 3 --label waitfix-after-pilot

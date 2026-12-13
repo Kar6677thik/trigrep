@@ -2,10 +2,11 @@
 
 ``bench/kaggle/push.py`` fills in COMMIT and PLAN and pushes this file as a
 private kernel. The session clones the repository at COMMIT, installs the locked
-environment and the pinned ripgrep, fetches both pinned corpora, builds both
-backends, and keeps the seal records it wrote outside the snapshot, as CI does
-(ADR-0002). Each experiment then runs inside a trusted session against them.
-Everything is copied to /kaggle/working/out for download.
+environment and the pinned ripgrep, and fetches both pinned corpora. The plan
+then builds indexes (measured, with seal records kept outside the snapshot, as
+CI does: ADR-0002), gates them, and runs experiments inside trusted sessions.
+A session is a fresh boot, so each warm run gets its own. Everything is copied
+to /kaggle/working/out for download.
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ import time
 from pathlib import Path
 
 COMMIT = "__COMMIT__"
-PLAN: list[list[str]] = json.loads("""__PLAN__""")  # [experiment, corpus, run, extra args...]
+PLAN: list[list[str]] = json.loads("""__PLAN__""")  # steps, see step_argv
 REPO = "https://github.com/Kar6677thik/trigrep.git"
 WORK = Path("/kaggle/temp/trigrep") if Path("/kaggle").exists() else Path("/tmp/trigrep")  # noqa: S108
 OUT = Path("/kaggle/working/out") if Path("/kaggle").exists() else WORK / "out"
@@ -65,42 +66,54 @@ def main() -> int:
     py = str(repo / ".venv" / "bin" / "python")
     sh(py, "scripts/fetch_ripgrep.py", cwd=repo)
     sh(py, "scripts/fetch_corpus.py", "--all", cwd=repo)
-    builds: dict[str, float] = {}
-    setup = {"drop_caches": can_drop_caches(), "setup_s": time.time() - t0, "builds": builds}
-
-    corpora = sorted({row[1] for row in PLAN})
-    for corpus in corpora:
-        commit = sh(py, "scripts/fetch_corpus.py", "--print-commit", corpus, cwd=repo).strip()
-        for backend in ("trigram", "sparse"):
-            b0 = time.time()
-            sh(
-                str(repo / ".venv" / "bin" / "trigrep"), "index",
-                "--repo", f"corpora/{corpus}.git", "--commit", commit,
-                "--out", f"indexes/{corpus}", "--backend", backend, "--workers", "3",
-                "--seal-out", f"kaggle-seals/{corpus}-{backend}.json",
-                cwd=repo,
-            )  # fmt: skip
-            builds[f"{corpus}-{backend}"] = time.time() - b0
-    shutil.copytree(repo / "kaggle-seals", OUT / "seals", dirs_exist_ok=True)
+    setup = {"drop_caches": can_drop_caches(), "setup_s": time.time() - t0}
     (OUT / "setup.json").write_text(json.dumps(setup, indent=2))
 
     status = []
-    for experiment, corpus, run, *extra in PLAN:
+    for step in PLAN:
         r0 = time.time()
-        argv = [py, "bench/run.py", "--experiment", f"experiments/{experiment}.toml"]
-        argv += ["--corpus", corpus, "--index", f"indexes/{corpus}", "--host-label", HOST]
-        argv += ["--run", run, "--seal-dir", "kaggle-seals", *extra]
+        argv = step_argv(py, step)
         try:
             sh(*argv, cwd=repo)
             ok = True
         except RuntimeError as exc:
             print("FAILED", exc, flush=True)
             ok = False
-        status.append({"experiment": experiment, "corpus": corpus, "run": run, "extra": extra,
-                       "ok": ok, "seconds": time.time() - r0})  # fmt: skip
+        status.append({"step": step, "ok": ok, "seconds": time.time() - r0})
         shutil.copytree(repo / "results", OUT / "results", dirs_exist_ok=True)
+        if (repo / "kaggle-seals").exists():
+            shutil.copytree(repo / "kaggle-seals", OUT / "seals", dirs_exist_ok=True)
         (OUT / "status.json").write_text(json.dumps(status, indent=2))
+        if not ok and step[0] in {"build", "gate"}:
+            break  # nothing is timed on an index that was not built or did not pass its gate
     return 0 if all(s["ok"] for s in status) else 1
+
+
+def step_argv(py: str, step: list[str]) -> list[str]:
+    """One plan step as a command line.
+
+    ``["build", corpus, backend, "fresh"|"reuse", rep]``: a measured build (SPEC 6.9)
+    into indexes/<corpus>, its seal record written to kaggle-seals/; ``rep`` (default 1)
+    numbers the session's build among the repetitions.
+    ``["gate", corpus, backend]``: G1 on that index against that seal record.
+    ``[experiment, corpus, run, *extra]``: ``bench/run.py``.
+    """
+    kind, corpus = step[0], step[1]
+    if kind == "build":
+        backend, export, rep = step[2], step[3], (step[4:] or ["1"])[0]
+        argv = [py, "scripts/measure_build.py", "--corpus", corpus, "--backend", backend]
+        argv += ["--out", "indexes", "--seal-dir", "kaggle-seals", "--host-label", HOST]
+        argv += ["--rep", rep]
+        return [*argv, "--fresh"] if export == "fresh" else argv
+    if kind == "gate":
+        backend = step[2]
+        argv = [py, "scripts/gate.py", "--corpus", corpus, "--index", f"indexes/{corpus}"]
+        argv += ["--backend", backend, "--expect", f"kaggle-seals/{corpus}-{backend}.json"]
+        return [*argv, "--host-label", HOST]
+    run, extra = step[2], step[3:]
+    argv = [py, "bench/run.py", "--experiment", f"experiments/{kind}.toml"]
+    argv += ["--corpus", corpus, "--index", f"indexes/{corpus}", "--host-label", HOST]
+    return [*argv, "--run", run, "--seal-dir", "kaggle-seals", *extra]
 
 
 if __name__ == "__main__":

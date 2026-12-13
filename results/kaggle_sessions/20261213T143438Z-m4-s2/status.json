@@ -1,0 +1,100 @@
+[
+  {
+    "step": [
+      "build",
+      "cpython",
+      "trigram",
+      "fresh",
+      "2"
+    ],
+    "ok": true,
+    "seconds": 32.81806802749634
+  },
+  {
+    "step": [
+      "build",
+      "cpython",
+      "sparse",
+      "reuse",
+      "2"
+    ],
+    "ok": true,
+    "seconds": 175.56736278533936
+  },
+  {
+    "step": [
+      "build",
+      "kubernetes",
+      "trigram",
+      "fresh",
+      "2"
+    ],
+    "ok": true,
+    "seconds": 77.94044399261475
+  },
+  {
+    "step": [
+      "build",
+      "kubernetes",
+      "sparse",
+      "reuse",
+      "2"
+    ],
+    "ok": true,
+    "seconds": 366.0850760936737
+  },
+  {
+    "step": [
+      "gate",
+      "cpython",
+      "trigram"
+    ],
+    "ok": true,
+    "seconds": 105.59111833572388
+  },
+  {
+    "step": [
+      "gate",
+      "cpython",
+      "sparse"
+    ],
+    "ok": true,
+    "seconds": 144.17605996131897
+  },
+  {
+    "step": [
+      "gate",
+      "kubernetes",
+      "trigram"
+    ],
+    "ok": true,
+    "seconds": 283.9625825881958
+  },
+  {
+    "step": [
+      "gate",
+      "kubernetes",
+      "sparse"
+    ],
+    "ok": true,
+    "seconds": 323.76640725135803
+  },
+  {
+    "step": [
+      "warm_latency",
+      "cpython",
+      "2"
+    ],
+    "ok": true,
+    "seconds": 589.9099061489105
+  },
+  {
+    "step": [
+      "warm_latency",
+      "kubernetes",
+      "2"
+    ],
+    "ok": true,
+    "seconds": 1060.368676662445
+  }
+]

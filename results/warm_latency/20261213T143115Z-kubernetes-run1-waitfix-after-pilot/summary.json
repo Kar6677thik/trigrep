@@ -1,0 +1,48 @@
+{
+  "experiment": "warm_latency",
+  "corpus": "kubernetes",
+  "run": 1,
+  "blocks": 24,
+  "systems": [
+    "rg",
+    "trigrep[trigram]",
+    "trigrep[sparse]"
+  ],
+  "voided": null,
+  "repeated_blocks_after_failed_reset": 0,
+  "elapsed_s": 48.74835214699851,
+  "seconds_per_block": 2.0311813394582714,
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 4.300096730003133,
+      "files": 27022
+    },
+    "sparse": {
+      "seconds": 20.45265322701016,
+      "files": 27022
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 4.2555451590014854,
+      "files": 27022
+    },
+    "sparse": {
+      "seconds": 19.74218301300425,
+      "files": 27022
+    }
+  },
+  "host_load_at_end": {
+    "loadavg": [
+      "1.71",
+      "1.39",
+      "1.43"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 52.5,
+        "comm": "python"
+      }
+    ]
+  }
+}

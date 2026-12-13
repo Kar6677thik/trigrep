@@ -1,0 +1,43 @@
+{
+  "host_label": "kaggle-cpu",
+  "utc": "20261213T143440Z",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_count": 4,
+  "mem_total_kb": 32869296,
+  "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "kernel": "6.18.55+",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "git": "git version 2.43.0",
+  "trigrep_head": "5d0b53386d9316f5787824e702b34be9c7e1f7f5",
+  "trigrep_dirty": false,
+  "ripgrep_version": "16.0.0",
+  "ripgrep_executable_sha256": "a60f4ad2206cb0234c077d9789231fd8a0f9895ff2e2dbbb3d2c944dc14b2613",
+  "storage": "NAME  ROTA MODEL             SIZE\nloop0    0                     1G\nloop1    0                    96G\nloop2    0                    20G\nsda      0 PersistentDisk    128G\nsdb      0 PersistentDisk      8T",
+  "governor": "",
+  "host_load_at_start": {
+    "loadavg": [
+      "1.05",
+      "0.42",
+      "0.18"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 47.2,
+        "comm": "python"
+      }
+    ]
+  },
+  "seal_record": {
+    "seal": "2341b3d05cb99aeed69b1c3ab8f2e82572cb96af1ad13eb2578879933c730127",
+    "commit": "ebf955df7a89ed0c7968f79faec1de49f61ed7cb",
+    "manifest_digest": "4b77875687ebc554f0611c2c325eeb2f9f5c140b49174d4b4545b25cc8722fca",
+    "format_version": 1,
+    "backend": "trigram",
+    "backend_params": {
+      "len": 3,
+      "key": "be24"
+    },
+    "trigrep_version": "0.1.0",
+    "built_utc": "2026-12-13T14:34:36Z"
+  }
+}

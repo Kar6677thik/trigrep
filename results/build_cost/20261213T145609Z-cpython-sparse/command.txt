@@ -1,0 +1,1 @@
+python scripts/measure_build.py --corpus cpython --backend sparse --out /data/home/trigrep-dev/build-reps --seal-dir /data/home/trigrep-dev/build-reps/seals --host-label instabox-vm --rep 2

@@ -36,7 +36,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from bench.manifest import host_load, manifest, utc_stamp
 from trigrep.adapters.fs_tree import make_writable
-from trigrep.adapters.ripgrep import COMMON_FLAGS
+from trigrep.adapters.ripgrep import COMMON_FLAGS, communicate_until
 from trigrep.bootstrap import build_use_case, checked_engine, load_seal_record, verify_use_case
 from trigrep.domain.grams.registry import build_scheme
 from trigrep.settings import Settings
@@ -223,8 +223,13 @@ class Spool:
                 env=launch.env,
                 preexec_fn=_cap_output if os.name == "posix" else None,  # noqa: PLW1509
             )
-            code = proc.wait(timeout=LAUNCH_TIMEOUT_S)
+            # a blocking wait: a wait with a timeout polls with sleeps up to 50 ms
+            _, _, timed_out = communicate_until(proc, None, LAUNCH_TIMEOUT_S)
             wall = time.perf_counter_ns() - t0
+            code = proc.returncode
+        if timed_out:
+            msg = f"launch timed out after {LAUNCH_TIMEOUT_S} s: {launch.argv[:3]}"
+            raise RunVoided(msg)
         stdout, stderr = out_path.read_bytes(), err_path.read_bytes()
         if len(stdout) >= SPOOL_CAP_BYTES or len(stderr) >= SPOOL_CAP_BYTES or code == -25:
             msg = f"spool overflow on {launch.argv[:3]}"

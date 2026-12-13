@@ -1,0 +1,1479 @@
+[{"stream_name":"stdout","time":1.209691598,"data":"+ git clone --quiet https://github.com/Kar6677thik/trigrep.git /kaggle/temp/trigrep/repo\n"}
+,{"stream_name":"stdout","time":2.070848147,"data":"\n"}
+,{"stream_name":"stdout","time":2.070880052,"data":"\n"}
+,{"stream_name":"stdout","time":2.070884857,"data":"+ git checkout --quiet 5d0b53386d9316f5787824e702b34be9c7e1f7f5\n"}
+,{"stream_name":"stdout","time":2.101839654,"data":"\n"}
+,{"stream_name":"stdout","time":2.101869346,"data":"\n"}
+,{"stream_name":"stdout","time":2.101873772,"data":"+ /usr/bin/python3 -m pip install --quiet uv==0.12.23\n"}
+,{"stream_name":"stdout","time":8.905180406,"data":"\n"}
+,{"stream_name":"stdout","time":8.905218352,"data":"\n"}
+,{"stream_name":"stdout","time":8.905223572,"data":"+ /usr/bin/python3 -m uv sync --locked --python 3.12\n"}
+,{"stream_name":"stdout","time":10.57444842,"data":"\n"}
+,{"stream_name":"stdout","time":10.574482221,"data":"Using CPython 3.12.3 interpreter at: /usr/bin/python3.12\n"}
+,{"stream_name":"stdout","time":10.574487847,"data":"Creating virtual environment at: .venv\n"}
+,{"stream_name":"stdout","time":10.574492397,"data":"Resolved 28 packages in 1ms\n"}
+,{"stream_name":"stdout","time":10.574496652,"data":"   Building trigrep @ file:///kaggle/temp/trigrep/repo\n"}
+,{"stream_name":"stdout","time":10.574501238,"data":"Downloading pygments (1.2MiB)\n"}
+,{"stream_name":"stdout","time":10.57450517,"data":"Downloading hypothesis (1.4MiB)\n"}
+,{"stream_name":"stdout","time":10.574509099,"data":"Downloading virtualenv (2.9MiB)\n"}
+,{"stream_name":"stdout","time":10.574512627,"data":"Downloading ast-serialize (1.3MiB)\n"}
+,{"stream_name":"stdout","time":10.574516361,"data":"Downloading ruff (10.2MiB)\n"}
+,{"stream_name":"stdout","time":10.574519965,"data":"Downloading mypy (14.8MiB)\n"}
+,{"stream_name":"stdout","time":10.574523312,"data":" Downloaded pygments\n"}
+,{"stream_name":"stdout","time":10.574526731,"data":" Downloaded ast-serialize\n"}
+,{"stream_name":"stdout","time":10.57453031,"data":" Downloaded hypothesis\n"}
+,{"stream_name":"stdout","time":10.574534088,"data":" Downloaded virtualenv\n"}
+,{"stream_name":"stdout","time":10.574537522,"data":"      Built trigrep @ file:///kaggle/temp/trigrep/repo\n"}
+,{"stream_name":"stdout","time":10.574541017,"data":" Downloaded ruff\n"}
+,{"stream_name":"stdout","time":10.574544605,"data":" Downloaded mypy\n"}
+,{"stream_name":"stdout","time":10.574548352,"data":"Prepared 27 packages in 979ms\n"}
+,{"stream_name":"stdout","time":10.574552042,"data":"Installed 27 packages in 43ms\n"}
+,{"stream_name":"stdout","time":10.574555282,"data":" + ast-serialize==0.13.1\n"}
+,{"stream_name":"stdout","time":10.574558663,"data":" + cfgv==3.5.0\n"}
+,{"stream_name":"stdout","time":10.574562352000001,"data":" + coverage==7.18.0\n"}
+,{"stream_name":"stdout","time":10.574565787000001,"data":" + distlib==0.4.5\n"}
+,{"stream_name":"stdout","time":10.574569406,"data":" + filelock==4.5.2\n"}
+,{"stream_name":"stdout","time":10.574573158,"data":" + hypothesis==6.173.2\n"}
+,{"stream_name":"stdout","time":10.57457641,"data":" + identify==2.6.20\n"}
+,{"stream_name":"stdout","time":10.574580022,"data":" + iniconfig==2.3.1\n"}
+,{"stream_name":"stdout","time":10.574583427,"data":" + librt==0.17.0\n"}
+,{"stream_name":"stdout","time":10.574586754,"data":" + mypy==2.4.1\n"}
+,{"stream_name":"stdout","time":10.574590134,"data":" + mypy-extensions==1.2.0\n"}
+,{"stream_name":"stdout","time":10.574593472,"data":" + nodeenv==1.12.0\n"}
+,{"stream_name":"stdout","time":10.574596759,"data":" + packaging==26.4\n"}
+,{"stream_name":"stdout","time":10.574612948,"data":" + pathspec==1.1.1\n"}
+,{"stream_name":"stdout","time":10.574617203,"data":" + platformdirs==4.14.10\n"}
+,{"stream_name":"stdout","time":10.574621058,"data":" + pluggy==1.7.0\n"}
+,{"stream_name":"stdout","time":10.574624503,"data":" + pre-commit==4.7.0\n"}
+,{"stream_name":"stdout","time":10.574628027,"data":" + pygments==2.21.0\n"}
+,{"stream_name":"stdout","time":10.574631329,"data":" + pytest==9.2.0\n"}
+,{"stream_name":"stdout","time":10.574634958,"data":" + pytest-cov==7.1.0\n"}
+,{"stream_name":"stdout","time":10.574637854,"data":" + python-discovery==1.9.12\n"}
+,{"stream_name":"stdout","time":10.574640429,"data":" + pyyaml==6.0.4\n"}
+,{"stream_name":"stdout","time":10.574642796,"data":" + ruff==0.17.7\n"}
+,{"stream_name":"stdout","time":10.574645274,"data":" + sortedcontainers==2.4.0\n"}
+,{"stream_name":"stdout","time":10.574647666,"data":" + trigrep==0.1.0 (from file:///kaggle/temp/trigrep/repo)\n"}
+,{"stream_name":"stdout","time":10.574650179,"data":" + typing-extensions==4.16.0\n"}
+,{"stream_name":"stdout","time":10.574652565,"data":" + virtualenv==21.17.5\n"}
+,{"stream_name":"stdout","time":10.574655014,"data":"\n"}
+,{"stream_name":"stdout","time":10.574657423,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/fetch_ripgrep.py\n"}
+,{"stream_name":"stdout","time":11.228932105,"data":"installed ripgrep 16.0.0 at /kaggle/temp/trigrep/repo/tools/bin/rg\n"}
+,{"stream_name":"stdout","time":11.228972462,"data":"\n"}
+,{"stream_name":"stdout","time":11.228977891,"data":"\n"}
+,{"stream_name":"stdout","time":11.228981889,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/fetch_corpus.py --all\n"}
+,{"stream_name":"stdout","time":20.200783639,"data":"cpython: ebf955df7a89ed0c7968f79faec1de49f61ed7cb in /kaggle/temp/trigrep/repo/corpora/cpython.git\n"}
+,{"stream_name":"stdout","time":20.200876249,"data":"kubernetes: f28b4c9efbca5c5c0af716d9f2d5702667ee8a45 in /kaggle/temp/trigrep/repo/corpora/kubernetes.git\n"}
+,{"stream_name":"stdout","time":20.200883329,"data":"\n"}
+,{"stream_name":"stdout","time":20.200887289,"data":"\n"}
+,{"stream_name":"stdout","time":21.119663673,"data":"drop_caches unavailable: [Errno 30] Read-only file system: '/proc/sys/vm/drop_caches'\n"}
+,{"stream_name":"stdout","time":21.119913817,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/measure_build.py --corpus cpython --backend trigram --out indexes --seal-dir kaggle-seals --host-label kaggle-cpu --rep 1 --fresh\n"}
+,{"stream_name":"stdout","time":60.182887646,"data":"{\n"}
+,{"stream_name":"stdout","time":60.182932282,"data":"  \"experiment\": \"build_cost\",\n"}
+,{"stream_name":"stdout","time":60.182938407,"data":"  \"rep\": 1,\n"}
+,{"stream_name":"stdout","time":60.182943285,"data":"  \"corpus\": \"cpython\",\n"}
+,{"stream_name":"stdout","time":60.182948327,"data":"  \"commit\": \"ebf955df7a89ed0c7968f79faec1de49f61ed7cb\",\n"}
+,{"stream_name":"stdout","time":60.182953433,"data":"  \"backend\": \"trigram\",\n"}
+,{"stream_name":"stdout","time":60.182958585,"data":"  \"backend_params\": {\n"}
+,{"stream_name":"stdout","time":60.182963031,"data":"    \"len\": 3,\n"}
+,{"stream_name":"stdout","time":60.18296804,"data":"    \"key\": \"be24\"\n"}
+,{"stream_name":"stdout","time":60.182972377,"data":"  },\n"}
+,{"stream_name":"stdout","time":60.182976897,"data":"  \"workers\": 3,\n"}
+,{"stream_name":"stdout","time":60.182981224,"data":"  \"exported\": true,\n"}
+,{"stream_name":"stdout","time":60.182985676,"data":"  \"wall_s\": 34.855037546999995,\n"}
+,{"stream_name":"stdout","time":60.183002684,"data":"  \"export_s\": 2.88347442700001,\n"}
+,{"stream_name":"stdout","time":60.183006856,"data":"  \"index_s\": 31.910008161999997,\n"}
+,{"stream_name":"stdout","time":60.183010155,"data":"  \"cpu_user_s\": 72.239835,\n"}
+,{"stream_name":"stdout","time":60.183013795,"data":"  \"cpu_sys_s\": 2.775753,\n"}
+,{"stream_name":"stdout","time":60.183017506,"data":"  \"peak_tree_pss_kb\": 359989,\n"}
+,{"stream_name":"stdout","time":60.183030867,"data":"  \"pss_samples\": 256,\n"}
+,{"stream_name":"stdout","time":60.18303457,"data":"  \"peak_at_s\": 9.238941691999969,\n"}
+,{"stream_name":"stdout","time":60.183038372,"data":"  \"peak_breakdown\": [\n"}
+,{"stream_name":"stdout","time":60.183042084,"data":"    {\n"}
+,{"stream_name":"stdout","time":60.183045898,"data":"      \"pid\": 128,\n"}
+,{"stream_name":"stdout","time":60.183049314,"data":"      \"comm\": \"python\",\n"}
+,{"stream_name":"stdout","time":60.183053466,"data":"      \"pss_kb\": 124367,\n"}
+,{"stream_name":"stdout","time":60.183057109,"data":"      \"root\": false\n"}
+,{"stream_name":"stdout","time":60.183060794,"data":"    },\n"}
+,{"stream_name":"stdout","time":60.183064193,"data":"    {\n"}
+,{"stream_name":"stdout","time":60.183067431,"data":"      \"pid\": 127,\n"}
+,{"stream_name":"stdout","time":60.183070783,"data":"      \"comm\": \"python\",\n"}
+,{"stream_name":"stdout","time":60.183074507,"data":"      \"pss_kb\": 112371,\n"}
+,{"stream_name":"stdout","time":60.183077742,"data":"      \"root\": false\n"}
+,{"stream_name":"stdout","time":60.183081201,"data":"    },\n"}
+,{"stream_name":"stdout","time":60.183084799,"data":"    {\n"}
+,{"stream_name":"stdout","time":60.183088211,"data":"      \"pid\": 126,\n"}
+,{"stream_name":"stdout","time":60.183091616,"data":"      \"comm\": \"python\",\n"}
+,{"stream_name":"stdout","time":60.183095355,"data":"      \"pss_kb\": 100215,\n"}
+,{"stream_name":"stdout","time":60.183098777,"data":"      \"root\": false\n"}
+,{"stream_name":"stdout","time":60.183102519,"data":"    },\n"}
+,{"stream_name":"stdout","time":60.183105672,"data":"    {\n"}
+,{"stream_name":"stdout","time":60.183108862,"data":"      \"pid\": 118,\n"}
+,{"stream_name":"stdout","time":60.18311234,"data":"      \"comm\": \"python\",\n"}
+,{"stream_name":"stdout","time":60.183115855,"data":"      \"pss_kb\": 23036,\n"}
+,{"stream_name":"stdout","time":60.183119242,"data":"      \"root\": true\n"}
+,{"stream_name":"stdout","time":60.183122687,"data":"    }\n"}
+,{"stream_name":"stdout","time":60.183126145,"data":"  ],\n"}
+,{"stream_name":"stdout","time":60.183129523,"data":"  \"pss_trace_kb\": [\n"}
+,{"stream_name":"stdout","time":60.18313352,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.18313751,"data":"      0.0,\n"}
+,{"stream_name":"stdout","time":60.183141235,"data":"      21260\n"}
+,{"stream_name":"stdout","time":60.183145962,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183149461,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.18315279,"data":"      1.0,\n"}
+,{"stream_name":"stdout","time":60.183156142,"data":"      46186\n"}
+,{"stream_name":"stdout","time":60.183159839,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183163187,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.18316638,"data":"      2.1,\n"}
+,{"stream_name":"stdout","time":60.18316982,"data":"      61578\n"}
+,{"stream_name":"stdout","time":60.183173574,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.18317682,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183185791,"data":"      3.2,\n"}
+,{"stream_name":"stdout","time":60.183189485,"data":"      74562\n"}
+,{"stream_name":"stdout","time":60.183192772,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183196068,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183199295,"data":"      4.2,\n"}
+,{"stream_name":"stdout","time":60.183202981,"data":"      165534\n"}
+,{"stream_name":"stdout","time":60.183206593,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183210485,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183214037,"data":"      5.3,\n"}
+,{"stream_name":"stdout","time":60.183217374,"data":"      243770\n"}
+,{"stream_name":"stdout","time":60.183220798,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183224307,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183227851,"data":"      6.4,\n"}
+,{"stream_name":"stdout","time":60.183231398,"data":"      300822\n"}
+,{"stream_name":"stdout","time":60.183235141,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.18323858,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183242442,"data":"      7.4,\n"}
+,{"stream_name":"stdout","time":60.183246342,"data":"      341149\n"}
+,{"stream_name":"stdout","time":60.18324979,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183253772,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183257162,"data":"      8.5,\n"}
+,{"stream_name":"stdout","time":60.183260899,"data":"      344757\n"}
+,{"stream_name":"stdout","time":60.183264489,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183268166,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183271947,"data":"      9.6,\n"}
+,{"stream_name":"stdout","time":60.183275526,"data":"      353708\n"}
+,{"stream_name":"stdout","time":60.183279009,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183288718,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183292581,"data":"      10.6,\n"}
+,{"stream_name":"stdout","time":60.18329613,"data":"      331531\n"}
+,{"stream_name":"stdout","time":60.183299942,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183303521,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183307247,"data":"      11.6,\n"}
+,{"stream_name":"stdout","time":60.183310707,"data":"      281363\n"}
+,{"stream_name":"stdout","time":60.183334502,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183338702,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183342308,"data":"      12.7,\n"}
+,{"stream_name":"stdout","time":60.183345948,"data":"      288871\n"}
+,{"stream_name":"stdout","time":60.183349707,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183353562,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183357229,"data":"      13.7,\n"}
+,{"stream_name":"stdout","time":60.183360673,"data":"      293431\n"}
+,{"stream_name":"stdout","time":60.183364292,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.18336808,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183371416,"data":"      14.8,\n"}
+,{"stream_name":"stdout","time":60.183374784,"data":"      319735\n"}
+,{"stream_name":"stdout","time":60.18337846,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183382085,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183392939,"data":"      15.8,\n"}
+,{"stream_name":"stdout","time":60.18339694,"data":"      326311\n"}
+,{"stream_name":"stdout","time":60.183400764,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183404509,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183418232,"data":"      16.8,\n"}
+,{"stream_name":"stdout","time":60.183422449,"data":"      338283\n"}
+,{"stream_name":"stdout","time":60.183426121,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183429739,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183433287,"data":"      17.9,\n"}
+,{"stream_name":"stdout","time":60.183437056,"data":"      317983\n"}
+,{"stream_name":"stdout","time":60.183440416,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183443959,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183447455,"data":"      18.9,\n"}
+,{"stream_name":"stdout","time":60.183450726,"data":"      316012\n"}
+,{"stream_name":"stdout","time":60.18345392,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183457063,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183460336,"data":"      20.0,\n"}
+,{"stream_name":"stdout","time":60.183464063,"data":"      316012\n"}
+,{"stream_name":"stdout","time":60.183467267,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183471121,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183474315,"data":"      21.1,\n"}
+,{"stream_name":"stdout","time":60.183477904,"data":"      316032\n"}
+,{"stream_name":"stdout","time":60.183481088,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183484725,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183488054,"data":"      22.1,\n"}
+,{"stream_name":"stdout","time":60.183491883,"data":"      310719\n"}
+,{"stream_name":"stdout","time":60.183495672,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.18349961,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183503141,"data":"      23.2,\n"}
+,{"stream_name":"stdout","time":60.183506371,"data":"      309491\n"}
+,{"stream_name":"stdout","time":60.183509959,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183513325,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183516497,"data":"      24.2,\n"}
+,{"stream_name":"stdout","time":60.183520631,"data":"      315123\n"}
+,{"stream_name":"stdout","time":60.183524667,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183528095,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183531235,"data":"      25.2,\n"}
+,{"stream_name":"stdout","time":60.183534668,"data":"      40588\n"}
+,{"stream_name":"stdout","time":60.183538077,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183541534,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183544899,"data":"      26.5,\n"}
+,{"stream_name":"stdout","time":60.183548404,"data":"      40616\n"}
+,{"stream_name":"stdout","time":60.183552068,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183555665,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.18355913,"data":"      27.6,\n"}
+,{"stream_name":"stdout","time":60.183562483,"data":"      40616\n"}
+,{"stream_name":"stdout","time":60.18356567,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183569411,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183572771,"data":"      28.8,\n"}
+,{"stream_name":"stdout","time":60.183576611,"data":"      40616\n"}
+,{"stream_name":"stdout","time":60.18358009,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183583675,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.18358738,"data":"      30.1,\n"}
+,{"stream_name":"stdout","time":60.183591141,"data":"      40616\n"}
+,{"stream_name":"stdout","time":60.183595262,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183598755,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.18360744,"data":"      31.3,\n"}
+,{"stream_name":"stdout","time":60.183612041,"data":"      40616\n"}
+,{"stream_name":"stdout","time":60.183615708,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183619359,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183627495,"data":"      32.6,\n"}
+,{"stream_name":"stdout","time":60.183631092,"data":"      40616\n"}
+,{"stream_name":"stdout","time":60.18363455,"data":"    ],\n"}
+,{"stream_name":"stdout","time":60.183637845,"data":"    [\n"}
+,{"stream_name":"stdout","time":60.183640979,"data":"      33.8,\n"}
+,{"stream_name":"stdout","time":60.18364451,"data":"      40616\n"}
+,{"stream_name":"stdout","time":60.183647954,"data":"    ]\n"}
+,{"stream_name":"stdout","time":60.183651888,"data":"  ],\n"}
+,{"stream_name":"stdout","time":60.183655328,"data":"  \"memory_gate_kb\": 2097152,\n"}
+,{"stream_name":"stdout","time":60.18365909,"data":"  \"memory_gate_pass\": true,\n"}
+,{"stream_name":"stdout","time":60.183662697,"data":"  \"ru_maxrss_self_kb\": 42880,\n"}
+,{"stream_name":"stdout","time":60.183666394,"data":"  \"ru_maxrss_children_kb\": 138428,\n"}
+,{"stream_name":"stdout","time":60.183672448,"data":"  \"n_files\": 5054,\n"}
+,{"stream_name":"stdout","time":60.183676722,"data":"  \"text_bytes\": 103762264,\n"}
+,{"stream_name":"stdout","time":60.183680829,"data":"  \"n_keys\": 280471,\n"}
+,{"stream_name":"stdout","time":60.183684296,"data":"  \"n_postings\": 8810521,\n"}
+,{"stream_name":"stdout","time":60.183691829,"data":"  \"n_runs\": 14,\n"}
+,{"stream_name":"stdout","time":60.1836955,"data":"  \"merge_passes\": 1,\n"}
+,{"stream_name":"stdout","time":60.183699287,"data":"  \"peak_run_bytes\": 12024132,\n"}
+,{"stream_name":"stdout","time":60.183703561,"data":"  \"total_run_bytes\": 105726252,\n"}
+,{"stream_name":"stdout","time":60.18370712,"data":"  \"bytes\": {\n"}
+,{"stream_name":"stdout","time":60.18371075,"data":"    \"lookup.bin\": 6731320,\n"}
+,{"stream_name":"stdout","time":60.183714267,"data":"    \"postings.bin\": 9683741,\n"}
+,{"stream_name":"stdout","time":60.183718126,"data":"    \"files.bin+paths.bin\": 378608\n"}
+,{"stream_name":"stdout","time":60.183721656,"data":"  },\n"}
+,{"stream_name":"stdout","time":60.183725183,"data":"  \"bytes_share_of_text\": {\n"}
+,{"stream_name":"stdout","time":60.183729099,"data":"    \"lookup.bin\": 0.06487252436974583,\n"}
+,{"stream_name":"stdout","time":60.183732759,"data":"    \"postings.bin\": 0.09332623081547257,\n"}
+,{"stream_name":"stdout","time":60.183740276,"data":"    \"files.bin+paths.bin\": 0.0036488024201168164\n"}
+,{"stream_name":"stdout","time":60.183744086,"data":"  },\n"}
+,{"stream_name":"stdout","time":60.183747735,"data":"  \"trusted_verify_s\": 3.840579666999986,\n"}
+,{"stream_name":"stdout","time":60.183751279,"data":"  \"trusted_verify\": {\n"}
+,{"stream_name":"stdout","time":60.18375468,"data":"    \"files\": 5054,\n"}
+,{"stream_name":"stdout","time":60.18375826,"data":"    \"keys\": 280471\n"}
+,{"stream_name":"stdout","time":60.183762079,"data":"  },\n"}
+,{"stream_name":"stdout","time":60.183765523,"data":"  \"seal\": \"2341b3d05cb99aeed69b1c3ab8f2e82572cb96af1ad13eb2578879933c730127\",\n"}
+,{"stream_name":"stdout","time":60.183769924,"data":"  \"exclusions\": {\n"}
+,{"stream_name":"stdout","time":60.18377394,"data":"    \"binary\": 143,\n"}
+,{"stream_name":"stdout","time":60.183777647,"data":"    \"content_not_utf8\": 19,\n"}
+,{"stream_name":"stdout","time":60.183781404,"data":"    \"symlink\": 4\n"}
+,{"stream_name":"stdout","time":60.183789807,"data":"  }\n"}
+,{"stream_name":"stdout","time":60.183793782,"data":"}\n"}
+,{"stream_name":"stdout","time":60.183818931,"data":"\n"}
+,{"stream_name":"stdout","time":60.183823074,"data":"\n"}
+,{"stream_name":"stdout","time":60.198239864,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/measure_build.py --corpus cpython --backend sparse --out indexes --seal-dir kaggle-seals --host-label kaggle-cpu --rep 1\n"}
+,{"stream_name":"stdout","time":307.133881456,"data":".3,\n"}
+,{"stream_name":"stdout","time":307.133928765,"data":"      719589\n"}
+,{"stream_name":"stdout","time":307.133935363,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.13394044,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.133945014,"data":"      112.3,\n"}
+,{"stream_name":"stdout","time":307.133949443,"data":"      725776\n"}
+,{"stream_name":"stdout","time":307.133953383,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.133956333,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.133959303,"data":"      113.3,\n"}
+,{"stream_name":"stdout","time":307.133962365,"data":"      733572\n"}
+,{"stream_name":"stdout","time":307.133965403,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.133968494,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.13397145,"data":"      114.3,\n"}
+,{"stream_name":"stdout","time":307.133974429,"data":"      738928\n"}
+,{"stream_name":"stdout","time":307.133977774,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.133980632,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.13398349,"data":"      115.3,\n"}
+,{"stream_name":"stdout","time":307.133987633,"data":"      745024\n"}
+,{"stream_name":"stdout","time":307.133992378,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.133997022,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134001605,"data":"      116.3,\n"}
+,{"stream_name":"stdout","time":307.134006394,"data":"      753388\n"}
+,{"stream_name":"stdout","time":307.134011312,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134015845,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134020394,"data":"      117.3,\n"}
+,{"stream_name":"stdout","time":307.134024744,"data":"      763924\n"}
+,{"stream_name":"stdout","time":307.134029419,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134034272,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134039095,"data":"      118.4,\n"}
+,{"stream_name":"stdout","time":307.134044253,"data":"      770648\n"}
+,{"stream_name":"stdout","time":307.134048891,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134053611,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134058274,"data":"      119.5,\n"}
+,{"stream_name":"stdout","time":307.134062926,"data":"      769640\n"}
+,{"stream_name":"stdout","time":307.134067279,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134071893,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134075005,"data":"      120.6,\n"}
+,{"stream_name":"stdout","time":307.134077919,"data":"      774981\n"}
+,{"stream_name":"stdout","time":307.134080833,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.13408443,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134088813,"data":"      121.7,\n"}
+,{"stream_name":"stdout","time":307.134093359,"data":"      771408\n"}
+,{"stream_name":"stdout","time":307.134098051,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134103094,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134108381,"data":"      122.7,\n"}
+,{"stream_name":"stdout","time":307.134125506,"data":"      771408\n"}
+,{"stream_name":"stdout","time":307.134129671,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134133342,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134136973,"data":"      123.7,\n"}
+,{"stream_name":"stdout","time":307.134140615,"data":"      771412\n"}
+,{"stream_name":"stdout","time":307.134144255,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134148141,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134151828,"data":"      124.7,\n"}
+,{"stream_name":"stdout","time":307.134155512,"data":"      771424\n"}
+,{"stream_name":"stdout","time":307.134159192,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134162796,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134166371,"data":"      125.7,\n"}
+,{"stream_name":"stdout","time":307.134170322,"data":"      771556\n"}
+,{"stream_name":"stdout","time":307.134173357,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134175907,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134179422,"data":"      126.7,\n"}
+,{"stream_name":"stdout","time":307.134182904,"data":"      812520\n"}
+,{"stream_name":"stdout","time":307.134186594,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134190282,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134194064,"data":"      127.7,\n"}
+,{"stream_name":"stdout","time":307.134197926,"data":"      673125\n"}
+,{"stream_name":"stdout","time":307.134201826,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134205942,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134209588,"data":"      128.7,\n"}
+,{"stream_name":"stdout","time":307.134213308,"data":"      673125\n"}
+,{"stream_name":"stdout","time":307.134217025,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134220655,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134224275,"data":"      129.7,\n"}
+,{"stream_name":"stdout","time":307.134228027,"data":"      673125\n"}
+,{"stream_name":"stdout","time":307.134231753,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134235721,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134239438,"data":"      130.7,\n"}
+,{"stream_name":"stdout","time":307.134243168,"data":"      679565\n"}
+,{"stream_name":"stdout","time":307.134246871,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134250443,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134254364,"data":"      131.7,\n"}
+,{"stream_name":"stdout","time":307.134258002,"data":"      680825\n"}
+,{"stream_name":"stdout","time":307.134261712,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134265501,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134267945,"data":"      132.7,\n"}
+,{"stream_name":"stdout","time":307.134270939,"data":"      682653\n"}
+,{"stream_name":"stdout","time":307.134274563,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134278263,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134282032,"data":"      133.7,\n"}
+,{"stream_name":"stdout","time":307.134285869,"data":"      682653\n"}
+,{"stream_name":"stdout","time":307.134289673,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134293762,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134299683,"data":"      134.8,\n"}
+,{"stream_name":"stdout","time":307.13430355,"data":"      594229\n"}
+,{"stream_name":"stdout","time":307.134307267,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134310957,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134318794,"data":"      135.8,\n"}
+,{"stream_name":"stdout","time":307.134322559,"data":"      614709\n"}
+,{"stream_name":"stdout","time":307.134326183,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.13433009,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134333775,"data":"      136.8,\n"}
+,{"stream_name":"stdout","time":307.134337467,"data":"      618845\n"}
+,{"stream_name":"stdout","time":307.134341135,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134344743,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134348455,"data":"      137.9,\n"}
+,{"stream_name":"stdout","time":307.134351978,"data":"      602721\n"}
+,{"stream_name":"stdout","time":307.134355315,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134358868,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134362367,"data":"      139.0,\n"}
+,{"stream_name":"stdout","time":307.134365739,"data":"      602724\n"}
+,{"stream_name":"stdout","time":307.134369358,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134373202,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134376414,"data":"      140.1,\n"}
+,{"stream_name":"stdout","time":307.134379775,"data":"      599937\n"}
+,{"stream_name":"stdout","time":307.134383155,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134386837,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134390624,"data":"      141.2,\n"}
+,{"stream_name":"stdout","time":307.13439406,"data":"      599937\n"}
+,{"stream_name":"stdout","time":307.134397202,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134413056,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134417489,"data":"      142.3,\n"}
+,{"stream_name":"stdout","time":307.134421251,"data":"      599937\n"}
+,{"stream_name":"stdout","time":307.134425168,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134428899,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134432571,"data":"      143.4,\n"}
+,{"stream_name":"stdout","time":307.13443625,"data":"      640901\n"}
+,{"stream_name":"stdout","time":307.134439885,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.13444349,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134447132,"data":"      144.5,\n"}
+,{"stream_name":"stdout","time":307.134450839,"data":"      640901\n"}
+,{"stream_name":"stdout","time":307.134454759,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134458462,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134462123,"data":"      145.6,\n"}
+,{"stream_name":"stdout","time":307.13446576,"data":"      640901\n"}
+,{"stream_name":"stdout","time":307.134469874,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134472424,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134474728,"data":"      146.7,\n"}
+,{"stream_name":"stdout","time":307.134477065,"data":"      642757\n"}
+,{"stream_name":"stdout","time":307.134479592,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134481922,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134484299,"data":"      147.8,\n"}
+,{"stream_name":"stdout","time":307.134486649,"data":"      594700\n"}
+,{"stream_name":"stdout","time":307.134488979,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134491274,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134493587,"data":"      148.9,\n"}
+,{"stream_name":"stdout","time":307.134495932,"data":"      554916\n"}
+,{"stream_name":"stdout","time":307.134498652,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134504783,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134507212,"data":"      150.2,\n"}
+,{"stream_name":"stdout","time":307.134509555,"data":"      76924\n"}
+,{"stream_name":"stdout","time":307.134512132,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134514493,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134516835,"data":"      151.5,\n"}
+,{"stream_name":"stdout","time":307.134522231,"data":"      76936\n"}
+,{"stream_name":"stdout","time":307.134524968,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134527412,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134529786,"data":"      152.9,\n"}
+,{"stream_name":"stdout","time":307.13453224,"data":"      77704\n"}
+,{"stream_name":"stdout","time":307.13453458,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134536991,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134541057,"data":"      155.1,\n"}
+,{"stream_name":"stdout","time":307.13454356,"data":"      77704\n"}
+,{"stream_name":"stdout","time":307.134546119,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.13454846,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.1345508,"data":"      156.6,\n"}
+,{"stream_name":"stdout","time":307.134553179,"data":"      77704\n"}
+,{"stream_name":"stdout","time":307.134555623,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.13455796,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134560297,"data":"      157.6,\n"}
+,{"stream_name":"stdout","time":307.134562624,"data":"      77716\n"}
+,{"stream_name":"stdout","time":307.134565178,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134567543,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134569901,"data":"      159.0,\n"}
+,{"stream_name":"stdout","time":307.134572295,"data":"      77716\n"}
+,{"stream_name":"stdout","time":307.134575347,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134577752,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134580211,"data":"      160.2,\n"}
+,{"stream_name":"stdout","time":307.1345827,"data":"      77716\n"}
+,{"stream_name":"stdout","time":307.134585315,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134587792,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134590295,"data":"      161.8,\n"}
+,{"stream_name":"stdout","time":307.134592751,"data":"      77716\n"}
+,{"stream_name":"stdout","time":307.134595457,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134597827,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.13460023,"data":"      163.2,\n"}
+,{"stream_name":"stdout","time":307.134603275,"data":"      77736\n"}
+,{"stream_name":"stdout","time":307.134605835,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134608328,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134610683,"data":"      164.6,\n"}
+,{"stream_name":"stdout","time":307.134613244,"data":"      77736\n"}
+,{"stream_name":"stdout","time":307.134615615,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.13461798,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134620285,"data":"      165.9,\n"}
+,{"stream_name":"stdout","time":307.134622616,"data":"      77736\n"}
+,{"stream_name":"stdout","time":307.134625228,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134628002,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134630347,"data":"      167.0,\n"}
+,{"stream_name":"stdout","time":307.134632737,"data":"      77736\n"}
+,{"stream_name":"stdout","time":307.134635133,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134651549,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134654059,"data":"      168.2,\n"}
+,{"stream_name":"stdout","time":307.134656461,"data":"      77736\n"}
+,{"stream_name":"stdout","time":307.134659052,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134662099,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.13466598,"data":"      169.2,\n"}
+,{"stream_name":"stdout","time":307.134669578,"data":"      77736\n"}
+,{"stream_name":"stdout","time":307.134673023,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134676639,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134680227,"data":"      170.7,\n"}
+,{"stream_name":"stdout","time":307.134683757,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134687587,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134691004,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134697536,"data":"      171.8,\n"}
+,{"stream_name":"stdout","time":307.134701316,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134705167,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134708652,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134712818,"data":"      173.0,\n"}
+,{"stream_name":"stdout","time":307.134717327,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.13472109,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134724571,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134728331,"data":"      175.3,\n"}
+,{"stream_name":"stdout","time":307.13473221,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.13473637,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134740442,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134744572,"data":"      176.7,\n"}
+,{"stream_name":"stdout","time":307.134748297,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134752157,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134755837,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134759532,"data":"      178.3,\n"}
+,{"stream_name":"stdout","time":307.134763199,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134766639,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134770219,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134773763,"data":"      180.0,\n"}
+,{"stream_name":"stdout","time":307.134777508,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134781412,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134785113,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134788779,"data":"      181.3,\n"}
+,{"stream_name":"stdout","time":307.134792572,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134811064,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134815565,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134819201,"data":"      183.2,\n"}
+,{"stream_name":"stdout","time":307.134823905,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134827756,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134831584,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134835256,"data":"      184.7,\n"}
+,{"stream_name":"stdout","time":307.134838909,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.13484257,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134846194,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134852537,"data":"      185.9,\n"}
+,{"stream_name":"stdout","time":307.134856614,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134860444,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134868901,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134872727,"data":"      187.6,\n"}
+,{"stream_name":"stdout","time":307.134875739,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134878129,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134880469,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134882802,"data":"      189.5,\n"}
+,{"stream_name":"stdout","time":307.134885409,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134888149,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134891611,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134895195,"data":"      190.5,\n"}
+,{"stream_name":"stdout","time":307.13489869,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134902539,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134906139,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134909613,"data":"      191.9,\n"}
+,{"stream_name":"stdout","time":307.134913656,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134917621,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134921352,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134924876,"data":"      193.4,\n"}
+,{"stream_name":"stdout","time":307.134928381,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134932033,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134935587,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134939144,"data":"      194.7,\n"}
+,{"stream_name":"stdout","time":307.134943352,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134947142,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134950842,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.13495454,"data":"      196.5,\n"}
+,{"stream_name":"stdout","time":307.134958228,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134961877,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134965572,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134969224,"data":"      197.9,\n"}
+,{"stream_name":"stdout","time":307.134973268,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134976992,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134980751,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134984431,"data":"      198.9,\n"}
+,{"stream_name":"stdout","time":307.134988108,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.134992047,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.134995743,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.134999337,"data":"      200.4,\n"}
+,{"stream_name":"stdout","time":307.135003231,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.135005708,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135008169,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.1350107,"data":"      201.5,\n"}
+,{"stream_name":"stdout","time":307.135013044,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.1350154,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135017763,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.1350201,"data":"      203.2,\n"}
+,{"stream_name":"stdout","time":307.135022656,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.135025066,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135027491,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.135029851,"data":"      204.8,\n"}
+,{"stream_name":"stdout","time":307.135032265,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.135038174,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135042141,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.135044545,"data":"      206.1,\n"}
+,{"stream_name":"stdout","time":307.1350471,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.135049452,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135051791,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.135054145,"data":"      207.3,\n"}
+,{"stream_name":"stdout","time":307.13505649,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.135058809,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135061192,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.1350635,"data":"      208.4,\n"}
+,{"stream_name":"stdout","time":307.135066053,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.1350685,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135071359,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.135074963,"data":"      209.5,\n"}
+,{"stream_name":"stdout","time":307.135078671,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.13508238,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135085986,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.135089573,"data":"      210.5,\n"}
+,{"stream_name":"stdout","time":307.135093554,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.135097422,"data":"    ],\n"}
+,{"stream_name":"stdout","time":307.135101114,"data":"    [\n"}
+,{"stream_name":"stdout","time":307.135104796,"data":"      211.7,\n"}
+,{"stream_name":"stdout","time":307.135108915,"data":"      77740\n"}
+,{"stream_name":"stdout","time":307.135112692,"data":"    ]\n"}
+,{"stream_name":"stdout","time":307.135116333,"data":"  ],\n"}
+,{"stream_name":"stdout","time":307.135120082,"data":"  \"memory_gate_kb\": 2097152,\n"}
+,{"stream_name":"stdout","time":307.135124273,"data":"  \"memory_gate_pass\": true,\n"}
+,{"stream_name":"stdout","time":307.135128134,"data":"  \"ru_maxrss_self_kb\": 80004,\n"}
+,{"stream_name":"stdout","time":307.135132089,"data":"  \"ru_maxrss_children_kb\": 362372,\n"}
+,{"stream_name":"stdout","time":307.13513602,"data":"  \"n_files\": 5054,\n"}
+,{"stream_name":"stdout","time":307.135139826,"data":"  \"text_bytes\": 103762264,\n"}
+,{"stream_name":"stdout","time":307.135143671,"data":"  \"n_keys\": 7128165,\n"}
+,{"stream_name":"stdout","time":307.135147466,"data":"  \"n_postings\": 29134204,\n"}
+,{"stream_name":"stdout","time":307.135151272,"data":"  \"n_runs\": 37,\n"}
+,{"stream_name":"stdout","time":307.135155289,"data":"  \"merge_passes\": 1,\n"}
+,{"stream_name":"stdout","time":307.135159213,"data":"  \"peak_run_bytes\": 14573088,\n"}
+,{"stream_name":"stdout","time":307.135163129,"data":"  \"total_run_bytes\": 354223404,\n"}
+,{"stream_name":"stdout","time":307.135166804,"data":"  \"bytes\": {\n"}
+,{"stream_name":"stdout","time":307.135169293,"data":"    \"lookup.bin\": 171075976,\n"}
+,{"stream_name":"stdout","time":307.135171784,"data":"    \"postings.bin\": 39775148,\n"}
+,{"stream_name":"stdout","time":307.135174262,"data":"    \"files.bin+paths.bin\": 378608\n"}
+,{"stream_name":"stdout","time":307.13517676,"data":"  },\n"}
+,{"stream_name":"stdout","time":307.135179307,"data":"  \"bytes_share_of_text\": {\n"}
+,{"stream_name":"stdout","time":307.135182117,"data":"    \"lookup.bin\": 1.6487301780539407,\n"}
+,{"stream_name":"stdout","time":307.135184742,"data":"    \"postings.bin\": 0.38332960815118683,\n"}
+,{"stream_name":"stdout","time":307.135187246,"data":"    \"files.bin+paths.bin\": 0.0036488024201168164\n"}
+,{"stream_name":"stdout","time":307.135193229,"data":"  },\n"}
+,{"stream_name":"stdout","time":307.135195749,"data":"  \"trusted_verify_s\": 34.38221644200007,\n"}
+,{"stream_name":"stdout","time":307.135198325,"data":"  \"trusted_verify\": {\n"}
+,{"stream_name":"stdout","time":307.135200882,"data":"    \"files\": 5054,\n"}
+,{"stream_name":"stdout","time":307.135203514,"data":"    \"keys\": 7128165\n"}
+,{"stream_name":"stdout","time":307.135206024,"data":"  },\n"}
+,{"stream_name":"stdout","time":307.135208436,"data":"  \"seal\": \"5bfc7ce010c542fe7f65858a2280bb70be818a1af513d894c44997e18d956678\",\n"}
+,{"stream_name":"stdout","time":307.135211111,"data":"  \"exclusions\": {\n"}
+,{"stream_name":"stdout","time":307.135213576,"data":"    \"binary\": 143,\n"}
+,{"stream_name":"stdout","time":307.135216075,"data":"    \"content_not_utf8\": 19,\n"}
+,{"stream_name":"stdout","time":307.135218549,"data":"    \"symlink\": 4\n"}
+,{"stream_name":"stdout","time":307.135220994,"data":"  }\n"}
+,{"stream_name":"stdout","time":307.135223559,"data":"}\n"}
+,{"stream_name":"stdout","time":307.135226044,"data":"\n"}
+,{"stream_name":"stdout","time":307.135228384,"data":"\n"}
+,{"stream_name":"stdout","time":307.150834455,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/measure_build.py --corpus kubernetes --backend trigram --out indexes --seal-dir kaggle-seals --host-label kaggle-cpu --rep 1 --fresh\n"}
+,{"stream_name":"stdout","time":425.302728012,"data":"33786\n"}
+,{"stream_name":"stdout","time":425.302947811,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.302955881,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.302960859,"data":"      17.9,\n"}
+,{"stream_name":"stdout","time":425.302965661,"data":"      183741\n"}
+,{"stream_name":"stdout","time":425.302970375,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30297498,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30297995,"data":"      19.0,\n"}
+,{"stream_name":"stdout","time":425.302983232,"data":"      212099\n"}
+,{"stream_name":"stdout","time":425.302986202,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30298908,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.302992126,"data":"      20.0,\n"}
+,{"stream_name":"stdout","time":425.302996416,"data":"      272921\n"}
+,{"stream_name":"stdout","time":425.303000854,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303005448,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303010326,"data":"      21.0,\n"}
+,{"stream_name":"stdout","time":425.303015286,"data":"      315937\n"}
+,{"stream_name":"stdout","time":425.303020077,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303024841,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303029358,"data":"      22.1,\n"}
+,{"stream_name":"stdout","time":425.303034011,"data":"      327077\n"}
+,{"stream_name":"stdout","time":425.303038291,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30304285,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303047693,"data":"      23.2,\n"}
+,{"stream_name":"stdout","time":425.303052434,"data":"      360849\n"}
+,{"stream_name":"stdout","time":425.30305714,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303061768,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303066398,"data":"      24.3,\n"}
+,{"stream_name":"stdout","time":425.303071097,"data":"      349399\n"}
+,{"stream_name":"stdout","time":425.303075741,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303080635,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303097505,"data":"      25.4,\n"}
+,{"stream_name":"stdout","time":425.303101754,"data":"      362416\n"}
+,{"stream_name":"stdout","time":425.303105581,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303109384,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30311328,"data":"      26.5,\n"}
+,{"stream_name":"stdout","time":425.303117203,"data":"      355981\n"}
+,{"stream_name":"stdout","time":425.30312111,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303124842,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303128956,"data":"      27.6,\n"}
+,{"stream_name":"stdout","time":425.303132708,"data":"      377681\n"}
+,{"stream_name":"stdout","time":425.303136378,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303140014,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303143653,"data":"      28.7,\n"}
+,{"stream_name":"stdout","time":425.303147314,"data":"      407320\n"}
+,{"stream_name":"stdout","time":425.303150971,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303154571,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303158462,"data":"      29.7,\n"}
+,{"stream_name":"stdout","time":425.303162162,"data":"      403889\n"}
+,{"stream_name":"stdout","time":425.303165858,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303169503,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30317316,"data":"      30.8,\n"}
+,{"stream_name":"stdout","time":425.303176864,"data":"      409560\n"}
+,{"stream_name":"stdout","time":425.303180934,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303183475,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303186445,"data":"      31.8,\n"}
+,{"stream_name":"stdout","time":425.30319007,"data":"      401261\n"}
+,{"stream_name":"stdout","time":425.303194877,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303198822,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303202677,"data":"      32.8,\n"}
+,{"stream_name":"stdout","time":425.303206737,"data":"      395349\n"}
+,{"stream_name":"stdout","time":425.303210731,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303214541,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303218474,"data":"      33.8,\n"}
+,{"stream_name":"stdout","time":425.303222209,"data":"      390368\n"}
+,{"stream_name":"stdout","time":425.303225942,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303229638,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303233302,"data":"      34.8,\n"}
+,{"stream_name":"stdout","time":425.303236942,"data":"      416444\n"}
+,{"stream_name":"stdout","time":425.30324063,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303244238,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303248123,"data":"      35.8,\n"}
+,{"stream_name":"stdout","time":425.303251908,"data":"      424672\n"}
+,{"stream_name":"stdout","time":425.303255603,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303259304,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303262939,"data":"      36.9,\n"}
+,{"stream_name":"stdout","time":425.303266574,"data":"      416569\n"}
+,{"stream_name":"stdout","time":425.303270273,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303274406,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303277067,"data":"      38.0,\n"}
+,{"stream_name":"stdout","time":425.303280028,"data":"      421912\n"}
+,{"stream_name":"stdout","time":425.303283624,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303287287,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303295954,"data":"      39.1,\n"}
+,{"stream_name":"stdout","time":425.303300192,"data":"      414604\n"}
+,{"stream_name":"stdout","time":425.303304025,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303307648,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303311687,"data":"      40.2,\n"}
+,{"stream_name":"stdout","time":425.303315374,"data":"      404740\n"}
+,{"stream_name":"stdout","time":425.303319103,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303322803,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303326476,"data":"      41.3,\n"}
+,{"stream_name":"stdout","time":425.303330114,"data":"      410936\n"}
+,{"stream_name":"stdout","time":425.303333715,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303337314,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303342805,"data":"      42.4,\n"}
+,{"stream_name":"stdout","time":425.303346607,"data":"      419625\n"}
+,{"stream_name":"stdout","time":425.303350395,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303354105,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303357725,"data":"      43.5,\n"}
+,{"stream_name":"stdout","time":425.303361334,"data":"      452509\n"}
+,{"stream_name":"stdout","time":425.303364894,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30336834,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303372525,"data":"      44.6,\n"}
+,{"stream_name":"stdout","time":425.303376635,"data":"      444821\n"}
+,{"stream_name":"stdout","time":425.303380278,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30338397,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303387598,"data":"      45.7,\n"}
+,{"stream_name":"stdout","time":425.303391515,"data":"      460949\n"}
+,{"stream_name":"stdout","time":425.303395475,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30339943,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303403848,"data":"      46.8,\n"}
+,{"stream_name":"stdout","time":425.303407568,"data":"      434357\n"}
+,{"stream_name":"stdout","time":425.303411349,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303415003,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303418687,"data":"      47.9,\n"}
+,{"stream_name":"stdout","time":425.30342233,"data":"      428644\n"}
+,{"stream_name":"stdout","time":425.303425997,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303429623,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303433576,"data":"      49.0,\n"}
+,{"stream_name":"stdout","time":425.303437279,"data":"      440300\n"}
+,{"stream_name":"stdout","time":425.303441011,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303444672,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303448291,"data":"      50.1,\n"}
+,{"stream_name":"stdout","time":425.303451938,"data":"      452056\n"}
+,{"stream_name":"stdout","time":425.303455654,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303459198,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303463157,"data":"      51.1,\n"}
+,{"stream_name":"stdout","time":425.303465742,"data":"      436780\n"}
+,{"stream_name":"stdout","time":425.303468686,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30347219,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303475926,"data":"      52.1,\n"}
+,{"stream_name":"stdout","time":425.303479452,"data":"      451432\n"}
+,{"stream_name":"stdout","time":425.303483327,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303491285,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303495438,"data":"      53.1,\n"}
+,{"stream_name":"stdout","time":425.303499257,"data":"      421805\n"}
+,{"stream_name":"stdout","time":425.303502887,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303506556,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303510195,"data":"      54.1,\n"}
+,{"stream_name":"stdout","time":425.303513857,"data":"      447568\n"}
+,{"stream_name":"stdout","time":425.303560167,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303564663,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303568673,"data":"      55.1,\n"}
+,{"stream_name":"stdout","time":425.303572344,"data":"      467185\n"}
+,{"stream_name":"stdout","time":425.303576338,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303580081,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30358369,"data":"      56.1,\n"}
+,{"stream_name":"stdout","time":425.303588068,"data":"      459381\n"}
+,{"stream_name":"stdout","time":425.303591685,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303595602,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303599557,"data":"      57.1,\n"}
+,{"stream_name":"stdout","time":425.303603282,"data":"      465629\n"}
+,{"stream_name":"stdout","time":425.303607008,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30361332,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30361732,"data":"      58.2,\n"}
+,{"stream_name":"stdout","time":425.303621289,"data":"      453161\n"}
+,{"stream_name":"stdout","time":425.303625059,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303628727,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303632412,"data":"      59.3,\n"}
+,{"stream_name":"stdout","time":425.303636167,"data":"      460185\n"}
+,{"stream_name":"stdout","time":425.303639822,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303644735,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303648477,"data":"      60.4,\n"}
+,{"stream_name":"stdout","time":425.303652427,"data":"      460364\n"}
+,{"stream_name":"stdout","time":425.303656267,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303659795,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303662959,"data":"      61.5,\n"}
+,{"stream_name":"stdout","time":425.303666667,"data":"      460368\n"}
+,{"stream_name":"stdout","time":425.30367039,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303674219,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30367776,"data":"      62.6,\n"}
+,{"stream_name":"stdout","time":425.30368189,"data":"      447993\n"}
+,{"stream_name":"stdout","time":425.303687516,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303691593,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303695243,"data":"      63.7,\n"}
+,{"stream_name":"stdout","time":425.303698919,"data":"      452409\n"}
+,{"stream_name":"stdout","time":425.30370257,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303706171,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303709809,"data":"      64.7,\n"}
+,{"stream_name":"stdout","time":425.30371386,"data":"      469580\n"}
+,{"stream_name":"stdout","time":425.303717608,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303721279,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303724955,"data":"      65.8,\n"}
+,{"stream_name":"stdout","time":425.303728574,"data":"      454917\n"}
+,{"stream_name":"stdout","time":425.303732287,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303740471,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303744347,"data":"      66.9,\n"}
+,{"stream_name":"stdout","time":425.303748239,"data":"      454073\n"}
+,{"stream_name":"stdout","time":425.303752136,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303754711,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303757748,"data":"      68.0,\n"}
+,{"stream_name":"stdout","time":425.303761435,"data":"      97960\n"}
+,{"stream_name":"stdout","time":425.303765004,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303768702,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303772194,"data":"      69.1,\n"}
+,{"stream_name":"stdout","time":425.303776334,"data":"      97992\n"}
+,{"stream_name":"stdout","time":425.303780216,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303785917,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303789789,"data":"      70.3,\n"}
+,{"stream_name":"stdout","time":425.303793435,"data":"      98760\n"}
+,{"stream_name":"stdout","time":425.303811742,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303816282,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303820165,"data":"      71.5,\n"}
+,{"stream_name":"stdout","time":425.3038239,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303827601,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303831235,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303834926,"data":"      72.6,\n"}
+,{"stream_name":"stdout","time":425.303838532,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303842151,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303845989,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303849809,"data":"      73.6,\n"}
+,{"stream_name":"stdout","time":425.303853399,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303856945,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30386039,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303863804,"data":"      74.7,\n"}
+,{"stream_name":"stdout","time":425.303913047,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303920303,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303924173,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303927976,"data":"      75.8,\n"}
+,{"stream_name":"stdout","time":425.303931765,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303935482,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30393912,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303942782,"data":"      76.9,\n"}
+,{"stream_name":"stdout","time":425.303947047,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303950879,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303954574,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303958247,"data":"      78.0,\n"}
+,{"stream_name":"stdout","time":425.303961749,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303965554,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303969879,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303972839,"data":"      79.0,\n"}
+,{"stream_name":"stdout","time":425.303975402,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303977815,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303980263,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303982732,"data":"      80.0,\n"}
+,{"stream_name":"stdout","time":425.303985068,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.303987409,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.303994398,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.303996823,"data":"      81.1,\n"}
+,{"stream_name":"stdout","time":425.303999403,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304001813,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304004638,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304007019,"data":"      82.3,\n"}
+,{"stream_name":"stdout","time":425.304009364,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.30401172,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304014266,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304016623,"data":"      83.4,\n"}
+,{"stream_name":"stdout","time":425.304019204,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304021634,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304024116,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304026492,"data":"      84.5,\n"}
+,{"stream_name":"stdout","time":425.304028847,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304031175,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304033591,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304035914,"data":"      85.7,\n"}
+,{"stream_name":"stdout","time":425.304038471,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.30404086,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304043296,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304045674,"data":"      86.8,\n"}
+,{"stream_name":"stdout","time":425.304048018,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304050365,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304052732,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304055053,"data":"      87.8,\n"}
+,{"stream_name":"stdout","time":425.304057618,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304059996,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304062452,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304064915,"data":"      88.8,\n"}
+,{"stream_name":"stdout","time":425.304067259,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304069585,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304071931,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304074294,"data":"      90.0,\n"}
+,{"stream_name":"stdout","time":425.30407686,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304079247,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304081628,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304084087,"data":"      91.1,\n"}
+,{"stream_name":"stdout","time":425.304086803,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304089163,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.30409147,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304093787,"data":"      92.3,\n"}
+,{"stream_name":"stdout","time":425.304096419,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304098878,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304101319,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304103761,"data":"      93.3,\n"}
+,{"stream_name":"stdout","time":425.304106196,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304108556,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304110856,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30411317,"data":"      94.4,\n"}
+,{"stream_name":"stdout","time":425.30411581,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304121241,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304123863,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304126246,"data":"      95.5,\n"}
+,{"stream_name":"stdout","time":425.304128599,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.30413092,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304133239,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304135569,"data":"      96.7,\n"}
+,{"stream_name":"stdout","time":425.304138119,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304140508,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304142898,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304145296,"data":"      97.9,\n"}
+,{"stream_name":"stdout","time":425.304147649,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304149976,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304152334,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304154676,"data":"      98.9,\n"}
+,{"stream_name":"stdout","time":425.304157241,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304159629,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304161987,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304164359,"data":"      100.1,\n"}
+,{"stream_name":"stdout","time":425.30416672,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304169047,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304171383,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304173747,"data":"      101.2,\n"}
+,{"stream_name":"stdout","time":425.304178567,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304180999,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304183352,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304185723,"data":"      102.4,\n"}
+,{"stream_name":"stdout","time":425.304188085,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304190404,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304192708,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304195028,"data":"      103.5,\n"}
+,{"stream_name":"stdout","time":425.304197631,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304200017,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304202385,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304204761,"data":"      104.5,\n"}
+,{"stream_name":"stdout","time":425.3042071,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304209425,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304211751,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.304214068,"data":"      105.7,\n"}
+,{"stream_name":"stdout","time":425.304217239,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.304220991,"data":"    ],\n"}
+,{"stream_name":"stdout","time":425.304224543,"data":"    [\n"}
+,{"stream_name":"stdout","time":425.30422808,"data":"      106.9,\n"}
+,{"stream_name":"stdout","time":425.304231885,"data":"      98776\n"}
+,{"stream_name":"stdout","time":425.30423529,"data":"    ]\n"}
+,{"stream_name":"stdout","time":425.304238804,"data":"  ],\n"}
+,{"stream_name":"stdout","time":425.304242427,"data":"  \"memory_gate_kb\": 2097152,\n"}
+,{"stream_name":"stdout","time":425.304246521,"data":"  \"memory_gate_pass\": true,\n"}
+,{"stream_name":"stdout","time":425.304250478,"data":"  \"ru_maxrss_self_kb\": 101140,\n"}
+,{"stream_name":"stdout","time":425.304254303,"data":"  \"ru_maxrss_children_kb\": 174800,\n"}
+,{"stream_name":"stdout","time":425.304258382,"data":"  \"n_files\": 27022,\n"}
+,{"stream_name":"stdout","time":425.304266388,"data":"  \"text_bytes\": 236191938,\n"}
+,{"stream_name":"stdout","time":425.304270332,"data":"  \"n_keys\": 312308,\n"}
+,{"stream_name":"stdout","time":425.304274121,"data":"  \"n_postings\": 26099369,\n"}
+,{"stream_name":"stdout","time":425.30427789,"data":"  \"n_runs\": 44,\n"}
+,{"stream_name":"stdout","time":425.304282004,"data":"  \"merge_passes\": 1,\n"}
+,{"stream_name":"stdout","time":425.304285854,"data":"  \"peak_run_bytes\": 12026220,\n"}
+,{"stream_name":"stdout","time":425.304289704,"data":"  \"total_run_bytes\": 313192428,\n"}
+,{"stream_name":"stdout","time":425.304293568,"data":"  \"bytes\": {\n"}
+,{"stream_name":"stdout","time":425.304297349,"data":"    \"lookup.bin\": 7495408,\n"}
+,{"stream_name":"stdout","time":425.304301154,"data":"    \"postings.bin\": 28002083,\n"}
+,{"stream_name":"stdout","time":425.30430495,"data":"    \"files.bin+paths.bin\": 2961298\n"}
+,{"stream_name":"stdout","time":425.30430897,"data":"  },\n"}
+,{"stream_name":"stdout","time":425.304313102,"data":"  \"bytes_share_of_text\": {\n"}
+,{"stream_name":"stdout","time":425.304315772,"data":"    \"lookup.bin\": 0.03173439391483379,\n"}
+,{"stream_name":"stdout","time":425.30431838,"data":"    \"postings.bin\": 0.11855647249060634,\n"}
+,{"stream_name":"stdout","time":425.3043209,"data":"    \"files.bin+paths.bin\": 0.012537676031939752\n"}
+,{"stream_name":"stdout","time":425.304323455,"data":"  },\n"}
+,{"stream_name":"stdout","time":425.30432581,"data":"  \"trusted_verify_s\": 10.862796085000014,\n"}
+,{"stream_name":"stdout","time":425.30432836,"data":"  \"trusted_verify\": {\n"}
+,{"stream_name":"stdout","time":425.3043308,"data":"    \"files\": 27022,\n"}
+,{"stream_name":"stdout","time":425.304333447,"data":"    \"keys\": 312308\n"}
+,{"stream_name":"stdout","time":425.304335964,"data":"  },\n"}
+,{"stream_name":"stdout","time":425.304338387,"data":"  \"seal\": \"f9165d1ff5f34104735a6858fc1c688d4764a4893ffdbf5bca32675eee0b2523\",\n"}
+,{"stream_name":"stdout","time":425.30434111,"data":"  \"exclusions\": {\n"}
+,{"stream_name":"stdout","time":425.304343572,"data":"    \"binary\": 568,\n"}
+,{"stream_name":"stdout","time":425.304346003,"data":"    \"content_not_utf8\": 2,\n"}
+,{"stream_name":"stdout","time":425.304348496,"data":"    \"symlink\": 5\n"}
+,{"stream_name":"stdout","time":425.304350978,"data":"  }\n"}
+,{"stream_name":"stdout","time":425.304353543,"data":"}\n"}
+,{"stream_name":"stdout","time":425.304355957,"data":"\n"}
+,{"stream_name":"stdout","time":425.304358365,"data":"\n"}
+,{"stream_name":"stdout","time":425.320544455,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/measure_build.py --corpus kubernetes --backend sparse --out indexes --seal-dir kaggle-seals --host-label kaggle-cpu --rep 1\n"}
+,{"stream_name":"stdout","time":986.571754152,"data":"    112892\n"}
+,{"stream_name":"stdout","time":986.571838972,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571847531,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571852366,"data":"      424.0,\n"}
+,{"stream_name":"stdout","time":986.571857077,"data":"      114064\n"}
+,{"stream_name":"stdout","time":986.571861969,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571865097,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.57186813,"data":"      425.2,\n"}
+,{"stream_name":"stdout","time":986.571871287,"data":"      113904\n"}
+,{"stream_name":"stdout","time":986.571874166,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571877033,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571891562,"data":"      426.3,\n"}
+,{"stream_name":"stdout","time":986.57189438,"data":"      77236\n"}
+,{"stream_name":"stdout","time":986.571896713,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571899046,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571901375,"data":"      427.3,\n"}
+,{"stream_name":"stdout","time":986.571903973,"data":"      79192\n"}
+,{"stream_name":"stdout","time":986.571906339,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571908686,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571911026,"data":"      428.4,\n"}
+,{"stream_name":"stdout","time":986.571913463,"data":"      78000\n"}
+,{"stream_name":"stdout","time":986.571915818,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571918137,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571920467,"data":"      429.6,\n"}
+,{"stream_name":"stdout","time":986.571923278,"data":"      77244\n"}
+,{"stream_name":"stdout","time":986.57192582,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571928193,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571930557,"data":"      430.7,\n"}
+,{"stream_name":"stdout","time":986.571932988,"data":"      78216\n"}
+,{"stream_name":"stdout","time":986.571935329,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571937658,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571940036,"data":"      431.8,\n"}
+,{"stream_name":"stdout","time":986.571969537,"data":"      78916\n"}
+,{"stream_name":"stdout","time":986.571971983,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571974317,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571976652,"data":"      432.9,\n"}
+,{"stream_name":"stdout","time":986.571978987,"data":"      77292\n"}
+,{"stream_name":"stdout","time":986.571981318,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571983653,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.571985958,"data":"      434.0,\n"}
+,{"stream_name":"stdout","time":986.571988502,"data":"      78184\n"}
+,{"stream_name":"stdout","time":986.571990874,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.571993191,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.57199565,"data":"      435.2,\n"}
+,{"stream_name":"stdout","time":986.571997954,"data":"      78000\n"}
+,{"stream_name":"stdout","time":986.572000369,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572002674,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572005002,"data":"      436.2,\n"}
+,{"stream_name":"stdout","time":986.572007526,"data":"      77260\n"}
+,{"stream_name":"stdout","time":986.572009972,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572012318,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572014627,"data":"      437.2,\n"}
+,{"stream_name":"stdout","time":986.572017053,"data":"      77224\n"}
+,{"stream_name":"stdout","time":986.572019569,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572021978,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572024268,"data":"      438.3,\n"}
+,{"stream_name":"stdout","time":986.572026801,"data":"      78540\n"}
+,{"stream_name":"stdout","time":986.572029535,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572031978,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572034338,"data":"      439.4,\n"}
+,{"stream_name":"stdout","time":986.57203666,"data":"      78000\n"}
+,{"stream_name":"stdout","time":986.572038978,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572041261,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572046461,"data":"      440.4,\n"}
+,{"stream_name":"stdout","time":986.572049223,"data":"      78000\n"}
+,{"stream_name":"stdout","time":986.572051609,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572053933,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.5720563,"data":"      441.5,\n"}
+,{"stream_name":"stdout","time":986.572058653,"data":"      78000\n"}
+,{"stream_name":"stdout","time":986.572061012,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572063314,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572065645,"data":"      442.7,\n"}
+,{"stream_name":"stdout","time":986.572068189,"data":"      78000\n"}
+,{"stream_name":"stdout","time":986.572070584,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572072918,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572075262,"data":"      443.7,\n"}
+,{"stream_name":"stdout","time":986.572077652,"data":"      78000\n"}
+,{"stream_name":"stdout","time":986.57207999,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572082258,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572084553,"data":"      444.7,\n"}
+,{"stream_name":"stdout","time":986.572087111,"data":"      78712\n"}
+,{"stream_name":"stdout","time":986.572089498,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57209181,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572094172,"data":"      445.8,\n"}
+,{"stream_name":"stdout","time":986.572096493,"data":"      79724\n"}
+,{"stream_name":"stdout","time":986.572098821,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572101079,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572103379,"data":"      446.9,\n"}
+,{"stream_name":"stdout","time":986.5721059,"data":"      78196\n"}
+,{"stream_name":"stdout","time":986.572108258,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57211057,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572113046,"data":"      448.3,\n"}
+,{"stream_name":"stdout","time":986.572115359,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57211767,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572119967,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572122247,"data":"      449.6,\n"}
+,{"stream_name":"stdout","time":986.572124768,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57212712,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572129438,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572131757,"data":"      450.8,\n"}
+,{"stream_name":"stdout","time":986.57213409,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572136475,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57213886,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.57214125,"data":"      452.0,\n"}
+,{"stream_name":"stdout","time":986.57214379,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572146232,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57214855,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572150891,"data":"      453.2,\n"}
+,{"stream_name":"stdout","time":986.57215331,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572155686,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572157966,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572160336,"data":"      454.4,\n"}
+,{"stream_name":"stdout","time":986.572162858,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57216524,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572169536,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572171979,"data":"      455.4,\n"}
+,{"stream_name":"stdout","time":986.572174353,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572176719,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57217905,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572181368,"data":"      456.5,\n"}
+,{"stream_name":"stdout","time":986.572183905,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572186298,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572188657,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572191004,"data":"      457.6,\n"}
+,{"stream_name":"stdout","time":986.572193356,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572195724,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572198046,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572200366,"data":"      458.7,\n"}
+,{"stream_name":"stdout","time":986.572202944,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572205318,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572207653,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572210023,"data":"      459.8,\n"}
+,{"stream_name":"stdout","time":986.572212368,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572214704,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572217005,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572219338,"data":"      460.8,\n"}
+,{"stream_name":"stdout","time":986.572223062,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572225594,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572227933,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572230308,"data":"      462.1,\n"}
+,{"stream_name":"stdout","time":986.572232679,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572235054,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572237374,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572239693,"data":"      463.3,\n"}
+,{"stream_name":"stdout","time":986.572242412,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57224478,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572247099,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572249448,"data":"      464.5,\n"}
+,{"stream_name":"stdout","time":986.572251778,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572254169,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572256457,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572258753,"data":"      465.5,\n"}
+,{"stream_name":"stdout","time":986.572261319,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572263699,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572265993,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.57226833,"data":"      466.6,\n"}
+,{"stream_name":"stdout","time":986.572270664,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572272991,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57227528,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572277567,"data":"      467.7,\n"}
+,{"stream_name":"stdout","time":986.572280101,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572282478,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572284793,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572287142,"data":"      468.9,\n"}
+,{"stream_name":"stdout","time":986.572289473,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57229207,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572299372,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572303033,"data":"      469.9,\n"}
+,{"stream_name":"stdout","time":986.572306902,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572310446,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572314203,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572317872,"data":"      470.9,\n"}
+,{"stream_name":"stdout","time":986.572321303,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572324706,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572328063,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572331703,"data":"      472.2,\n"}
+,{"stream_name":"stdout","time":986.572335502,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572339322,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572343055,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572346742,"data":"      473.3,\n"}
+,{"stream_name":"stdout","time":986.57235037,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572364367,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57236705,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572369736,"data":"      474.3,\n"}
+,{"stream_name":"stdout","time":986.572372118,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572374586,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572376917,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572379314,"data":"      475.5,\n"}
+,{"stream_name":"stdout","time":986.572381664,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.5723841,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572386394,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572388913,"data":"      476.7,\n"}
+,{"stream_name":"stdout","time":986.572391386,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572393757,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57239608,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572399162,"data":"      477.8,\n"}
+,{"stream_name":"stdout","time":986.572403131,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572406723,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57241013,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572413994,"data":"      478.9,\n"}
+,{"stream_name":"stdout","time":986.57241765,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572421518,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572426794,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572430804,"data":"      479.9,\n"}
+,{"stream_name":"stdout","time":986.572434707,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572438495,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572442135,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572446097,"data":"      480.9,\n"}
+,{"stream_name":"stdout","time":986.572449563,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572453288,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57245669,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572460356,"data":"      482.0,\n"}
+,{"stream_name":"stdout","time":986.572463684,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572468366,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572473364,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572484566,"data":"      483.2,\n"}
+,{"stream_name":"stdout","time":986.572489636,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572492162,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572500529,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572505482,"data":"      484.5,\n"}
+,{"stream_name":"stdout","time":986.572509248,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572512754,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572516896,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572520646,"data":"      485.6,\n"}
+,{"stream_name":"stdout","time":986.572524696,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572528566,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572531963,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572535769,"data":"      486.8,\n"}
+,{"stream_name":"stdout","time":986.572539502,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572543143,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572546997,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572550623,"data":"      488.0,\n"}
+,{"stream_name":"stdout","time":986.572554341,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57255808,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57256172,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572565347,"data":"      489.0,\n"}
+,{"stream_name":"stdout","time":986.572569002,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572572465,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572576477,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572579575,"data":"      490.1,\n"}
+,{"stream_name":"stdout","time":986.572581973,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57258469,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572587027,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572589357,"data":"      491.1,\n"}
+,{"stream_name":"stdout","time":986.572592136,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572595733,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572599531,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572603129,"data":"      492.2,\n"}
+,{"stream_name":"stdout","time":986.572607003,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572610941,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572614778,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572618877,"data":"      493.2,\n"}
+,{"stream_name":"stdout","time":986.572623067,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572626483,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.57263042,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572634191,"data":"      494.3,\n"}
+,{"stream_name":"stdout","time":986.572637953,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572641696,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572645308,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572648954,"data":"      495.3,\n"}
+,{"stream_name":"stdout","time":986.572652669,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572656412,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572660356,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572664078,"data":"      496.4,\n"}
+,{"stream_name":"stdout","time":986.572667809,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572671548,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572675188,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572678959,"data":"      497.5,\n"}
+,{"stream_name":"stdout","time":986.572682972,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572690434,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572694338,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572697797,"data":"      498.5,\n"}
+,{"stream_name":"stdout","time":986.572701539,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572705448,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572709302,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572713338,"data":"      499.6,\n"}
+,{"stream_name":"stdout","time":986.572717248,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572720602,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572724456,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.57272813,"data":"      500.7,\n"}
+,{"stream_name":"stdout","time":986.572731854,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572735534,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572739145,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572743022,"data":"      501.8,\n"}
+,{"stream_name":"stdout","time":986.572746674,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572753513,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572757615,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572761307,"data":"      503.0,\n"}
+,{"stream_name":"stdout","time":986.572765056,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.57276879,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572772367,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572776382,"data":"      504.0,\n"}
+,{"stream_name":"stdout","time":986.57277893,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572781942,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572785702,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572789371,"data":"      505.2,\n"}
+,{"stream_name":"stdout","time":986.572793231,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572811019,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572814722,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.57281861,"data":"      506.4,\n"}
+,{"stream_name":"stdout","time":986.57282282,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572826607,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572830494,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572834254,"data":"      507.6,\n"}
+,{"stream_name":"stdout","time":986.572837923,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572841654,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572845336,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572848986,"data":"      508.6,\n"}
+,{"stream_name":"stdout","time":986.572852981,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572856722,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572860532,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572864306,"data":"      509.7,\n"}
+,{"stream_name":"stdout","time":986.572867942,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572871687,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572875327,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572878969,"data":"      510.8,\n"}
+,{"stream_name":"stdout","time":986.572882936,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572886872,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572890497,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572893879,"data":"      512.0,\n"}
+,{"stream_name":"stdout","time":986.572897439,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572906235,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572910256,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572914159,"data":"      513.1,\n"}
+,{"stream_name":"stdout","time":986.572918251,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572922197,"data":"    ],\n"}
+,{"stream_name":"stdout","time":986.572925542,"data":"    [\n"}
+,{"stream_name":"stdout","time":986.572929246,"data":"      514.2,\n"}
+,{"stream_name":"stdout","time":986.572932967,"data":"      66608\n"}
+,{"stream_name":"stdout","time":986.572936619,"data":"    ]\n"}
+,{"stream_name":"stdout","time":986.572940259,"data":"  ],\n"}
+,{"stream_name":"stdout","time":986.572950814,"data":"  \"memory_gate_kb\": 2097152,\n"}
+,{"stream_name":"stdout","time":986.572954815,"data":"  \"memory_gate_pass\": true,\n"}
+,{"stream_name":"stdout","time":986.572958643,"data":"  \"ru_maxrss_self_kb\": 116668,\n"}
+,{"stream_name":"stdout","time":986.572964774,"data":"  \"ru_maxrss_children_kb\": 273544,\n"}
+,{"stream_name":"stdout","time":986.572968897,"data":"  \"n_files\": 27022,\n"}
+,{"stream_name":"stdout","time":986.572972739,"data":"  \"text_bytes\": 236191938,\n"}
+,{"stream_name":"stdout","time":986.572976593,"data":"  \"n_keys\": 6872252,\n"}
+,{"stream_name":"stdout","time":986.572981057,"data":"  \"n_postings\": 70275615,\n"}
+,{"stream_name":"stdout","time":986.572983974,"data":"  \"n_runs\": 85,\n"}
+,{"stream_name":"stdout","time":986.572987072,"data":"  \"merge_passes\": 2,\n"}
+,{"stream_name":"stdout","time":986.572990913,"data":"  \"peak_run_bytes\": 13056468,\n"}
+,{"stream_name":"stdout","time":986.572994992,"data":"  \"total_run_bytes\": 843307380,\n"}
+,{"stream_name":"stdout","time":986.572998924,"data":"  \"bytes\": {\n"}
+,{"stream_name":"stdout","time":986.573002654,"data":"    \"lookup.bin\": 164934064,\n"}
+,{"stream_name":"stdout","time":986.573006857,"data":"    \"postings.bin\": 86966121,\n"}
+,{"stream_name":"stdout","time":986.573011028,"data":"    \"files.bin+paths.bin\": 2961298\n"}
+,{"stream_name":"stdout","time":986.573015412,"data":"  },\n"}
+,{"stream_name":"stdout","time":986.573019194,"data":"  \"bytes_share_of_text\": {\n"}
+,{"stream_name":"stdout","time":986.573023063,"data":"    \"lookup.bin\": 0.6983052232714226,\n"}
+,{"stream_name":"stdout","time":986.573027013,"data":"    \"postings.bin\": 0.36820105604112535,\n"}
+,{"stream_name":"stdout","time":986.573030927,"data":"    \"files.bin+paths.bin\": 0.012537676031939752\n"}
+,{"stream_name":"stdout","time":986.573034833,"data":"  },\n"}
+,{"stream_name":"stdout","time":986.573038482,"data":"  \"trusted_verify_s\": 46.48370627600002,\n"}
+,{"stream_name":"stdout","time":986.573043062,"data":"  \"trusted_verify\": {\n"}
+,{"stream_name":"stdout","time":986.573047111,"data":"    \"files\": 27022,\n"}
+,{"stream_name":"stdout","time":986.573051007,"data":"    \"keys\": 6872252\n"}
+,{"stream_name":"stdout","time":986.573054867,"data":"  },\n"}
+,{"stream_name":"stdout","time":986.573058575,"data":"  \"seal\": \"90b4acf0008cff050b883feecc4ccfca109649a6ee33d3d14ab178502a4da7b3\",\n"}
+,{"stream_name":"stdout","time":986.57306276,"data":"  \"exclusions\": {\n"}
+,{"stream_name":"stdout","time":986.573066583,"data":"    \"binary\": 568,\n"}
+,{"stream_name":"stdout","time":986.573070386,"data":"    \"content_not_utf8\": 2,\n"}
+,{"stream_name":"stdout","time":986.573074223,"data":"    \"symlink\": 5\n"}
+,{"stream_name":"stdout","time":986.573077599,"data":"  }\n"}
+,{"stream_name":"stdout","time":986.57308048,"data":"}\n"}
+,{"stream_name":"stdout","time":986.573088113,"data":"\n"}
+,{"stream_name":"stdout","time":986.573092091,"data":"\n"}
+,{"stream_name":"stdout","time":986.596706459,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/gate.py --corpus cpython --index indexes/cpython --backend trigram --expect kaggle-seals/cpython-trigram.json --host-label kaggle-cpu\n"}
+,{"stream_name":"stdout","time":1137.892668029,"data":"{\n"}
+,{"stream_name":"stdout","time":1137.892713532,"data":"  \"corpus\": \"cpython\",\n"}
+,{"stream_name":"stdout","time":1137.892720095,"data":"  \"queries\": 240,\n"}
+,{"stream_name":"stdout","time":1137.892725114,"data":"  \"mismatches\": 0,\n"}
+,{"stream_name":"stdout","time":1137.892729499,"data":"  \"passed\": true,\n"}
+,{"stream_name":"stdout","time":1137.892734477,"data":"  \"outcomes\": {\n"}
+,{"stream_name":"stdout","time":1137.892739719,"data":"    \"no_candidates\": 16,\n"}
+,{"stream_name":"stdout","time":1137.892744375,"data":"    \"planned\": 188,\n"}
+,{"stream_name":"stdout","time":1137.89274932,"data":"    \"scan_plan_all\": 30,\n"}
+,{"stream_name":"stdout","time":1137.892754291,"data":"    \"scan_threshold\": 6\n"}
+,{"stream_name":"stdout","time":1137.892758926,"data":"  },\n"}
+,{"stream_name":"stdout","time":1137.892764038,"data":"  \"planned_share_s1_s6\": 0.9666666666666667\n"}
+,{"stream_name":"stdout","time":1137.892769167,"data":"}\n"}
+,{"stream_name":"stdout","time":1137.892773652,"data":"\n"}
+,{"stream_name":"stdout","time":1137.892778155,"data":"\n"}
+,{"stream_name":"stdout","time":1137.917828007,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/gate.py --corpus cpython --index indexes/cpython --backend sparse --expect kaggle-seals/cpython-sparse.json --host-label kaggle-cpu\n"}
+,{"stream_name":"stdout","time":1347.668344256,"data":"{\n"}
+,{"stream_name":"stdout","time":1347.668391362,"data":"  \"corpus\": \"cpython\",\n"}
+,{"stream_name":"stdout","time":1347.668396499,"data":"  \"queries\": 240,\n"}
+,{"stream_name":"stdout","time":1347.668399777,"data":"  \"mismatches\": 0,\n"}
+,{"stream_name":"stdout","time":1347.66840306,"data":"  \"passed\": true,\n"}
+,{"stream_name":"stdout","time":1347.668406146,"data":"  \"outcomes\": {\n"}
+,{"stream_name":"stdout","time":1347.668409455,"data":"    \"no_candidates\": 29,\n"}
+,{"stream_name":"stdout","time":1347.668412641,"data":"    \"planned\": 175,\n"}
+,{"stream_name":"stdout","time":1347.668415852,"data":"    \"scan_plan_all\": 30,\n"}
+,{"stream_name":"stdout","time":1347.668418969,"data":"    \"scan_threshold\": 6\n"}
+,{"stream_name":"stdout","time":1347.668421983,"data":"  },\n"}
+,{"stream_name":"stdout","time":1347.66842508,"data":"  \"planned_share_s1_s6\": 0.9666666666666667\n"}
+,{"stream_name":"stdout","time":1347.668428339,"data":"}\n"}
+,{"stream_name":"stdout","time":1347.668431266,"data":"\n"}
+,{"stream_name":"stdout","time":1347.668434264,"data":"\n"}
+,{"stream_name":"stdout","time":1347.687464515,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/gate.py --corpus kubernetes --index indexes/kubernetes --backend trigram --expect kaggle-seals/kubernetes-trigram.json --host-label kaggle-cpu\n"}
+,{"stream_name":"stdout","time":1725.901993405,"data":"{\n"}
+,{"stream_name":"stdout","time":1725.902042078,"data":"  \"corpus\": \"kubernetes\",\n"}
+,{"stream_name":"stdout","time":1725.902047432,"data":"  \"queries\": 240,\n"}
+,{"stream_name":"stdout","time":1725.902051187,"data":"  \"mismatches\": 0,\n"}
+,{"stream_name":"stdout","time":1725.9020545,"data":"  \"passed\": true,\n"}
+,{"stream_name":"stdout","time":1725.902057579,"data":"  \"outcomes\": {\n"}
+,{"stream_name":"stdout","time":1725.902071613,"data":"    \"no_candidates\": 18,\n"}
+,{"stream_name":"stdout","time":1725.902074567,"data":"    \"planned\": 176,\n"}
+,{"stream_name":"stdout","time":1725.902077054,"data":"    \"scan_budget\": 1,\n"}
+,{"stream_name":"stdout","time":1725.902079461,"data":"    \"scan_plan_all\": 30,\n"}
+,{"stream_name":"stdout","time":1725.902082002,"data":"    \"scan_threshold\": 15\n"}
+,{"stream_name":"stdout","time":1725.902084413,"data":"  },\n"}
+,{"stream_name":"stdout","time":1725.902086925,"data":"  \"planned_share_s1_s6\": 0.9277777777777778\n"}
+,{"stream_name":"stdout","time":1725.902089589,"data":"}\n"}
+,{"stream_name":"stdout","time":1725.902092466,"data":"\n"}
+,{"stream_name":"stdout","time":1725.902094756,"data":"\n"}
+,{"stream_name":"stdout","time":1725.922760945,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python scripts/gate.py --corpus kubernetes --index indexes/kubernetes --backend sparse --expect kaggle-seals/kubernetes-sparse.json --host-label kaggle-cpu\n"}
+,{"stream_name":"stdout","time":2169.199460636,"data":"{\n"}
+,{"stream_name":"stdout","time":2169.199514057,"data":"  \"corpus\": \"kubernetes\",\n"}
+,{"stream_name":"stdout","time":2169.199520516,"data":"  \"queries\": 240,\n"}
+,{"stream_name":"stdout","time":2169.19952513,"data":"  \"mismatches\": 0,\n"}
+,{"stream_name":"stdout","time":2169.199529376,"data":"  \"passed\": true,\n"}
+,{"stream_name":"stdout","time":2169.199533554,"data":"  \"outcomes\": {\n"}
+,{"stream_name":"stdout","time":2169.199538005,"data":"    \"no_candidates\": 27,\n"}
+,{"stream_name":"stdout","time":2169.19954244,"data":"    \"planned\": 167,\n"}
+,{"stream_name":"stdout","time":2169.199547061,"data":"    \"scan_budget\": 1,\n"}
+,{"stream_name":"stdout","time":2169.199551642,"data":"    \"scan_plan_all\": 30,\n"}
+,{"stream_name":"stdout","time":2169.199556569,"data":"    \"scan_threshold\": 15\n"}
+,{"stream_name":"stdout","time":2169.199561196,"data":"  },\n"}
+,{"stream_name":"stdout","time":2169.199565854,"data":"  \"planned_share_s1_s6\": 0.9277777777777778\n"}
+,{"stream_name":"stdout","time":2169.19957069,"data":"}\n"}
+,{"stream_name":"stdout","time":2169.199575068,"data":"\n"}
+,{"stream_name":"stdout","time":2169.199579252,"data":"\n"}
+,{"stream_name":"stdout","time":2169.221529442,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python bench/run.py --experiment experiments/warm_latency.toml --corpus cpython --index indexes/cpython --host-label kaggle-cpu --run 1 --seal-dir kaggle-seals\n"}
+,{"stream_name":"stdout","time":3042.261416768,"data":"{\"experiment\": \"warm_latency\", \"corpus\": \"cpython\", \"blocks\": 240, \"voided\": null, \"seconds_per_block\": 3.3213256405708327}\n"}
+,{"stream_name":"stdout","time":3042.261470219,"data":"/kaggle/temp/trigrep/repo/results/warm_latency/20261213T150949Z-cpython-run1\n"}
+,{"stream_name":"stdout","time":3042.261477058,"data":"\n"}
+,{"stream_name":"stdout","time":3042.261481777,"data":"\n"}
+,{"stream_name":"stdout","time":3042.291724844,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python bench/run.py --experiment experiments/warm_latency.toml --corpus kubernetes --index indexes/kubernetes --host-label kaggle-cpu --run 1 --seal-dir kaggle-seals\n"}
+,{"stream_name":"stdout","time":4552.573582881,"data":"{\"experiment\": \"warm_latency\", \"corpus\": \"kubernetes\", \"blocks\": 240, \"voided\": null, \"seconds_per_block\": 5.831757462083332}\n"}
+,{"stream_name":"stdout","time":4552.573628096,"data":"/kaggle/temp/trigrep/repo/results/warm_latency/20261213T152422Z-kubernetes-run1\n"}
+,{"stream_name":"stdout","time":4552.573634129,"data":"\n"}
+,{"stream_name":"stdout","time":4552.57363857,"data":"\n"}
+,{"stream_name":"stdout","time":4552.603452751,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python bench/run.py --experiment experiments/wrapper_control.toml --corpus cpython --index indexes/cpython --host-label kaggle-cpu --run 1 --seal-dir kaggle-seals\n"}
+,{"stream_name":"stdout","time":4686.920176648,"data":"{\"experiment\": \"wrapper_control\", \"corpus\": \"cpython\", \"blocks\": 24, \"voided\": null, \"seconds_per_block\": 5.285066208083322}\n"}
+,{"stream_name":"stdout","time":4686.920224358,"data":"/kaggle/temp/trigrep/repo/results/wrapper_control/20261213T154932Z-cpython-run1\n"}
+,{"stream_name":"stdout","time":4686.920229569,"data":"\n"}
+,{"stream_name":"stdout","time":4686.920232917,"data":"\n"}
+,{"stream_name":"stdout","time":4686.953419706,"data":"+ /kaggle/temp/trigrep/repo/.venv/bin/python bench/run.py --experiment experiments/wrapper_control.toml --corpus kubernetes --index indexes/kubernetes --host-label kaggle-cpu --run 1 --seal-dir kaggle-seals\n"}
+,{"stream_name":"stdout","time":4977.665448034,"data":"{\"experiment\": \"wrapper_control\", \"corpus\": \"kubernetes\", \"blocks\": 24, \"voided\": null, \"seconds_per_block\": 11.274729815541681}\n"}
+,{"stream_name":"stdout","time":4977.665507151,"data":"/kaggle/temp/trigrep/repo/results/wrapper_control/20261213T155147Z-kubernetes-run1\n"}
+,{"stream_name":"stdout","time":4977.665514125,"data":"\n"}
+,{"stream_name":"stdout","time":4977.665518898,"data":"\n"}
+,{"stream_name":"stderr","time":4980.569681814,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4980.569712569,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4980.980078034,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4980.98011534,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4982.308003574,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4983.651787316,"data":"[NbConvertApp] Writing 299021 bytes to __results__.html\n"}
+]

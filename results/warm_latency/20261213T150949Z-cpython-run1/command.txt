@@ -1,0 +1,1 @@
+python bench/run.py --experiment experiments/warm_latency.toml --corpus cpython --index indexes/cpython --host-label kaggle-cpu --run 1 --seal-dir kaggle-seals

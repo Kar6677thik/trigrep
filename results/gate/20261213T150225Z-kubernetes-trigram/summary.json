@@ -1,0 +1,54 @@
+{
+  "experiment": "gate",
+  "corpus": "kubernetes",
+  "backend": "trigram",
+  "set": "G1",
+  "workload": "workloads/A/kubernetes.jsonl",
+  "workload_sha256": "8bc9be8be1099079ce394fe69cbd57abafa54ea21ee4c6d2150fa6ed0d4aaa06",
+  "queries": 240,
+  "runs": 480,
+  "mismatches": 0,
+  "passed": true,
+  "failures": [],
+  "outcomes": {
+    "no_candidates": 18,
+    "planned": 176,
+    "scan_budget": 1,
+    "scan_plan_all": 30,
+    "scan_threshold": 15
+  },
+  "planned_share_by_stratum": {
+    "S1": 1.0,
+    "S2": 0.9666666666666667,
+    "S3": 0.9333333333333333,
+    "S4": 1.0,
+    "S5": 1.0,
+    "S6": 0.6666666666666666,
+    "S7": 0.9,
+    "S8": 0.0
+  },
+  "planned_share_s1_s6": 0.9277777777777778,
+  "elapsed_s": 378.00365418699994,
+  "trusted_verify_before": {
+    "seconds": 10.84347073899994,
+    "files": 27022
+  },
+  "trusted_verify_after": {
+    "seconds": 10.74922526399996,
+    "files": 27022
+  },
+  "seal_record_path": "kaggle-seals/kubernetes-trigram.json",
+  "seal_record": {
+    "backend": "trigram",
+    "backend_params": {
+      "key": "be24",
+      "len": 3
+    },
+    "built_utc": "2026-12-13T14:40:34Z",
+    "commit": "f28b4c9efbca5c5c0af716d9f2d5702667ee8a45",
+    "format_version": 1,
+    "manifest_digest": "88284915bc51e5fc1971efcdcae9f088a19ea09349165222548b5bb5a681cfae",
+    "seal": "f9165d1ff5f34104735a6858fc1c688d4764a4893ffdbf5bca32675eee0b2523",
+    "trigrep_version": "0.1.0"
+  }
+}

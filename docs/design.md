@@ -4,9 +4,51 @@ The full specification is `docs/SPEC.md` (revision 3). This document is the
 working design for the current milestone, as `AGENTS.md` §4 requires, and
 points into the spec instead of repeating it.
 
-Current milestone: **M3, sparse backend and second gate** (`docs/roadmap.md`).
-The M1 and M2 designs below still hold; each section adds what its milestone
-changes.
+Current milestone: **M4, final comparison** (`docs/roadmap.md`). The M1 to M3
+designs below still hold; each section adds what its milestone changes.
+
+## M4: final comparison
+
+Functional:
+
+- `analysis/report.py` (stdlib only) turns committed raw results into
+  `results/report/report.md` and `report.json`. It reads only result
+  directories whose manifest names a commit in `analysis/measuring_commits.txt`
+  with a clean tree, skips names ending in `pilot` or `smoke`, and lists
+  voided runs instead of using them. Nothing is selected by hand.
+- Statistics (`analysis/stats.py`): inclusive quantiles; per-query medians
+  compared pairwise with the baseline; N* = ceil(F / d) with F = export + the
+  backend's index + one trusted verification, and d the mean per-query saving
+  over equally weighted queries. Warm N* carries a paired bootstrap interval
+  over queries (10,000 resamples, seed 1729) and a range over the build
+  repetitions; cold N* is a point value.
+- Hosts: warm latency, wrapper control, builds and gates run on Kaggle CPU
+  sessions, one per repetition, from `bench/kaggle/` with a plan of steps;
+  cold latency, gates and builds run on the instabox VM from
+  `bench/final_vm.sh`. Every table names its host.
+
+Data flow:
+
+```mermaid
+flowchart LR
+  K[Kaggle session x3] -->|results/, status.json, seals| R[(results/ at commit)]
+  V[instabox VM: final_vm.sh] -->|results/| R
+  R --> A[analysis/report.py]
+  M[analysis/measuring_commits.txt] --> A
+  A --> O[results/report/report.md + report.json]
+  O --> D[README results]
+```
+
+Gate: every G1 gate at the measuring commit passes with zero mismatches, no
+run is voided, and every README number traces to `results/report/`.
+
+Failure modes added in M4:
+
+| Failure | Behaviour |
+| --- | --- |
+| A wait with a timeout polls and quantizes timings | launches are waited for blocking, the deadline enforced by a timer that kills the child; a killed launch voids the run |
+| A Kaggle step fails | the session stops after a failed build or gate step; `status.json` records each step |
+| Results from another commit or a dirty tree | not selected by the report |
 
 ## M3: sparse backend, second gate, benchmark harness
 

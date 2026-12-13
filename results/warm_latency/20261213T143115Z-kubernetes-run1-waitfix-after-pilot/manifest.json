@@ -1,0 +1,61 @@
+{
+  "host_label": "instabox-vm",
+  "utc": "20261213T143115Z",
+  "cpu": "AMD EPYC",
+  "cpu_count": 4,
+  "mem_total_kb": 8155548,
+  "os": "Linux-6.18.60-instabox-x86_64-with-glibc2.41",
+  "kernel": "6.18.60-instabox",
+  "python": "3.12.15 (main, Oct  3 2026, 01:03:07) [Clang 22.1.3 ]",
+  "git": "git version 2.47.3",
+  "trigrep_head": "5d0b53386d9316f5787824e702b34be9c7e1f7f5",
+  "trigrep_dirty": false,
+  "ripgrep_version": "16.0.0",
+  "ripgrep_executable_sha256": "a60f4ad2206cb0234c077d9789231fd8a0f9895ff2e2dbbb3d2c944dc14b2613",
+  "storage": "NAME ROTA MODEL SIZE\nvda     1        16G\nvdb     1        20G",
+  "governor": "",
+  "host_load_at_start": {
+    "loadavg": [
+      "1.69",
+      "1.26",
+      "1.40"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 87.5,
+        "comm": "python"
+      }
+    ]
+  },
+  "seal_records": {
+    "trigram": {
+      "backend": "trigram",
+      "backend_params": {
+        "key": "be24",
+        "len": 3
+      },
+      "built_utc": "2026-12-13T04:39:08Z",
+      "commit": "f28b4c9efbca5c5c0af716d9f2d5702667ee8a45",
+      "format_version": 1,
+      "manifest_digest": "88284915bc51e5fc1971efcdcae9f088a19ea09349165222548b5bb5a681cfae",
+      "seal": "340460b9f3784aa90acdf14e61fe420de6e42bec9ba26fbb5ce2c354b213d8ac",
+      "trigrep_version": "0.1.0"
+    },
+    "sparse": {
+      "backend": "sparse",
+      "backend_params": {
+        "key": "blake2b8-le",
+        "max_len": 16,
+        "min_len": 3,
+        "weight": "crc32-bigram"
+      },
+      "built_utc": "2026-12-13T12:31:14Z",
+      "commit": "f28b4c9efbca5c5c0af716d9f2d5702667ee8a45",
+      "format_version": 1,
+      "manifest_digest": "88284915bc51e5fc1971efcdcae9f088a19ea09349165222548b5bb5a681cfae",
+      "seal": "f6358e4bcf5d141846508f14149d34bd627955d43efe5958e489a684dff43deb",
+      "trigrep_version": "0.1.0"
+    }
+  },
+  "seed": 1729
+}

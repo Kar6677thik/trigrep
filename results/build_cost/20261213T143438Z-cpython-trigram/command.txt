@@ -1,0 +1,1 @@
+python scripts/measure_build.py --corpus cpython --backend trigram --out indexes --seal-dir kaggle-seals --host-label kaggle-cpu --rep 2 --fresh
