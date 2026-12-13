@@ -44,6 +44,7 @@ from trigrep.settings import Settings
 SPOOL_CAP_BYTES = 64 << 20
 LAUNCH_TIMEOUT_S = 600
 CONTROL_PER_STRATUM = 3
+STDERR_HEAD = 300  # bytes of a failing launch's stderr kept for diagnosis
 PROBE_TREE_FILES = 5
 SCRUBBED_ENV = ("RIPGREP_CONFIG_PATH", "RIPGREP_THREADS")
 CONTROL_EXTRA = ("--no-mmap", "-j1")
@@ -445,6 +446,7 @@ class Runner:
             "stdout_bytes": len(stdout),
             "stdout_sorted_sha256": sorted_digest(stdout),
             "stderr_sha256": hashlib.sha256(stderr).hexdigest() if code == 2 else None,
+            "stderr_head": stderr[:STDERR_HEAD].decode("utf-8", "replace") if code >= 2 else None,
         }
 
 
@@ -459,7 +461,10 @@ def check_block(samples: Sequence[dict[str, Any]]) -> None:
         raise RunVoided(msg)
     for s in samples:
         if (s["exit"], s["stdout_sorted_sha256"], s["stderr_sha256"]) not in want:
-            msg = f"{s['system']} differs from the baseline on {s['id']}"
+            msg = (
+                f"{s['system']} differs from the baseline on {s['id']} "
+                f"(exit {s['exit']}, stderr {s.get('stderr_head')!r})"
+            )
             raise RunVoided(msg)
 
 
@@ -516,6 +521,9 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
     )
     parser.add_argument("--label", default="", help="suffix for the result directory, e.g. pilot")
     args = parser.parse_args()
+    # every launch runs with cwd = <index>/tree, so a relative --index would not resolve there
+    args.index = args.index.resolve()
+    args.seal_dir = args.seal_dir.resolve()
 
     exp = Experiment.load(args.experiment)
     settings = Settings.from_env()
