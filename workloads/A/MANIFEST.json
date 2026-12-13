@@ -1,0 +1,42 @@
+{
+  "cpython": {
+    "commit": "ebf955df7a89ed0c7968f79faec1de49f61ed7cb",
+    "counts": {
+      "S1": 30,
+      "S2": 30,
+      "S3": 30,
+      "S4": 30,
+      "S5": 30,
+      "S6": 30,
+      "S7": 30,
+      "S8": 30
+    },
+    "file": "cpython.jsonl",
+    "manifest_digest": "4b77875687ebc554f0611c2c325eeb2f9f5c140b49174d4b4545b25cc8722fca",
+    "n_files": 5054,
+    "seed": 1729,
+    "sha256": "ecb3d143d89a10e7d90ff9a36594d200766605f0752daca7199e9e3a46b5e8a7",
+    "shortfall": {},
+    "synthetic": true
+  },
+  "kubernetes": {
+    "commit": "f28b4c9efbca5c5c0af716d9f2d5702667ee8a45",
+    "counts": {
+      "S1": 30,
+      "S2": 30,
+      "S3": 30,
+      "S4": 30,
+      "S5": 30,
+      "S6": 30,
+      "S7": 30,
+      "S8": 30
+    },
+    "file": "kubernetes.jsonl",
+    "manifest_digest": "88284915bc51e5fc1971efcdcae9f088a19ea09349165222548b5bb5a681cfae",
+    "n_files": 27022,
+    "seed": 1729,
+    "sha256": "8bc9be8be1099079ce394fe69cbd57abafa54ea21ee4c6d2150fa6ed0d4aaa06",
+    "shortfall": {},
+    "synthetic": true
+  }
+}

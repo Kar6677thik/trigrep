@@ -43,6 +43,30 @@ jobs:
       - name: Tests with the coverage gate on domain and application
         run: uv run pytest --cov=trigrep.domain --cov=trigrep.application --cov-report=term --cov-fail-under=85
 
+  gate-cpython:
+    # G1 on CPython (SPEC 5.4): blocks merges. The index is rebuilt here, so it
+    # is verified against the seal record this build writes (ADR-0002).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv sync --locked
+      - run: uv run python scripts/fetch_ripgrep.py
+      - run: uv run python scripts/fetch_corpus.py cpython
+      - name: Build the CPython trigram index
+        run: make index CORPUS=cpython SEAL_DIR=ci-seals
+      - name: G1 gate on the frozen workload, inside a trusted session
+        run: >-
+          uv run python scripts/gate.py --corpus cpython --index indexes/cpython
+          --expect ci-seals/cpython-trigram.json --host-label github-ci
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-cpython
+          path: results/gate/
+
   audit:
     runs-on: ubuntu-latest
     steps:
