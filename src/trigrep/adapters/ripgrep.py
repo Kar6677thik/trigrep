@@ -159,26 +159,20 @@ class RipgrepEngine:
     def _run(self, argv: list[str], stdin: bytes | None) -> EngineResult:
         out = subprocess.PIPE if self._capture else None
         try:
-            proc = subprocess.run(
+            proc = subprocess.Popen(
                 argv,
                 cwd=self._cwd,
                 env=self._env,
-                input=stdin if stdin is not None else None,
-                stdin=subprocess.DEVNULL if stdin is None else None,
+                stdin=subprocess.DEVNULL if stdin is None else subprocess.PIPE,
                 stdout=out,
                 stderr=out,
-                timeout=self._timeout,
-                check=False,
             )
-        except subprocess.TimeoutExpired as exc:
-            raise TrigrepError(f"ripgrep timed out after {self._timeout} s") from exc
         except OSError as exc:
             raise TrigrepError(f"cannot run ripgrep: {exc}") from exc
-        return EngineResult(
-            exit_code=proc.returncode,
-            stdout=proc.stdout or b"",
-            stderr=proc.stderr or b"",
-        )
+        stdout, stderr, timed_out = communicate_until(proc, stdin, self._timeout)
+        if timed_out:
+            raise TrigrepError(f"ripgrep timed out after {self._timeout} s")
+        return EngineResult(exit_code=proc.returncode, stdout=stdout or b"", stderr=stderr or b"")
 
     def scan_all(self, flags: Sequence[str], pattern: str, *, ordered: bool) -> EngineResult:
         """Reference (ordered) or baseline (unordered) run over ``.``."""
