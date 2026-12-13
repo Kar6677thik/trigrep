@@ -92,7 +92,37 @@ measured M1 numbers are below. They come from the **instabox VM** (AMD EPYC,
 4 vCPU, 8 GiB, Debian 13), which is not the benchmark host of spec ยง6.1. They
 size the work; they are not benchmark results.
 
-The table is added with the committed M1 results.
+| Measure (instabox VM, 3 workers) | CPython v3.14.0 | Kubernetes v1.34.0 |
+| --- | --- | --- |
+| manifest files / text bytes | 5,054 / 103,762,264 | 27,022 / 236,191,938 |
+| excluded (binary, not UTF-8, symlink) | 143, 19, 4 | 568, 2, 5 |
+| build wall time (export + index) | 14.4 s (0.9 + 13.5) | 41.7 s (3.8 + 38.0) |
+| peak summed PSS of the build tree | 481,933 kB | 727,908 kB (gate 2,097,152 kB: pass) |
+| keys / postings | 280,471 / 8,810,521 | 312,308 / 26,099,369 |
+| lookup.bin + postings.bin, share of text bytes | 6.5% + 9.3% | 3.2% + 11.9% |
+| runs / merge passes / temporary run bytes | 14 / 1 / 105.7 MB | 44 / 1 / 313.2 MB |
+| trusted verification | 1.6 s | 4.4 s |
+
+Capacity pilot (`results/capacity_pilot/`), checked against the builds above:
+
+- Postings, stratified projection (largest 20 files counted once, seeded 2%
+  sample scaled to the remaining bytes): 10.37 M for CPython (measured 8.81 M,
+  +18%) and 21.70 M for Kubernetes (measured 26.10 M, -17%). The first
+  estimator, byte-scaling the whole subset, gave 1.81 M and 3.89 M, 4.9 and 6.7
+  times too low, because the largest files have few distinct trigrams per
+  byte. It is kept in the record as `byte_scaled_*`.
+- Time projections are not reliable from this pilot: stratified gives 28 s and
+  57 s (measured 13.5 s and 38.0 s), byte-scaled gives 6.9 s and 15.0 s. The
+  pilot's small builds are dominated by fixed costs. Use the measured builds.
+- Throwaway sparse `build_all` (cap 16, single process, not the M3
+  implementation): projected 33.8 M postings and 148 s for CPython, 61.4 M and
+  354 s for Kubernetes. That is far below the 3-hour rule of spec ง4.4, so M3
+  plans for cap 16.
+
+Import time (`results/import_time/`, fresh interpreter, 30 samples): floor
+`python -c pass` 11.6 ms p50; trigrep's search path 65.2 ms p50 (p95 69.9);
+importing only typer, pydantic-settings and structlog 187.4 ms p50 (p95
+199.0).
 
 ## Out of scope for M1
 

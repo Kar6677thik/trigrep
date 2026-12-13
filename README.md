@@ -64,8 +64,29 @@ therefore a new seal; verify a fresh build against the record it wrote
 
 ## Results
 
-M1 results are listed below once committed. Every number links to its raw data
-under `results/`.
+**M1 numbers are from a cloud VM (instabox: AMD EPYC, 4 vCPU, 8 GiB, Debian 13),
+not from the benchmark host**, which is being reinstalled. They size the work and
+check the memory gate. They are not benchmark results, and there are no latency
+numbers yet. All runs were made at commit `1d87555` with a clean tree. Each
+result directory holds `command.txt` and a hardware and software manifest.
+
+| Trigram build, 3 workers | CPython v3.14.0 | Kubernetes v1.34.0 |
+| --- | --- | --- |
+| manifest files / text bytes | 5,054 / 103.8 MB | 27,022 / 236.2 MB |
+| build wall time (export + index) | 14.4 s | 41.7 s |
+| peak summed PSS of the build processes (gate 2 GiB) | 471 MiB | 711 MiB, pass |
+| index size (lookup + postings) as share of text | 15.8% | 15.0% |
+| trusted verification | 1.6 s | 4.4 s |
+
+Raw data: [build_cost](results/build_cost/), [corpora](results/corpora/),
+[seals](results/seals/), [capacity_pilot](results/capacity_pilot/),
+[import_time](results/import_time/). Details and the pilot's accuracy (its first
+estimator was 5 to 7 times too low and was replaced) are in
+[docs/design.md](docs/design.md#capacity-estimates).
+
+Start-up cost on the same VM: importing trigrep's search path takes 65.2 ms p50,
+against 187.4 ms p50 for importing only the libraries the engineering rules name
+by default ([ADR-0003](docs/adr/0003-stdlib-only-runtime.md)).
 
 ## Design decisions
 

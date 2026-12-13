@@ -35,6 +35,14 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
   needs a file symlink is skipped on Windows when the account lacks the
   privilege to create one; it runs on Linux.
 
+- The capacity pilot's first estimator (byte-scaling the whole subset)
+  projected 5 to 7 times too few postings. It was replaced by a stratified
+  estimator before the committed run, which lands within 18%. Its time
+  projections are still unreliable; they are not used for decisions.
+- The search path imports in 65 ms against an 11.6 ms interpreter floor.
+  M2 checks with `-X importtime` whether build-only modules
+  (`concurrent.futures`, the writer) are imported on the search path.
+
 ## M2: next
 
 Subset regex parser with budgets, literal analysis, query algebra and

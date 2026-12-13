@@ -1,0 +1,90 @@
+{"case": "floor: python -c pass", "wall_ms": 11.587608}
+{"case": "floor: python -c pass", "wall_ms": 11.690909}
+{"case": "floor: python -c pass", "wall_ms": 11.557408}
+{"case": "floor: python -c pass", "wall_ms": 11.293338}
+{"case": "floor: python -c pass", "wall_ms": 11.041148}
+{"case": "floor: python -c pass", "wall_ms": 11.673188}
+{"case": "floor: python -c pass", "wall_ms": 11.576008}
+{"case": "floor: python -c pass", "wall_ms": 12.428109}
+{"case": "floor: python -c pass", "wall_ms": 11.662108}
+{"case": "floor: python -c pass", "wall_ms": 11.576699}
+{"case": "floor: python -c pass", "wall_ms": 11.226607}
+{"case": "floor: python -c pass", "wall_ms": 11.324269}
+{"case": "floor: python -c pass", "wall_ms": 11.765428}
+{"case": "floor: python -c pass", "wall_ms": 12.876909}
+{"case": "floor: python -c pass", "wall_ms": 11.993509}
+{"case": "floor: python -c pass", "wall_ms": 11.551598}
+{"case": "floor: python -c pass", "wall_ms": 12.214028}
+{"case": "floor: python -c pass", "wall_ms": 11.427118}
+{"case": "floor: python -c pass", "wall_ms": 11.888499}
+{"case": "floor: python -c pass", "wall_ms": 11.345078}
+{"case": "floor: python -c pass", "wall_ms": 11.518428}
+{"case": "floor: python -c pass", "wall_ms": 11.223958}
+{"case": "floor: python -c pass", "wall_ms": 12.126189}
+{"case": "floor: python -c pass", "wall_ms": 11.599078}
+{"case": "floor: python -c pass", "wall_ms": 11.794038}
+{"case": "floor: python -c pass", "wall_ms": 11.211948}
+{"case": "floor: python -c pass", "wall_ms": 11.504668}
+{"case": "floor: python -c pass", "wall_ms": 11.203998}
+{"case": "floor: python -c pass", "wall_ms": 11.550449}
+{"case": "floor: python -c pass", "wall_ms": 11.390458}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 63.185075}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 63.667195}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 63.828285}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 63.046245}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 67.227378}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 63.247225}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 63.782475}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 64.825156}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 66.702967}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 67.953658}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 69.68163}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 65.005066}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 66.510217}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 64.437946}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 67.610978}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 66.181737}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 65.369826}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 70.12413}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 66.528977}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 67.615258}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 65.037046}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 67.165908}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 65.056006}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 65.892677}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 62.790064}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 65.767837}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 67.091267}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 65.083257}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 62.134344}
+{"case": "trigrep search path (stdlib only)", "wall_ms": 63.540365}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 179.564418}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 191.664606}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 194.376578}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 185.431011}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 194.203258}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 179.642847}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 197.45272}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 186.460923}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 186.721702}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 197.02414}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 191.877866}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 187.044413}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 191.831616}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 182.089449}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 176.595265}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 180.660608}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 175.761805}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 184.216341}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 182.830489}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 189.941645}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 180.095858}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 182.919839}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 192.353497}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 198.817711}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 192.848187}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 187.836763}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 188.298374}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 181.648348}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 199.139322}
+{"case": "alternative: typer + pydantic_settings + structlog", "wall_ms": 190.605055}
