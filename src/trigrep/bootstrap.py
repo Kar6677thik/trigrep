@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import time
 from pathlib import Path
 from typing import Any
 
@@ -54,9 +55,15 @@ def build_use_case(
 
 
 def search_use_case(
-    index: Path, backend: str | None, settings: Settings, *, capture: bool
+    index: Path,
+    backend: str | None,
+    settings: Settings,
+    *,
+    capture: bool,
+    timings: dict[str, float] | None = None,
 ) -> tuple[Search, MmapIndexReader]:
     """Wire ``trigrep search``; the scheme comes only from the stored parameters."""
+    t0 = time.perf_counter()
     store = SnapshotDir(index)
     name = pick_backend(store, backend)
     reader = MmapIndexReader(store, name)
@@ -64,7 +71,11 @@ def search_use_case(
         scheme = scheme_from_params(
             str(reader.meta.get("backend")), dict(reader.meta.get("backend_params") or {})
         )
+        t1 = time.perf_counter()
         engine = checked_engine(settings, store.tree().root, capture=capture)
+        if timings is not None:
+            timings["open_s"] = t1 - t0
+            timings["pin_check_s"] = time.perf_counter() - t1
         return Search(reader, engine, scheme, store.tree()), reader
     except BaseException:
         reader.close()

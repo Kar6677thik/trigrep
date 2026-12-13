@@ -4,10 +4,49 @@ The full specification is `docs/SPEC.md` (revision 3). This document is the
 working design for the current milestone, as `AGENTS.md` §4 requires, and
 points into the spec instead of repeating it.
 
-Current milestone: **M1, reference and bounded trigram build**
-(`docs/roadmap.md`).
+Current milestone: **M2, planner and trigram gate** (`docs/roadmap.md`).
+The M1 design below still holds; this section adds what M2 changes.
 
-## Requirements
+## M2: planner and gate
+
+Functional:
+
+- `trigrep search` plans any pattern inside the subset of spec §2.3, with or
+  without `-F` and `-i`. The planner is two stages: `domain/regex/` parses the
+  pattern (strict; anything unrecognised is a scan) and computes the literal
+  query (Cox's exact, prefix and suffix sets with the caps of spec §4.5);
+  `domain/planner.py` maps each literal to the scheme's grams. The algebra in
+  `domain/query.py` simplifies as it builds.
+- The evaluator (`application/search.py`) visits `And` nodes smallest list
+  first, skips grams denser than half the files, caches decoded lists, and
+  stops at an 8 MiB decoded-posting budget (counted as 4 bytes per document id).
+- Outcomes and their fallback reasons follow spec §2.4; `--stats FILE` appends
+  one JSON record per query with the outcome, lookups, decoded bytes,
+  candidates before fallback, the ripgrep child kind and per-phase times
+  (`open_s`, `pin_check_s`, `plan_s`, `lookup_s`, `check_s`, `child_s`,
+  `total_s`).
+- `-i` is planned by widening the query (ADR-0005).
+- Workload A is drawn by `scripts/gen_workload.py` (seed 1729) and frozen by
+  SHA-256 in `workloads/A/MANIFEST.json`, checked by
+  `tests/unit/test_workload_frozen.py`.
+- `scripts/gate.py` runs G1: trusted verify, every workload query through the
+  CLI and the reference command in both modes, trusted verify again.
+
+Gate: zero mismatches on G1 (CPython in CI, Kubernetes on a Linux host), G2
+and G3 on corpus-mini in CI, and the soundness argument in
+`docs/soundness.md`.
+
+Failure modes added in M2:
+
+| Failure | Behaviour |
+| --- | --- |
+| Pattern outside the subset, or not valid UTF-8 | `scan_unsupported`: the reference scan, so an invalid pattern gets ripgrep's own error |
+| Parser or planner budget exhausted | `scan_budget` before anything large is built |
+| Every gram dense, or more than half the files are candidates | `scan_threshold` |
+| Pattern with no usable literal (`foo\|a`, `\w+\d`) | `scan_plan_all` |
+| Pattern valid in the subset but too large for ripgrep, no candidates | the validate run on empty input reports ripgrep's error, exit 2 |
+
+## Requirements (M1)
 
 Functional (M1):
 

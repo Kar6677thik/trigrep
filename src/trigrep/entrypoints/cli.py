@@ -6,12 +6,14 @@ import argparse
 import json
 import logging
 import sys
+import time
 from collections.abc import Sequence
 from pathlib import Path
 
 from trigrep import __version__
 from trigrep.domain.errors import TrigrepError, UsageError
 
+_STARTED = time.perf_counter()
 EXIT_ERROR = 2
 SCAN_ONLY_FLAGS = ("-v", "-w", "-x", "-S", "-l", "-c", "-o")
 _log = logging.getLogger("trigrep")
@@ -56,6 +58,7 @@ def _parser() -> argparse.ArgumentParser:
         srch.add_argument(flag, action="store_true", dest=f"scan_{flag[1]}")
     srch.add_argument("--unordered", action="store_true")
     srch.add_argument("--force-scan", action="store_true")
+    srch.add_argument("--stats", type=Path, metavar="FILE", help="append one JSON record")
     srch.add_argument("-e", "--regexp", action="append", dest="regexp", default=[])
     srch.add_argument("pattern", nargs="?")
 
@@ -112,11 +115,27 @@ def _cmd_search(args: argparse.Namespace) -> int:
         force_scan=args.force_scan,
     )
     sys.stdout.flush()
-    search, reader = search_use_case(index, args.backend, settings, capture=False)
+    timings: dict[str, float] = {}
+    search, reader = search_use_case(index, args.backend, settings, capture=False, timings=timings)
     try:
-        return search.run(request).result.exit_code
+        outcome = search.run(request)
     finally:
         reader.close()
+    if args.stats is not None:
+        record = {
+            "trigrep_version": __version__,
+            "backend": reader.meta.get("backend"),
+            "pattern": request.pattern,
+            "flags": request.engine_flags(),
+            "ordered": request.ordered,
+            "rg_extra_args": list(settings.rg_extra_args),
+            **outcome.stats,
+        }
+        record["phases"] = {**timings, **record["phases"]}
+        record["phases"]["total_s"] = time.perf_counter() - _STARTED
+        with args.stats.open("a", encoding="utf-8") as fh:
+            fh.write(json.dumps(record, sort_keys=True) + "\n")
+    return outcome.result.exit_code
 
 
 def _cmd_verify(args: argparse.Namespace) -> int:

@@ -4,9 +4,9 @@ Exact indexed regex search over a pinned git snapshot. The index only narrows
 the set of files; the pinned ripgrep reads the candidates, so the output is
 ripgrep's output, byte for byte.
 
-**Status: milestone M1 of 4** (reference behaviour and a bounded trigram build).
-The regex planner, the correctness gate on real corpora, the sparse n-gram
-backend and every latency number come in later milestones
+**Status: milestone M2 of 4** (trigram backend with a sound regex planner,
+gated against ripgrep on both corpora). The sparse n-gram backend and every
+latency number come in later milestones
 ([roadmap](docs/roadmap.md)). Until then this README makes no speed claims.
 
 ## Problem
@@ -94,13 +94,15 @@ by default ([ADR-0003](docs/adr/0003-stdlib-only-runtime.md)).
 - [ADR-0002](docs/adr/0002-verified-export-and-seal.md) search a verified read-only export, trusted through an external seal
 - [ADR-0003](docs/adr/0003-stdlib-only-runtime.md) standard library only on the runtime path
 - [ADR-0004](docs/adr/0004-index-format.md) on-disk index format v1
+- [ADR-0005](docs/adr/0005-case-insensitive-planning.md) plan `-i` by widening the query, not by folding the index
+- [Why the index never drops a match](docs/soundness.md): the soundness argument behind the gate
 
 ## Limitations
 
 - One immutable snapshot; no live edits, no incremental update.
 - Pure Python indexer and wrapper; one query at a time.
-- In M1 only `-F` without `-i` is planned; every other accepted flag runs a
-  full ripgrep scan.
+- Patterns outside the planner's regex subset, and the flags `-v -w -x -S -l
+  -c -o`, run a full ripgrep scan (spec §2.2, §2.3).
 - Exactness is claimed only inside a trusted session (a passing
   `verify --expect` against a seal record kept outside the index).
 - The benchmark host (a 4-core i5-8250U home server) is being reinstalled.

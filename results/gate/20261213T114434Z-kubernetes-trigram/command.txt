@@ -1,0 +1,1 @@
+python scripts/gate.py --corpus kubernetes --index /var/tmp/trigrep/indexes/kubernetes --expect results/seals/kubernetes-trigram.json --host-label instabox-vm

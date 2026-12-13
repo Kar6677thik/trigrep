@@ -1,0 +1,1 @@
+python scripts/gate.py --corpus cpython --index /var/tmp/trigrep/indexes/cpython --expect results/seals/cpython-trigram.json --host-label instabox-vm

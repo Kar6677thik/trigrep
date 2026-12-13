@@ -5,8 +5,10 @@ CORPUS ?= cpython
 BACKEND ?= trigram
 WORKERS ?= 3
 EXP ?=
+SEAL_DIR ?= results/seals
+HOST ?= dev
 
-.PHONY: help setup check lint typecheck test cov gate corpora index verify pilot import-time bench report reproduce
+.PHONY: help setup check lint typecheck test cov gate gate-mini workload corpora index verify pilot import-time bench report reproduce
 
 help: ## List targets
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk 'BEGIN{FS=":.*## "}{printf "  %-12s %s\n", $$1, $$2}'
@@ -32,15 +34,22 @@ cov: ## Tests with the 85% coverage gate on domain/ and application/
 check: lint typecheck cov ## lint + types + tests with the coverage gate
 	@! grep -rnE 'xfail|pytest\.skip|mark\.skip' tests/differential || (echo "skip/xfail is not allowed in tests/differential" && false)
 
-gate: ## Differential gate against the pinned ripgrep (corpus-mini in M1)
+gate: ## G1 gate on CORPUS/BACKEND (frozen workload A) inside a trusted session
+	$(UV) run python scripts/gate.py --corpus $(CORPUS) --index indexes/$(CORPUS) --backend $(BACKEND) \
+	  --expect $(SEAL_DIR)/$(CORPUS)-$(BACKEND).json --host-label $(HOST)
+
+gate-mini: ## G2-G4 on corpus-mini (the differential tests)
 	$(UV) run pytest tests/differential -q
+
+workload: ## Draw workload A for CORPUS (frozen once committed; changes need an ADR)
+	$(UV) run python scripts/gen_workload.py --corpus $(CORPUS) --index indexes/$(CORPUS)
 
 corpora: ## Fetch both pinned corpora into corpora/ (git-ignored)
 	$(UV) run python scripts/fetch_corpus.py --all
 
 index: ## Build CORPUS with BACKEND into indexes/ and write its seal record
 	$(UV) run trigrep index --repo corpora/$(CORPUS).git --commit $$($(UV) run python scripts/fetch_corpus.py --print-commit $(CORPUS)) \
-	  --out indexes/$(CORPUS) --backend $(BACKEND) --workers $(WORKERS) --seal-out results/seals/$(CORPUS)-$(BACKEND).json
+	  --out indexes/$(CORPUS) --backend $(BACKEND) --workers $(WORKERS) --seal-out $(SEAL_DIR)/$(CORPUS)-$(BACKEND).json
 
 verify: ## Trusted verification of CORPUS/BACKEND against its committed seal record
 	$(UV) run trigrep verify --index indexes/$(CORPUS) --backend $(BACKEND) --expect results/seals/$(CORPUS)-$(BACKEND).json
