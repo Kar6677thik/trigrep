@@ -5,8 +5,9 @@ query. Checked on lines built to match (so the implication is not vacuous) and
 exhaustively on short strings over {a, b} with Python ``re`` as a secondary
 oracle on the ASCII, case-sensitive subset.
 
-S4 and recall: whatever the dense-skip setting or key collisions, the candidate
-set of a planned query contains every file with a matching line.
+S4 and recall: for every backend configuration, whatever the dense-skip setting
+or key collisions, the candidate set of a planned query contains every file with
+a matching line.
 """
 
 from __future__ import annotations
@@ -14,7 +15,7 @@ from __future__ import annotations
 import itertools
 import random
 import re
-from collections.abc import Iterator
+from collections.abc import Iterable, Iterator, Sequence
 from dataclasses import dataclass
 
 import pytest
@@ -27,6 +28,8 @@ from trigrep.application import search as search_mod
 from trigrep.application.ports import FileStat
 from trigrep.application.search import Outcome, Search, SearchRequest
 from trigrep.domain import query as q
+from trigrep.domain.grams.base import GramScheme
+from trigrep.domain.grams.sparse import SparseScheme
 from trigrep.domain.grams.trigram import TrigramScheme
 from trigrep.domain.planner import BudgetExceeded, Unsupported, plan_literals
 
@@ -108,14 +111,33 @@ class _NoTree:
         raise AssertionError(path)
 
 
-class _CollidingTrigram(TrigramScheme):
-    """Every key folded into 7 buckets: collisions may only widen candidate sets."""
+class _Colliding:
+    """Every key of ``inner`` folded into 7 buckets: collisions may only widen candidate sets."""
+
+    def __init__(self, inner: GramScheme) -> None:
+        self._inner = inner
+        self.name = inner.name
+        self.params = inner.params
+        self.overlap = inner.overlap
+
+    def index_grams(self, line: bytes) -> Iterable[bytes]:
+        return self._inner.index_grams(line)
+
+    def query_grams(self, literal: bytes) -> Sequence[bytes] | None:
+        return self._inner.query_grams(literal)
 
     def key(self, gram: bytes) -> int:
-        return super().key(gram) % 7
+        return self._inner.key(gram) % 7
 
     def text_keys(self, text: bytes) -> set[int]:
-        return {k % 7 for k in super().text_keys(text)}
+        return {k % 7 for k in self._inner.text_keys(text)}
+
+
+SCHEMES: dict[str, GramScheme] = {
+    "trigram": TrigramScheme(),
+    "sparse-16": SparseScheme(16),
+    "sparse-8": SparseScheme(8),
+}
 
 
 def _truth(pattern: str, docs: list[tuple[str, bytes]]) -> set[int]:
@@ -136,10 +158,12 @@ docs_strategy = st.lists(
 
 @pytest.mark.parametrize("dense", [0.0, 0.3, 0.5, 1.0])
 @pytest.mark.parametrize("colliding", [False, True])
+@pytest.mark.parametrize("backend", sorted(SCHEMES))
 @given(pattern=patterns, lines=docs_strategy, seed=st.integers(0, 2**32))
 def test_candidates_contain_every_matching_file(
     dense: float,
     colliding: bool,
+    backend: str,
     pattern: P,
     lines: list[list[str]],
     seed: int,
@@ -147,7 +171,7 @@ def test_candidates_contain_every_matching_file(
     rng = random.Random(seed)
     lines[0].append("x" + pattern.sample(rng) + "y")  # at least one file should match
     docs = [(f"f{i}.txt", "\n".join(ls).encode()) for i, ls in enumerate(lines)]
-    scheme = _CollidingTrigram() if colliding else TrigramScheme()
+    scheme: GramScheme = _Colliding(SCHEMES[backend]) if colliding else SCHEMES[backend]
     reader = MemoryIndex(scheme, docs)
     search = Search(reader, engine=None, scheme=scheme, tree=_NoTree())  # type: ignore[arg-type]
     rendered = pattern.render()

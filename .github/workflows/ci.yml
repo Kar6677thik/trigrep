@@ -44,7 +44,7 @@ jobs:
         run: uv run pytest --cov=trigrep.domain --cov=trigrep.application --cov-report=term --cov-fail-under=85
 
   gate-cpython:
-    # G1 on CPython (SPEC 5.4): blocks merges. The index is rebuilt here, so it
+    # G1 on CPython (SPEC 5.4) for both backends: blocks merges. The index is rebuilt here, so it
     # is verified against the seal record this build writes (ADR-0002).
     runs-on: ubuntu-latest
     steps:
@@ -61,6 +61,12 @@ jobs:
         run: >-
           uv run python scripts/gate.py --corpus cpython --index indexes/cpython
           --expect ci-seals/cpython-trigram.json --host-label github-ci
+      - name: Build the CPython sparse index next to it
+        run: make index CORPUS=cpython BACKEND=sparse SEAL_DIR=ci-seals
+      - name: G1 gate for the sparse backend
+        run: >-
+          uv run python scripts/gate.py --corpus cpython --index indexes/cpython
+          --backend sparse --expect ci-seals/cpython-sparse.json --host-label github-ci
       - if: always()
         uses: actions/upload-artifact@v4
         with:
