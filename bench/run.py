@@ -156,6 +156,17 @@ def sorted_digest(data: bytes) -> str:
     return hashlib.sha256(b"\n".join(sorted(data.split(b"\n")))).hexdigest()
 
 
+def first_per_stratum(rows: Sequence[dict[str, Any]], n: int) -> list[dict[str, Any]]:
+    """The first ``n`` rows of each stratum, in order."""
+    taken: dict[str, int] = {}
+    out = []
+    for r in rows:
+        if taken.get(r["stratum"], 0) < n:
+            taken[r["stratum"]] = taken.get(r["stratum"], 0) + 1
+            out.append(r)
+    return out
+
+
 def select_rows(
     rows: list[dict[str, Any]], how: str, cold_ids: Sequence[str]
 ) -> list[dict[str, Any]]:
@@ -166,13 +177,7 @@ def select_rows(
         wanted = set(cold_ids)
         return [r for r in rows if r["id"] in wanted]
     if how == "control":
-        taken: dict[str, int] = {}
-        out = []
-        for r in rows:
-            if taken.get(r["stratum"], 0) < CONTROL_PER_STRATUM:
-                taken[r["stratum"]] = taken.get(r["stratum"], 0) + 1
-                out.append(r)
-        return out
+        return first_per_stratum(rows, CONTROL_PER_STRATUM)
     msg = f"queries must be all, cold_ids or control, not {how!r}"
     raise ValueError(msg)
 
@@ -253,9 +258,15 @@ def sectors_read() -> int:
 
 
 def drop_caches() -> int:
-    """``sync`` and drop the page cache through the one privileged helper."""
+    """``sync`` and drop the page cache through the one privileged helper.
+
+    Under ``sudo -n``, or directly when the runner is already root (a container).
+    """
+    if sys.platform == "win32":
+        return 1
     helper = ROOT / "scripts" / "drop_caches.sh"
-    return subprocess.run(["sudo", "-n", "sh", str(helper)], check=False).returncode
+    prefix = [] if os.geteuid() == 0 else ["sudo", "-n"]
+    return subprocess.run([*prefix, "sh", str(helper)], check=False).returncode
 
 
 def resident_pages(paths: Sequence[Path]) -> int | None:
@@ -494,7 +505,10 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
     parser.add_argument("--run", type=int, default=1)
     parser.add_argument("--seal-dir", type=Path, default=ROOT / "results" / "seals")
     parser.add_argument("--spool", type=Path, default=Path("/dev/shm/trigrep-spool"))  # noqa: S108 - tmpfs by design (SPEC 6.5)
-    parser.add_argument("--limit", type=int, help="first N blocks only (pilots)")
+    parser.add_argument("--limit", type=int, help="first N blocks only (smoke runs)")
+    parser.add_argument(
+        "--per-stratum", type=int, help="pilot: only the first N selected queries of each stratum"
+    )
     parser.add_argument("--label", default="", help="suffix for the result directory, e.g. pilot")
     args = parser.parse_args()
 
@@ -510,6 +524,8 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
         args.corpus
     ]
     chosen = select_rows(rows, exp.queries, cold_ids)
+    if args.per_stratum is not None:
+        chosen = first_per_stratum(chosen, args.per_stratum)
     backends = [b for b in BACKENDS if any(b in s for s in exp.systems)] or ["trigram"]
     if any(s.startswith("C") for s in exp.systems):
         backends = ["trigram"]
