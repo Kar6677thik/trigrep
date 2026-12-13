@@ -6,8 +6,8 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
 | --- | --- | --- |
 | M1 Reference and bounded trigram build | `feat/m1-reference-trigram-build` | merged (#1) |
 | M2 Planner and trigram gate | `feat/m2-planner-trigram-gate` | merged (#4) |
-| M3 Sparse backend and second gate | `feat/m3-sparse-gate` | in review |
-| M4 Final comparison and ship | `exp/m4-comparison` | planned |
+| M3 Sparse backend and second gate | `feat/m3-sparse-gate` | merged (#5) |
+| M4 Final comparison and ship | `exp/m4-comparison` | in review |
 
 ## M1: done
 
@@ -88,14 +88,44 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
   ripgrep took 38 ms (VM) or 72 ms (Kaggle) against about 118 or 272 ms for
   either trigrep backend. Interpreter start-up dominates trigrep's warm time.
 
-## M4: next
+## M4: done
 
-Final `build_cost`, `selectivity`, `warm_latency`, `cold_latency` and
-`wrapper_control` runs, break-even and backend comparison, analysis scripts,
-README results.
+- `analysis/`: the report generator (`make report`). It selects result
+  directories by measuring commit, skips pilots and dirty trees, lists voided
+  runs, and writes `results/report/`: warm percentiles per run, paired
+  per-query comparisons by stratum, cold descriptive tables, the wrapper
+  control, build cost, break-even with a seeded bootstrap interval (warm) or a
+  point value (cold), and the selectivity of both backends.
+- Final pass at `5d0b533`: three Kaggle sessions (builds, four G1 gates and
+  warm latency each; wrapper control in the first) and one VM pass (four G1
+  gates, cold latency, three build repetitions). 16 gates, 0 mismatches; no
+  voided run.
+- A measurement error was found in the first final pass (`f718f23`): the
+  runner's `Popen.wait(timeout=...)` polls with sleeps of up to 50 ms and
+  rounded every sample up. trigrep's own wait on ripgrep had the same loop.
+  Both fixed; the quantized runs are kept with a note.
+
+## M4: findings
+
+- **Warm, ripgrep wins on CPython** on every query (median ratio 3.7). On
+  Kubernetes trigrep wins the selective strata (S1, S3 to S5) and loses the
+  broad ones; the balanced mix is about even by median and worse by mean, so
+  a warm index never repays its build on that mix.
+- **Cold, the index wins**: median 93 against 144 ms (CPython) and 112 against
+  600 ms (Kubernetes), reading 6 to 12 times fewer sectors. Cold break-even on
+  the balanced mix is 122 queries (Kubernetes, trigram) to 4,203 (CPython,
+  sparse).
+- **The wrapper's fixed cost dominates**: about 175 ms per query on Kaggle
+  (C2 / C1). With access matched, the index alone makes Kubernetes 2.6 times
+  faster (C4 / C3 = 0.39).
+- **Sparse n-grams are more selective but not faster**: a third of the lookups
+  and of the decoded postings, a third of the candidates, at 7 to 13 times the
+  index size and 5 to 7 times the build time.
 
 ## Future work (not scheduled)
 
-- A persistent query process, to remove interpreter start-up from every query.
+- A persistent query process, to remove interpreter start-up from every query:
+  the M4 wrapper control puts that cost at about 175 ms per query.
 - Another posting codec or intersection method.
 - Workload B (agent-informed pattern mix), spec §7.2.
+- Cold runs on a dedicated host with more than one repetition per query.
