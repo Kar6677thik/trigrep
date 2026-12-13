@@ -1,0 +1,68 @@
+{
+  "experiment": "warm_latency",
+  "corpus": "kubernetes",
+  "run": 1,
+  "blocks": 8,
+  "systems": [
+    "rg",
+    "trigrep[trigram]",
+    "trigrep[sparse]"
+  ],
+  "voided": null,
+  "repeated_blocks_after_failed_reset": 0,
+  "elapsed_s": 22.733888414994,
+  "seconds_per_block": 2.84173605187425,
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 4.299930909997784,
+      "files": 27022
+    },
+    "sparse": {
+      "seconds": 19.89006487801089,
+      "files": 27022
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 4.307189644998289,
+      "files": 27022
+    },
+    "sparse": {
+      "seconds": 19.827773883996997,
+      "files": 27022
+    }
+  },
+  "host_load_at_end": {
+    "loadavg": [
+      "5.55",
+      "4.86",
+      "6.50"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 68.3,
+        "comm": "python"
+      },
+      {
+        "pcpu": 56.7,
+        "comm": "chromium"
+      },
+      {
+        "pcpu": 39.6,
+        "comm": "chromium"
+      },
+      {
+        "pcpu": 22.8,
+        "comm": "ffmpeg"
+      },
+      {
+        "pcpu": 21.7,
+        "comm": "ffmpeg"
+      },
+      {
+        "pcpu": 7.9,
+        "comm": "node"
+      }
+    ]
+  }
+}

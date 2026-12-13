@@ -1,0 +1,8 @@
+# SPEC 6.2 and 6.6: 3 queries per stratum, the four control settings, all warm.
+name = "wrapper_control"
+cache = "warm"
+seed = 1729
+queries = "control"
+systems = ["C1", "C2", "C3", "C4"]
+warmups = 2
+samples = 5

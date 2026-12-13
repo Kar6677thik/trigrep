@@ -4,10 +4,10 @@ Exact indexed regex search over a pinned git snapshot. The index only narrows
 the set of files; the pinned ripgrep reads the candidates, so the output is
 ripgrep's output, byte for byte.
 
-**Status: milestone M2 of 4** (trigram backend with a sound regex planner,
-gated against ripgrep on both corpora). The sparse n-gram backend and every
-latency number come in later milestones
-([roadmap](docs/roadmap.md)). Until then this README makes no speed claims.
+**Status: milestone M3 of 4.** Both backends, trigram and sparse n-grams, are
+built and gated against ripgrep on both corpora. The latency comparison comes
+in M4 ([roadmap](docs/roadmap.md)). Until then this README makes no speed
+claims.
 
 ## Problem
 
@@ -34,7 +34,7 @@ The full specification is [docs/SPEC.md](docs/SPEC.md).
 ```mermaid
 flowchart LR
   git[(pinned commit)] -->|ls-tree, cat-file| export[read-only tree/ + file table]
-  export --> build[bounded trigram build] --> idx[(lookup.bin, postings.bin, meta.json)]
+  export --> build[bounded build: trigram or sparse n-grams] --> idx[(lookup.bin, postings.bin, meta.json)]
   idx --> seal[seal record kept outside the index]
   q[pattern] --> plan{plannable?}
   plan -->|yes| look[posting lookups] --> rgc[rg over candidate files]
@@ -52,7 +52,7 @@ Needs [uv](https://docs.astral.sh/uv/) and git.
 make setup                       # environment, hooks, pinned ripgrep (hash-checked)
 make check                       # lint, types, tests
 make corpora                     # fetch CPython v3.14.0 and Kubernetes v1.34.0 (depth 1)
-make index CORPUS=cpython        # export, build, seal
+make index CORPUS=cpython        # export, build, seal (BACKEND=sparse for sparse n-grams)
 uv run trigrep search --index indexes/cpython -F 'PyErr_SetString'
 make verify CORPUS=cpython        # trusted verification against the seal record
                                  # (make index rewrites results/seals/<corpus>-trigram.json)
@@ -84,6 +84,23 @@ Raw data: [build_cost](results/build_cost/), [corpora](results/corpora/),
 estimator was 5 to 7 times too low and was replaced) are in
 [docs/design.md](docs/design.md#capacity-estimates).
 
+**Correctness gate (G1).** Every query of the frozen, synthetic workload A (240
+per corpus, 8 strata) is run through the CLI in ordered and unordered mode and
+compared byte for byte with ripgrep, inside a trusted session.
+
+| G1, instabox VM | CPython trigram | CPython sparse | Kubernetes trigram | Kubernetes sparse |
+| --- | --- | --- | --- | --- |
+| mismatches | 0 | 0 | 0 | 0 |
+| planned / no candidates / scanned | 188 / 16 / 36 | 175 / 29 / 36 | 176 / 18 / 46 | 167 / 27 / 46 |
+| S1-S6 planned or answered without candidates | 96.7% | 96.7% | 92.8% | 92.8% |
+
+Raw data: [results/gate](results/gate/). Sparse builds (max_len 16) peaked at
+968 MB (CPython) and 675 MB (Kubernetes) of summed PSS, within the 2 GiB gate.
+The first Kubernetes sparse build failed that gate at 5.4 GB and is kept in
+[build_cost](results/build_cost/) with the cause. Sparse build times were
+measured while other jobs loaded the shared VM, so they are not reported as
+build costs.
+
 Start-up cost on the same VM: importing trigrep's search path takes 65.2 ms p50,
 against 187.4 ms p50 for importing only the libraries the engineering rules name
 by default ([ADR-0003](docs/adr/0003-stdlib-only-runtime.md)).
@@ -95,6 +112,7 @@ by default ([ADR-0003](docs/adr/0003-stdlib-only-runtime.md)).
 - [ADR-0003](docs/adr/0003-stdlib-only-runtime.md) standard library only on the runtime path
 - [ADR-0004](docs/adr/0004-index-format.md) on-disk index format v1
 - [ADR-0005](docs/adr/0005-case-insensitive-planning.md) plan `-i` by widening the query, not by folding the index
+- [ADR-0006](docs/adr/0006-sparse-grams.md) sparse n-grams: definition, covering query and stored parameters
 - [Why the index never drops a match](docs/soundness.md): the soundness argument behind the gate
 
 ## Limitations
@@ -105,8 +123,9 @@ by default ([ADR-0003](docs/adr/0003-stdlib-only-runtime.md)).
   -c -o`, run a full ripgrep scan (spec §2.2, §2.3).
 - Exactness is claimed only inside a trusted session (a passing
   `verify --expect` against a seal record kept outside the index).
-- The benchmark host (a 4-core i5-8250U home server) is being reinstalled.
-  M1 numbers come from a cloud VM and are labelled that way.
+- The planned benchmark host (a 4-core i5-8250U home server) is unavailable.
+  Numbers come from a shared cloud VM (instabox) and from dedicated Kaggle CPU
+  sessions, and every table names its host.
 
 ## Roadmap
 

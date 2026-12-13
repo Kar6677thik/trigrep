@@ -111,6 +111,22 @@ substring of a line, each window of `t` is a window of that line. A literal
 shorter than 3 bytes gives `None`, which stage 2 reads as `ALL`. Grams are byte
 strings and may split a UTF-8 sequence; both sides slice the same bytes.
 
+For the sparse scheme (ADR-0006), whether a substring is a gram depends only on
+its own bytes and its length: its pair weights and the index's `max_len`, which
+the query reads from the index. Every gram in the cover of `t` is a substring
+of `t` with at most `max_len` bytes. If `t` occurs in a line, each of those
+grams occurs in the line with the same bytes, so `build_all` of the line
+contains it. The cover is therefore a subset of the line's grams. The cover is
+the set of maximal grams of `t`, and the tests compare it, and `build_all`,
+with brute-force lists at both caps under five weight tables (S2+).
+
+**P-sub** (sparse candidates are within trigram candidates, for a pure literal
+of at least 3 bytes, with exact keys and no shortcuts). Each 3-byte window of
+`t` is a gram, so it lies inside some maximal gram of `t`, which is in the
+cover. A file whose posting lists contain every cover gram has a line holding
+that maximal gram, and so the window. The file therefore has every trigram of
+`t`, and is a trigram candidate.
+
 ## S3: the index stores every gram of every line
 
 The posting list of `key(g)` contains every document with a line whose grams
@@ -149,8 +165,8 @@ ones the builder produced, checked by `verify --expect` before and after.
 | Rule | Tests |
 | --- | --- |
 | S1 | `tests/property/test_soundness.py`: lines built to match drawn patterns (with and without `-i`), and every string of length ≤ 6 over `{a, b}` against about 200 fixed patterns with Python `re` as a second oracle; `tests/unit/test_planner.py`: the named cases and each cap at, below and above its value |
-| S2 | `tests/contract/test_gram_scheme.py` |
+| S2 | `tests/contract/test_gram_scheme.py` for trigram, sparse-16 and sparse-8; `tests/contract/test_sparse.py`: S2+ brute-force oracles, the `abaaaaaab` witness, cross-configuration refusals, P-sub and the `2·len` posting bound |
 | S3 | `tests/contract/test_index_fidelity.py` |
-| S4 | `tests/property/test_soundness.py`: candidate sets contain every matching file at dense-skip fractions 0, 0.3, 0.5 and 1, with and without forced key collisions |
-| E, P-end | `tests/differential/test_regex_gate.py`: G2 fixtures, rule E cases and 300 drawn patterns (G3) against the pinned ripgrep; `scripts/gate.py`: G1 on the corpora |
+| S4 | `tests/property/test_soundness.py`: for each backend configuration, candidate sets contain every matching file at dense-skip fractions 0, 0.3, 0.5 and 1, with and without forced key collisions |
+| E, P-end | `tests/differential/` against trigram, sparse-16 and sparse-8 indexes of corpus-mini. `test_regex_gate.py`: G2 fixtures, rule E cases and 300 drawn patterns (G3) against the pinned ripgrep; `scripts/gate.py`: G1 on the corpora |
 | P-useful | `tests/differential/test_regex_gate.py`: listed patterns are planned with fewer candidates than the manifest |

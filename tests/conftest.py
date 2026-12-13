@@ -1,4 +1,4 @@
-"""Shared fixtures: corpus-mini, a built trigram index, and the pinned ripgrep."""
+"""Shared fixtures: corpus-mini, indexes of it for each backend, and the pinned ripgrep."""
 
 from __future__ import annotations
 
@@ -16,6 +16,8 @@ from tests.fixtures.corpus_mini import MiniRepo, build_repo
 from trigrep.adapters.fs_tree import make_writable
 from trigrep.application.search import SearchOutcome, SearchRequest
 from trigrep.bootstrap import build_use_case, checked_engine, search_use_case
+from trigrep.domain.grams.base import GramScheme
+from trigrep.domain.grams.sparse import SparseScheme
 from trigrep.domain.grams.trigram import TrigramScheme
 from trigrep.settings import Settings
 
@@ -29,11 +31,12 @@ settings.load_profile(os.environ.get("HYPOTHESIS_PROFILE", "ci"))
 
 @dataclass(frozen=True)
 class BuiltIndex:
-    """A snapshot directory with a trigram index and its seal record."""
+    """A snapshot directory with one backend's index and its seal record."""
 
     root: Path
     record: dict[str, Any]
     commit: str
+    backend: str = "trigram"
 
 
 @pytest.fixture(scope="session")
@@ -51,11 +54,14 @@ def mini_repo(tmp_path_factory: pytest.TempPathFactory) -> MiniRepo:
     return build_repo(tmp_path_factory.mktemp("mini") / "repo")
 
 
-def build_index(repo: MiniRepo, out: Path, workers: int = 1) -> BuiltIndex:
+def build_index(
+    repo: MiniRepo, out: Path, workers: int = 1, scheme: GramScheme | None = None
+) -> BuiltIndex:
     """Export and index ``repo`` into ``out``."""
+    scheme = scheme or TrigramScheme()
     use_case, _store = build_use_case(repo.path, out, workers)
-    result = use_case.run(repo.commit, TrigramScheme())
-    return BuiltIndex(out, result.record, repo.commit)
+    result = use_case.run(repo.commit, scheme)
+    return BuiltIndex(out, result.record, repo.commit, scheme.name)
 
 
 @pytest.fixture(scope="session")
@@ -70,6 +76,30 @@ def mini_index(
     shutil.rmtree(out, ignore_errors=True)
 
 
+GATE_SCHEMES: dict[str, GramScheme] = {
+    "sparse-16": SparseScheme(16),
+    "sparse-8": SparseScheme(8),
+}
+
+
+@pytest.fixture(scope="session", params=["trigram", *GATE_SCHEMES])
+def gate_index(
+    request: pytest.FixtureRequest,
+    mini_index: BuiltIndex,
+    tmp_path_factory: pytest.TempPathFactory,
+    mini_repo: MiniRepo,
+) -> Iterator[BuiltIndex]:
+    """corpus-mini indexed by every backend configuration the gate covers."""
+    if request.param == "trigram":
+        yield mini_index
+        return
+    out = tmp_path_factory.mktemp(f"mini-{request.param}") / "snap"
+    built = build_index(mini_repo, out, scheme=GATE_SCHEMES[request.param])
+    yield built
+    make_writable(out / "tree")
+    shutil.rmtree(out, ignore_errors=True)
+
+
 @pytest.fixture
 def fresh_index(mini_repo: MiniRepo, tmp_path: Path) -> Iterator[BuiltIndex]:
     """A private index a test may damage."""
@@ -78,9 +108,15 @@ def fresh_index(mini_repo: MiniRepo, tmp_path: Path) -> Iterator[BuiltIndex]:
     make_writable(tmp_path / "snap" / "tree")
 
 
-def trigrep_search(index: Path, settings_: Settings, request: SearchRequest) -> SearchOutcome:
+def trigrep_search(
+    index: Path | BuiltIndex, settings_: Settings, request: SearchRequest
+) -> SearchOutcome:
     """Run the search use case with captured output."""
-    search, reader = search_use_case(index, "trigram", settings_, capture=True)
+    if isinstance(index, BuiltIndex):
+        root, backend = index.root, index.backend
+    else:
+        root, backend = index, "trigram"
+    search, reader = search_use_case(root, backend, settings_, capture=True)
     try:
         return search.run(request)
     finally:

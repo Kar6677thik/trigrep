@@ -76,6 +76,7 @@ def main() -> int:  # noqa: PLR0915
     rows = [json.loads(line) for line in workload.read_text(encoding="utf-8").splitlines()]
     if args.limit:
         rows = rows[: args.limit]
+    started = time.perf_counter()
     record = load_seal_record(args.expect)
     settings = Settings.from_env()
     engine = checked_engine(settings, args.index / "tree", capture=True)
@@ -147,6 +148,7 @@ def main() -> int:  # noqa: PLR0915
         "planned_share_by_stratum": {k: planned[k] / total[k] for k in sorted(total)},
         "planned_share_s1_s6": sum(planned[k] for k in s1_s6)
         / max(1, sum(total[k] for k in s1_s6)),
+        "elapsed_s": time.perf_counter() - started,
         "trusted_verify_before": before,
         "trusted_verify_after": after,
         "seal_record_path": str(args.expect),

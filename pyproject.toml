@@ -48,6 +48,7 @@ ignore = [
 "tests/**" = ["S101", "D", "ANN", "PLR0915", "S108", "PT011", "T20", "S311", "RUF001"]
 "scripts/**" = ["T20", "D", "S311", "E402"]
 "bench/**" = ["T20"]
+"bench/run.py" = ["E402", "S311"]  # sys.path set before imports; seeded order, not crypto
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"

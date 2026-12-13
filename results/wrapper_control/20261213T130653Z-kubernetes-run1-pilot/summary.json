@@ -1,0 +1,45 @@
+{
+  "experiment": "wrapper_control",
+  "corpus": "kubernetes",
+  "run": 1,
+  "blocks": 8,
+  "systems": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "voided": null,
+  "repeated_blocks_after_failed_reset": 0,
+  "elapsed_s": 34.3814090770029,
+  "seconds_per_block": 4.2976761346253625,
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 5.854632742993999,
+      "files": 27022
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 4.1694927270000335,
+      "files": 27022
+    }
+  },
+  "host_load_at_end": {
+    "loadavg": [
+      "1.33",
+      "1.07",
+      "2.51"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 100.0,
+        "comm": "python"
+      },
+      {
+        "pcpu": 21.1,
+        "comm": "python"
+      }
+    ]
+  }
+}

@@ -8,6 +8,7 @@ from dataclasses import replace
 from pathlib import Path
 
 import pytest
+from bench.run import require_pinned
 
 from tests.conftest import BuiltIndex, build_index, reference, trigrep_search
 from tests.fixtures.corpus_mini import EXPECTED_EXCLUSIONS, MiniRepo, build_repo
@@ -39,6 +40,8 @@ def test_substituted_executable_with_same_version_is_refused(
         search_use_case(
             mini_index.root, "trigram", replace(rg_settings, rg_path=fake), capture=True
         )
+    with pytest.raises(EnginePinError, match="not the pinned ripgrep"):
+        require_pinned(replace(rg_settings, rg_path=fake), mini_index.root)
 
 
 def test_export_counts_every_exclusion(mini_index: BuiltIndex) -> None:

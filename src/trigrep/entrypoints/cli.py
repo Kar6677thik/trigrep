@@ -15,6 +15,7 @@ from trigrep.domain.errors import TrigrepError, UsageError
 
 _STARTED = time.perf_counter()
 EXIT_ERROR = 2
+BACKENDS = ["trigram", "sparse"]
 SCAN_ONLY_FLAGS = ("-v", "-w", "-x", "-S", "-l", "-c", "-o")
 _log = logging.getLogger("trigrep")
 
@@ -44,14 +45,17 @@ def _parser() -> argparse.ArgumentParser:
     idx.add_argument("--repo", type=Path, required=True)
     idx.add_argument("--commit", required=True)
     idx.add_argument("--out", type=Path, required=True)
-    idx.add_argument("--backend", choices=["trigram"], required=True)
+    idx.add_argument("--backend", choices=BACKENDS, required=True)
     idx.add_argument("--seal-out", type=Path, required=True)
     idx.add_argument("--workers", type=int, default=3)
+    idx.add_argument(
+        "--sparse-max-len", type=int, choices=[16, 8], default=16, help="sparse backend only"
+    )
     idx.add_argument("--force", action="store_true")
 
     srch = sub.add_parser("search", help="search the snapshot; output is ripgrep's")
     srch.add_argument("--index", type=Path)
-    srch.add_argument("--backend", choices=["trigram"])
+    srch.add_argument("--backend", choices=BACKENDS)
     srch.add_argument("-F", "--fixed-strings", action="store_true", dest="fixed")
     srch.add_argument("-i", "--ignore-case", action="store_true", dest="ignore_case")
     for flag in SCAN_ONLY_FLAGS:
@@ -64,21 +68,22 @@ def _parser() -> argparse.ArgumentParser:
 
     ver = sub.add_parser("verify", help="verify the export and index")
     ver.add_argument("--index", type=Path, required=True)
-    ver.add_argument("--backend", choices=["trigram"], required=True)
+    ver.add_argument("--backend", choices=BACKENDS, required=True)
     ver.add_argument("--expect", type=Path, help="seal record kept outside the index")
     return parser
 
 
 def _cmd_index(args: argparse.Namespace) -> int:
     from trigrep.bootstrap import build_use_case, checked_engine  # noqa: PLC0415
-    from trigrep.domain.grams.trigram import TrigramScheme  # noqa: PLC0415
+    from trigrep.domain.grams.registry import build_scheme  # noqa: PLC0415
     from trigrep.domain.seal import canonical_json  # noqa: PLC0415
     from trigrep.settings import Settings  # noqa: PLC0415
 
     settings = Settings.from_env()
     checked_engine(settings, args.out, capture=True)
     use_case, _store = build_use_case(args.repo, args.out, args.workers)
-    result = use_case.run(args.commit, TrigramScheme(), force=args.force)
+    scheme = build_scheme(args.backend, sparse_max_len=args.sparse_max_len)
+    result = use_case.run(args.commit, scheme, force=args.force)
     args.seal_out.parent.mkdir(parents=True, exist_ok=True)
     args.seal_out.write_bytes(canonical_json(result.record))
     sys.stderr.write(

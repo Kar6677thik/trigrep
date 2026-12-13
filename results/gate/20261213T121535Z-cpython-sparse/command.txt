@@ -1,0 +1,1 @@
+python scripts/gate.py --corpus cpython --index /var/tmp/trigrep/indexes/cpython --backend sparse --expect results/seals/cpython-sparse.json --host-label instabox-vm

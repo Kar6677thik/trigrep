@@ -1,0 +1,1 @@
+python scripts/measure_build.py --corpus cpython --backend sparse --out /var/tmp/trigrep/indexes --host-label instabox-vm

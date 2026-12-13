@@ -39,7 +39,7 @@ def assert_same(
     flags = _flags(fixed, ignore_case)
     code, out, err = reference(index.root, settings, flags, pattern)
     got = trigrep_search(
-        index.root, settings, SearchRequest(pattern, fixed=fixed, ignore_case=ignore_case)
+        index, settings, SearchRequest(pattern, fixed=fixed, ignore_case=ignore_case)
     )
     assert got.result.exit_code == code, (pattern, flags, got.outcome)
     assert got.result.stdout == out, (pattern, flags, got.outcome)
@@ -47,7 +47,7 @@ def assert_same(
         assert got.result.stderr == err, (pattern, flags)
     ucode, uout, _ = reference(index.root, settings, flags, pattern, ordered=False)
     unordered = trigrep_search(
-        index.root,
+        index,
         settings,
         SearchRequest(pattern, fixed=fixed, ignore_case=ignore_case, ordered=False),
     )
@@ -60,7 +60,7 @@ def candidates(
     index: BuiltIndex, settings: Settings, request: SearchRequest
 ) -> tuple[Outcome, list[str], int]:
     """The pre-fallback plan: outcome, candidate paths and manifest size."""
-    search, reader = search_use_case(index.root, "trigram", settings, capture=True)
+    search, reader = search_use_case(index.root, index.backend, settings, capture=True)
     try:
         plan = search.plan(request)
         paths = [reader.file(i).path for i in plan.candidates or []]
@@ -106,9 +106,9 @@ G2_REGEX = [
 @pytest.mark.parametrize("pattern", G2_REGEX)
 @pytest.mark.parametrize("ignore_case", [False, True])
 def test_g2_regex_fixtures(
-    mini_index: BuiltIndex, rg_settings: Settings, pattern: str, ignore_case: bool
+    gate_index: BuiltIndex, rg_settings: Settings, pattern: str, ignore_case: bool
 ) -> None:
-    assert_same(mini_index, rg_settings, pattern, ignore_case=ignore_case)
+    assert_same(gate_index, rg_settings, pattern, ignore_case=ignore_case)
 
 
 @pytest.mark.parametrize(
@@ -120,14 +120,14 @@ def test_g2_regex_fixtures(
     ],
 )
 def test_g2_case_folding_is_planned_and_keeps_the_target(
-    mini_index: BuiltIndex, rg_settings: Settings, pattern: str, fixed: bool, target: str
+    gate_index: BuiltIndex, rg_settings: Settings, pattern: str, fixed: bool, target: str
 ) -> None:
     request = SearchRequest(pattern, fixed=fixed, ignore_case=True)
-    outcome, paths, n_files = candidates(mini_index, rg_settings, request)
+    outcome, paths, n_files = candidates(gate_index, rg_settings, request)
     assert outcome is Outcome.PLANNED
     assert target in paths
     assert len(paths) < n_files
-    assert_same(mini_index, rg_settings, pattern, fixed=fixed, ignore_case=True)
+    assert_same(gate_index, rg_settings, pattern, fixed=fixed, ignore_case=True)
 
 
 @pytest.mark.parametrize(
@@ -141,9 +141,9 @@ def test_g2_case_folding_is_planned_and_keeps_the_target(
     ],
 )
 def test_g2_case_folding_outputs(
-    mini_index: BuiltIndex, rg_settings: Settings, pattern: str, ignore_case: bool
+    gate_index: BuiltIndex, rg_settings: Settings, pattern: str, ignore_case: bool
 ) -> None:
-    assert_same(mini_index, rg_settings, pattern, ignore_case=ignore_case)
+    assert_same(gate_index, rg_settings, pattern, ignore_case=ignore_case)
 
 
 @pytest.mark.parametrize(
@@ -158,9 +158,9 @@ def test_g2_case_folding_outputs(
     ],
 )
 def test_p_useful_patterns_are_planned_below_the_manifest(
-    mini_index: BuiltIndex, rg_settings: Settings, pattern: str
+    gate_index: BuiltIndex, rg_settings: Settings, pattern: str
 ) -> None:
-    outcome, paths, n_files = candidates(mini_index, rg_settings, SearchRequest(pattern))
+    outcome, paths, n_files = candidates(gate_index, rg_settings, SearchRequest(pattern))
     assert outcome is Outcome.PLANNED, outcome
     assert 0 < len(paths) < n_files
 
@@ -180,9 +180,9 @@ def test_p_useful_patterns_are_planned_below_the_manifest(
     ],
 )
 def test_rule_e_errors_and_fallbacks(
-    mini_index: BuiltIndex, rg_settings: Settings, pattern: str
+    gate_index: BuiltIndex, rg_settings: Settings, pattern: str
 ) -> None:
-    assert_same(mini_index, rg_settings, pattern)
+    assert_same(gate_index, rg_settings, pattern)
 
 
 @given(
@@ -191,7 +191,7 @@ def test_rule_e_errors_and_fallbacks(
     ignore_case=st.booleans(),
 )
 def test_g3_drawn_patterns(
-    mini_index: BuiltIndex, rg_settings: Settings, pattern: P, fixed: bool, ignore_case: bool
+    gate_index: BuiltIndex, rg_settings: Settings, pattern: P, fixed: bool, ignore_case: bool
 ) -> None:
     rendered = pattern.text if pattern.kind == "lit" and pattern.text in JUNK else pattern.render()
-    assert_same(mini_index, rg_settings, rendered, fixed=fixed, ignore_case=ignore_case)
+    assert_same(gate_index, rg_settings, rendered, fixed=fixed, ignore_case=ignore_case)

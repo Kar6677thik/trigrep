@@ -45,6 +45,29 @@ def mem_total_kb() -> int | None:
     return None
 
 
+BUSY_PCPU = 5.0  # a process above this share of one CPU is reported as competing load
+BUSY_MAX = 8
+
+
+def host_load() -> dict[str, Any]:
+    """Load average and the busiest processes, so a shared host's contention is on record.
+
+    Only command names are kept, never arguments, since other people's work may run there.
+    """
+    if sys.platform == "win32":
+        return {}
+    busy: list[dict[str, Any]] = []
+    for line in _cmd("ps", "-eo", "pcpu=,comm=", "--sort=-pcpu").splitlines():
+        pcpu, _, comm = line.strip().partition(" ")
+        try:
+            share = float(pcpu)
+        except ValueError:
+            continue
+        if share >= BUSY_PCPU and len(busy) < BUSY_MAX:
+            busy.append({"pcpu": share, "comm": comm.strip()})
+    return {"loadavg": _read("/proc/loadavg").split()[:3], "busy_processes": busy}
+
+
 def utc_stamp() -> str:
     """Timestamp used for result directory names."""
     return datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
@@ -81,6 +104,7 @@ def manifest(host_label: str, extra: dict[str, Any] | None = None) -> dict[str, 
         if sys.platform != "win32"
         else "",
         "governor": _read("/sys/devices/system/cpu/cpu0/cpufreq/scaling_governor").strip(),
+        "host_load_at_start": host_load(),
     }
     if extra:
         data.update(extra)

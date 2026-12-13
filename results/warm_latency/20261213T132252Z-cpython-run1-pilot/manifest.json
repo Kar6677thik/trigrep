@@ -1,0 +1,61 @@
+{
+  "host_label": "kaggle-cpu",
+  "utc": "20261213T132252Z",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cpu_count": 4,
+  "mem_total_kb": 32869292,
+  "os": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "kernel": "6.18.55+",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "git": "git version 2.43.0",
+  "trigrep_head": "76e01e4d5040f1cacb97914cfb887c6218e422c6",
+  "trigrep_dirty": false,
+  "ripgrep_version": "16.0.0",
+  "ripgrep_executable_sha256": "a60f4ad2206cb0234c077d9789231fd8a0f9895ff2e2dbbb3d2c944dc14b2613",
+  "storage": "NAME  ROTA MODEL             SIZE\nloop0    0                     1G\nloop1    0                    96G\nloop2    0                    20G\nsda      0 PersistentDisk      8T\nsdb      0 PersistentDisk    128G",
+  "governor": "",
+  "host_load_at_start": {
+    "loadavg": [
+      "1.06",
+      "1.79",
+      "1.47"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 67.5,
+        "comm": "python"
+      }
+    ]
+  },
+  "seal_records": {
+    "trigram": {
+      "backend": "trigram",
+      "backend_params": {
+        "key": "be24",
+        "len": 3
+      },
+      "built_utc": "2026-12-13T13:07:23Z",
+      "commit": "ebf955df7a89ed0c7968f79faec1de49f61ed7cb",
+      "format_version": 1,
+      "manifest_digest": "4b77875687ebc554f0611c2c325eeb2f9f5c140b49174d4b4545b25cc8722fca",
+      "seal": "73a02356fadb78361e0829d429eacb9dea74c6831f79de434ff7e2c6ba52f9d6",
+      "trigrep_version": "0.1.0"
+    },
+    "sparse": {
+      "backend": "sparse",
+      "backend_params": {
+        "key": "blake2b8-le",
+        "max_len": 16,
+        "min_len": 3,
+        "weight": "crc32-bigram"
+      },
+      "built_utc": "2026-12-13T13:11:17Z",
+      "commit": "ebf955df7a89ed0c7968f79faec1de49f61ed7cb",
+      "format_version": 1,
+      "manifest_digest": "4b77875687ebc554f0611c2c325eeb2f9f5c140b49174d4b4545b25cc8722fca",
+      "seal": "a35d1634c6831dac473fe4d64c723fd59f16826cfc66605d0726c0aa0a050c6e",
+      "trigrep_version": "0.1.0"
+    }
+  },
+  "seed": 1729
+}

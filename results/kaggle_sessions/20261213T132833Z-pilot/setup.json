@@ -1,0 +1,10 @@
+{
+  "drop_caches": false,
+  "setup_s": 23.29007840156555,
+  "builds": {
+    "cpython-trigram": 38.00909185409546,
+    "cpython-sparse": 233.83452486991882,
+    "kubernetes-trigram": 117.11977553367615,
+    "kubernetes-sparse": 577.0324676036835
+  }
+}

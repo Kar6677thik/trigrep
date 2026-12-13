@@ -1,0 +1,68 @@
+{
+  "experiment": "warm_latency",
+  "corpus": "cpython",
+  "run": 1,
+  "blocks": 8,
+  "systems": [
+    "rg",
+    "trigrep[trigram]",
+    "trigrep[sparse]"
+  ],
+  "voided": null,
+  "repeated_blocks_after_failed_reset": 0,
+  "elapsed_s": 16.296529868996004,
+  "seconds_per_block": 2.0370662336245005,
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 1.6256583429931197,
+      "files": 5054
+    },
+    "sparse": {
+      "seconds": 14.593771762010874,
+      "files": 5054
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 1.597982013001456,
+      "files": 5054
+    },
+    "sparse": {
+      "seconds": 14.56517658100347,
+      "files": 5054
+    }
+  },
+  "host_load_at_end": {
+    "loadavg": [
+      "4.32",
+      "4.53",
+      "6.68"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 66.8,
+        "comm": "python"
+      },
+      {
+        "pcpu": 57.6,
+        "comm": "chromium"
+      },
+      {
+        "pcpu": 39.5,
+        "comm": "chromium"
+      },
+      {
+        "pcpu": 22.9,
+        "comm": "ffmpeg"
+      },
+      {
+        "pcpu": 21.2,
+        "comm": "ffmpeg"
+      },
+      {
+        "pcpu": 8.0,
+        "comm": "node"
+      }
+    ]
+  }
+}

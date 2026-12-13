@@ -5,8 +5,8 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
 | # | Branch | Status |
 | --- | --- | --- |
 | M1 Reference and bounded trigram build | `feat/m1-reference-trigram-build` | merged (#1) |
-| M2 Planner and trigram gate | `feat/m2-planner-trigram-gate` | in review |
-| M3 Sparse backend and second gate | `feat/m3-sparse-gate` | next |
+| M2 Planner and trigram gate | `feat/m2-planner-trigram-gate` | merged (#4) |
+| M3 Sparse backend and second gate | `feat/m3-sparse-gate` | in review |
 | M4 Final comparison and ship | `exp/m4-comparison` | planned |
 
 ## M1: done
@@ -55,11 +55,44 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
   CPython as a CI job; G1 on Kubernetes run on the instabox VM and committed
   under `results/gate/`.
 
-## M3: next
+## M3: done
 
-Sparse n-gram backend (`build_all`, `build_covering`, BLAKE2b keys,
-parameters stored and sealed, both caps gated), sparse gate, benchmark
-harness and its pilot, host-time projection.
+- Sparse n-grams (ADR-0006): `build_all`, the maximal-gram cover, BLAKE2b
+  keys, parameters stored and sealed, a reader refuses any other cap. S2+
+  brute-force oracles at both caps under five weight tables, the `abaaaaaab`
+  witness, P-sub, and the differential tests for trigram, sparse-16 and
+  sparse-8.
+- Both sparse indexes built within the 2 GiB memory gate (968 MB and 675 MB of
+  tree PSS); G1 with the sparse backend passes on both corpora with zero
+  mismatches. CI runs G1 for both backends on CPython.
+- The first Kubernetes sparse build failed the memory gate at 5.4 GB: merged
+  runs were joined in memory. Fixed by streaming them; the failed run is kept.
+- `bench/run.py` with warm, cold and control experiments; `bench/kaggle/` runs
+  experiments on a Kaggle CPU session; `bench/project.py` computes the
+  host-time projection.
+- Pilots: one block per stratum and corpus for warm and control on Kaggle and
+  on the instabox VM, and cold on the VM. Projection H = 5.6 host hours against
+  the 12-hour budget, so the full matrix runs without reductions
+  (`results/host_time/`).
+
+## M3: findings that shape M4
+
+- **Hosts.** The benchmark host is still unavailable. Kaggle CPU sessions are
+  dedicated and start on a fresh boot, but their `/proc/sys` is read-only, so
+  cold runs are impossible there. The instabox VM can drop caches, but it is
+  shared with other work and cannot be rebooted. M4 therefore runs warm
+  latency, wrapper control and build cost on Kaggle, one session per
+  repetition and each with its own G1 gates, and cold latency with its own
+  build repetitions on the VM. Every table names its host.
+- **Pilot medians.** These are pilot figures, not results: warm on CPython,
+  ripgrep took 38 ms (VM) or 72 ms (Kaggle) against about 118 or 272 ms for
+  either trigrep backend. Interpreter start-up dominates trigrep's warm time.
+
+## M4: next
+
+Final `build_cost`, `selectivity`, `warm_latency`, `cold_latency` and
+`wrapper_control` runs, break-even and backend comparison, analysis scripts,
+README results.
 
 ## Future work (not scheduled)
 
