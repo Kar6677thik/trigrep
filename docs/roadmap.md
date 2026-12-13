@@ -4,9 +4,9 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
 
 | # | Branch | Status |
 | --- | --- | --- |
-| M1 Reference and bounded trigram build | `feat/m1-reference-trigram-build` | in review |
-| M2 Planner and trigram gate | `feat/m2-planner-trigram-gate` | next |
-| M3 Sparse backend and second gate | `feat/m3-sparse-gate` | planned |
+| M1 Reference and bounded trigram build | `feat/m1-reference-trigram-build` | merged (#1) |
+| M2 Planner and trigram gate | `feat/m2-planner-trigram-gate` | in review |
+| M3 Sparse backend and second gate | `feat/m3-sparse-gate` | next |
 | M4 Final comparison and ship | `exp/m4-comparison` | planned |
 
 ## M1: done
@@ -43,13 +43,23 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
   M2 checks with `-X importtime` whether build-only modules
   (`concurrent.futures`, the writer) are imported on the search path.
 
-## M2: next
+## M2: done
 
-Subset regex parser with budgets, literal analysis, query algebra and
-simplifier, evaluator, all four query outcomes, `--stats`; workload A drawn,
-screened and frozen; `docs/soundness.md`; `-i` and ADR-0005 if time allows.
-Exit criterion: the trigram gate (0 mismatches on G1–G4) in CI and on
-Kubernetes.
+- Strict subset parser with budgets, Cox-style literal analysis with the caps
+  of spec §4.5, query algebra, evaluator with dense skip and posting budget,
+  all query outcomes, `--stats`.
+- `-i` planned by widening the query (ADR-0005); its pre-fallback gate cases
+  pass, so `-i` stays in the planned row.
+- Workload A drawn and frozen for both corpora (`workloads/A/`).
+- `docs/soundness.md`; G2, G3 and the S1/S4 property tests in CI; G1 on
+  CPython as a CI job; G1 on Kubernetes run on the instabox VM and committed
+  under `results/gate/`.
+
+## M3: next
+
+Sparse n-gram backend (`build_all`, `build_covering`, BLAKE2b keys,
+parameters stored and sealed, both caps gated), sparse gate, benchmark
+harness and its pilot, host-time projection.
 
 ## Future work (not scheduled)
 
