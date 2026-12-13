@@ -1,0 +1,41 @@
+{
+  "experiment": "wrapper_control",
+  "corpus": "cpython",
+  "run": 1,
+  "blocks": 24,
+  "systems": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "voided": null,
+  "repeated_blocks_after_failed_reset": 0,
+  "elapsed_s": 126.84158899399972,
+  "seconds_per_block": 5.285066208083322,
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 3.6337696709997545,
+      "files": 5054
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 3.604704710000078,
+      "files": 5054
+    }
+  },
+  "host_load_at_end": {
+    "loadavg": [
+      "1.12",
+      "1.82",
+      "1.90"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 14.6,
+        "comm": "python"
+      }
+    ]
+  }
+}

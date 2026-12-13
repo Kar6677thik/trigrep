@@ -1,0 +1,55 @@
+{
+  "experiment": "gate",
+  "corpus": "cpython",
+  "backend": "sparse",
+  "set": "G1",
+  "workload": "workloads/A/cpython.jsonl",
+  "workload_sha256": "ecb3d143d89a10e7d90ff9a36594d200766605f0752daca7199e9e3a46b5e8a7",
+  "queries": 240,
+  "runs": 480,
+  "mismatches": 0,
+  "passed": true,
+  "failures": [],
+  "outcomes": {
+    "no_candidates": 29,
+    "planned": 175,
+    "scan_plan_all": 30,
+    "scan_threshold": 6
+  },
+  "planned_share_by_stratum": {
+    "S1": 1.0,
+    "S2": 0.9666666666666667,
+    "S3": 0.9666666666666667,
+    "S4": 1.0,
+    "S5": 1.0,
+    "S6": 0.8666666666666667,
+    "S7": 1.0,
+    "S8": 0.0
+  },
+  "planned_share_s1_s6": 0.9666666666666667,
+  "elapsed_s": 209.54439597500004,
+  "trusted_verify_before": {
+    "seconds": 34.43358842400016,
+    "files": 5054
+  },
+  "trusted_verify_after": {
+    "seconds": 33.97019669400015,
+    "files": 5054
+  },
+  "seal_record_path": "kaggle-seals/cpython-sparse.json",
+  "seal_record": {
+    "backend": "sparse",
+    "backend_params": {
+      "key": "blake2b8-le",
+      "max_len": 16,
+      "min_len": 3,
+      "weight": "crc32-bigram"
+    },
+    "built_utc": "2026-12-13T14:38:12Z",
+    "commit": "ebf955df7a89ed0c7968f79faec1de49f61ed7cb",
+    "format_version": 1,
+    "manifest_digest": "4b77875687ebc554f0611c2c325eeb2f9f5c140b49174d4b4545b25cc8722fca",
+    "seal": "5bfc7ce010c542fe7f65858a2280bb70be818a1af513d894c44997e18d956678",
+    "trigrep_version": "0.1.0"
+  }
+}
