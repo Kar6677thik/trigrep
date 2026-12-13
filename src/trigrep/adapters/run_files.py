@@ -18,11 +18,22 @@ _READ_BLOCK = 1 << 16  # records per read
 
 
 def write_run(path: Path, pairs: Iterable[tuple[int, int]]) -> int:
-    """Write already-sorted pairs; returns the byte size."""
+    """Write already-sorted pairs in blocks; returns the byte size.
+
+    Streaming matters: a merge pass hands this a generator over tens of millions
+    of pairs, which must never be held in memory at once.
+    """
     pack = RUN_RECORD.pack
-    data = b"".join(pack(key, doc) for key, doc in pairs)
-    path.write_bytes(data)
-    return len(data)
+    block: list[bytes] = []
+    size = 0
+    with open(path, "wb") as fh:
+        for key, doc in pairs:
+            block.append(pack(key, doc))
+            if len(block) >= _READ_BLOCK:
+                size += fh.write(b"".join(block))
+                block.clear()
+        size += fh.write(b"".join(block))
+    return size
 
 
 def read_run(path: Path) -> Iterator[tuple[int, int]]:
