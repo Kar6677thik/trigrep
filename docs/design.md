@@ -4,8 +4,43 @@ The full specification is `docs/SPEC.md` (revision 3). This document is the
 working design for the current milestone, as `AGENTS.md` §4 requires, and
 points into the spec instead of repeating it.
 
-Current milestone: **M2, planner and trigram gate** (`docs/roadmap.md`).
-The M1 design below still holds; this section adds what M2 changes.
+Current milestone: **M3, sparse backend and second gate** (`docs/roadmap.md`).
+The M1 and M2 designs below still hold; each section adds what its milestone
+changes.
+
+## M3: sparse backend, second gate, benchmark harness
+
+Functional:
+
+- `domain/grams/sparse.py`: CRC32 pair weights, `build_all` as `index_grams`,
+  the maximal-gram cover as `query_grams`, 8-byte BLAKE2b keys (ADR-0006).
+  `trigrep index --backend sparse [--sparse-max-len 8]` builds next to an
+  existing trigram index on the same export; a search builds its scheme from
+  the stored parameters only.
+- `bench/run.py` runs one `experiments/*.toml` on one corpus inside a trusted
+  session. A block is one query and one repetition with every system once, in
+  a seeded order; output is spooled to tmpfs under a 64 MiB file-size limit
+  and checked against the baseline after the timer stops. Cold blocks drop the
+  page cache before each system (`scripts/drop_caches.sh` under `sudo -n`),
+  warm the executable on corpus-mini, and check residency with `mincore(2)`.
+- Every manifest records the host's load average and its busiest processes,
+  because the only Linux host available is shared.
+
+Gate: zero mismatches on G1 for the sparse backend on both corpora, G2 and G3
+on corpus-mini for trigram, sparse-16 and sparse-8, S2+ and P-sub green, both
+sparse builds within the 2 GiB memory gate.
+
+Capacity, measured: the CPython sparse index holds 7.1 M keys (`lookup.bin`
+1.65 times the text bytes); Kubernetes holds 6.9 M keys and 70 M postings.
+
+Failure modes added in M3:
+
+| Failure | Behaviour |
+| --- | --- |
+| Index built with one sparse cap, read as another | refused with exit 2 before any lookup |
+| Merge pass over many runs | written in 64 Ki-record blocks; the first Kubernetes sparse build held a whole merged run in memory and failed the memory gate, kept in `results/build_cost/` |
+| Benchmark output above 64 MiB | the child hits the file-size limit and the run is void |
+| Cache reset fails or a probed file stays resident | the whole block is repeated, at most three times, then the run is void |
 
 ## M2: planner and gate
 
