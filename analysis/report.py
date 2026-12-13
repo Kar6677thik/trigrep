@@ -25,7 +25,13 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from analysis.stats import Percentiles, break_even_range, mean_saving_interval, paired
+from analysis.stats import (
+    Percentiles,
+    break_even,
+    break_even_range,
+    mean_saving_interval,
+    paired,
+)
 
 TRIGREP = ("trigrep[trigram]", "trigrep[sparse]")
 BACKEND_OF = {"trigrep[trigram]": "trigram", "trigrep[sparse]": "sparse"}
@@ -266,8 +272,14 @@ def build_section(build_dirs: list[Path]) -> dict[str, Any]:
     return out
 
 
-def breakeven_section(latency: dict[str, Any], builds: dict[str, Any], host: str) -> dict[str, Any]:
-    """``N*`` per backend, corpus and group from per-query medians, equal weights (SPEC 6.8)."""
+def breakeven_section(
+    latency: dict[str, Any], builds: dict[str, Any], host: str, *, ranges: bool = True
+) -> dict[str, Any]:
+    """``N*`` per backend, corpus and group from per-query medians, equal weights (SPEC 6.8).
+
+    With ``ranges=False`` (cold) only the point value: one cold repetition per query
+    gives no basis for an interval.
+    """
     out: dict[str, Any] = {}
     for corpus, cell in latency.items():
         med, strat = cell["medians"], cell["strata"]
@@ -282,14 +294,17 @@ def breakeven_section(latency: dict[str, Any], builds: dict[str, Any], host: str
                 if not ids:
                     continue
                 savings = [(med["rg"][q] - med[system][q]) / 1000 for q in ids]  # seconds
-                interval = mean_saving_interval(savings)
-                out[f"{corpus}|{backend}|{group}"] = {
-                    "queries": len(ids),
-                    "mean_saving_ms": interval[0] * 1000,
-                    "saving_interval_ms": [interval[1] * 1000, interval[2] * 1000],
-                    "fixed_s": b["fixed_s"],
-                    "n_star": break_even_range(fixed, interval),
-                }
+                cell_out: dict[str, Any] = {"queries": len(ids), "fixed_s": b["fixed_s"]}
+                if ranges:
+                    interval = mean_saving_interval(savings)
+                    cell_out["saving_interval_ms"] = [interval[1] * 1000, interval[2] * 1000]
+                    cell_out["n_star"] = break_even_range(fixed, interval)
+                else:
+                    mean = sum(savings) / len(savings)
+                    interval = (mean, mean, mean)
+                    cell_out["n_star"] = {"point": break_even(statistics.median(fixed), mean)}
+                cell_out["mean_saving_ms"] = interval[0] * 1000
+                out[f"{corpus}|{backend}|{group}"] = cell_out
     return out
 
 
@@ -468,15 +483,15 @@ def _render_breakeven(host: str, be: dict[str, Any]) -> list[str]:
     rows = []
     for key, cell in be.items():
         n = cell["n_star"]
-        lo_i, hi_i = cell["saving_interval_ms"]
-        rows.append(
-            [
-                *key.split("|"),
-                f"{cell['mean_saving_ms']:+.1f} ({lo_i:+.1f} to {hi_i:+.1f})",
-                f"{_nstar(n['point'])} ({_nstar(n['low'])} to {_nstar(n['high'])})",
-            ]
-        )
+        saving, nstar = f"{cell['mean_saving_ms']:+.1f}", _nstar(n["point"])
+        if "saving_interval_ms" in cell:
+            lo_i, hi_i = cell["saving_interval_ms"]
+            saving += f" ({lo_i:+.1f} to {hi_i:+.1f})"
+            nstar += f" ({_nstar(n['low'])} to {_nstar(n['high'])})"
+        rows.append([*key.split("|"), saving, nstar])
     head = ["corpus", "backend", "group", "mean saving (ms, 95% interval)", "N* (range)"]
+    if any("saving_interval_ms" not in c for c in be.values()):
+        head = ["corpus", "backend", "group", "mean saving (ms)", "N*"]
     return [f"## Break-even, {host}", "", *_table(head, rows)]
 
 
@@ -569,7 +584,9 @@ def build_report(root: Path, commits: set[str]) -> dict[str, Any]:
         "breakeven": {
             **{f"{h} (warm)": breakeven_section(w, builds, h) for h, w in warm.items()},
             **{
-                f"{h} (cold; repeated eviction, point values only)": breakeven_section(c, builds, h)
+                f"{h} (cold; repeated eviction, point values only)": breakeven_section(
+                    c, builds, h, ranges=False
+                )
                 for h, c in cold.items()
             },
         },

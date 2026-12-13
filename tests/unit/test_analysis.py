@@ -274,3 +274,13 @@ def test_render_names_hosts_and_sources(tree: Path) -> None:
     assert "`results/warm_latency/t1-c-run1`" in md
     assert "## Break-even, vm (warm)" in md
     assert "pilot" not in md
+
+
+def test_cold_break_even_is_point_only(tree: Path) -> None:
+    be = build_report(tree, {HEAD})["breakeven"]
+    cold = next(v for k, v in be.items() if k.startswith("vm (cold"))
+    cell = cold["c|trigram|S8"]
+    assert "saving_interval_ms" not in cell
+    # cold times are doubled in the fixture: q2 saves 480 ms against F = 15 s
+    assert cell["n_star"] == {"point": math.ceil(15 / 0.48)}
+    assert "| mean saving (ms) | N* |" in render(build_report(tree, {HEAD}))
