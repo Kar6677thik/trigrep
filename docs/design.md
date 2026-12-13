@@ -116,7 +116,7 @@ Capacity pilot (`results/capacity_pilot/`), checked against the builds above:
   pilot's small builds are dominated by fixed costs. Use the measured builds.
 - Throwaway sparse `build_all` (cap 16, single process, not the M3
   implementation): projected 33.8 M postings and 148 s for CPython, 61.4 M and
-  354 s for Kubernetes. That is far below the 3-hour rule of spec ง4.4, so M3
+  354 s for Kubernetes. That is far below the 3-hour rule of spec ยง4.4, so M3
   plans for cap 16.
 
 Import time (`results/import_time/`, fresh interpreter, 30 samples): floor
