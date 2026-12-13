@@ -1,0 +1,9 @@
+#!/bin/sh
+# Reject commit messages that carry attribution trailers or tool mentions.
+# Installed by `make setup` (git config core.hooksPath scripts/hooks).
+msg_file="$1"
+if grep -Eiq 'co-authored-by|generated with|claude|anthropic|copilot|chatgpt|openai codex|ai-generated' "$msg_file"; then
+  echo "commit-msg: message contains a forbidden attribution or tool mention; see AGENTS.md section 1." >&2
+  exit 1
+fi
+exit 0
