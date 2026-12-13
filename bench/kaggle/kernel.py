@@ -92,16 +92,18 @@ def main() -> int:
 def step_argv(py: str, step: list[str]) -> list[str]:
     """One plan step as a command line.
 
-    ``["build", corpus, backend, "fresh"|"reuse"]``: a measured build (SPEC 6.9) into
-    indexes/<corpus>, its seal record written to kaggle-seals/.
+    ``["build", corpus, backend, "fresh"|"reuse", rep]``: a measured build (SPEC 6.9)
+    into indexes/<corpus>, its seal record written to kaggle-seals/; ``rep`` (default 1)
+    numbers the session's build among the repetitions.
     ``["gate", corpus, backend]``: G1 on that index against that seal record.
     ``[experiment, corpus, run, *extra]``: ``bench/run.py``.
     """
     kind, corpus = step[0], step[1]
     if kind == "build":
-        backend, export = step[2], step[3]
+        backend, export, rep = step[2], step[3], (step[4:] or ["1"])[0]
         argv = [py, "scripts/measure_build.py", "--corpus", corpus, "--backend", backend]
         argv += ["--out", "indexes", "--seal-dir", "kaggle-seals", "--host-label", HOST]
+        argv += ["--rep", rep]
         return [*argv, "--fresh"] if export == "fresh" else argv
     if kind == "gate":
         backend = step[2]
