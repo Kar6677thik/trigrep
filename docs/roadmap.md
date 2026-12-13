@@ -7,7 +7,7 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
 | M1 Reference and bounded trigram build | `feat/m1-reference-trigram-build` | merged (#1) |
 | M2 Planner and trigram gate | `feat/m2-planner-trigram-gate` | merged (#4) |
 | M3 Sparse backend and second gate | `feat/m3-sparse-gate` | merged (#5) |
-| M4 Final comparison and ship | `exp/m4-comparison` | in review |
+| M4 Final comparison and ship | `exp/m4-comparison` | merged (#6) |
 
 ## M1: done
 
