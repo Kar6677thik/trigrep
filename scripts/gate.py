@@ -113,6 +113,11 @@ def main() -> int:  # noqa: PLR0915
                     "outcome": stat.get("outcome"),
                     "candidates": stat.get("candidates_before_fallback"),
                     "lookups": stat.get("lookups"),
+                    "bin": row.get("bin"),
+                    "half": row.get("half"),
+                    # the whole --stats record: this pass doubles as the untimed
+                    # selectivity pass of SPEC 6.6 (decoded bytes, child, phases)
+                    "stats": stat,
                 }
                 samples.append(sample)
                 if not ok:

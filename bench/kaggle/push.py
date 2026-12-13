@@ -1,7 +1,8 @@
 r"""Push ``bench/kaggle/kernel.py`` as a private Kaggle CPU kernel for one commit and plan.
 
     python bench/kaggle/push.py --slug trigrep-bench-pilot --commit <sha> \\
-        --plan '[["warm_latency", "cpython", "1", "--per-stratum", "1", "--label", "pilot"]]'
+        --plan '[["build", "cpython", "trigram", "fresh"], ["gate", "cpython", "trigram"],
+                 ["warm_latency", "cpython", "1", "--per-stratum", "1", "--label", "pilot"]]'
 
 Fetch the results afterwards with ``kaggle kernels output <user>/<slug> -p <dir>``.
 """
@@ -23,7 +24,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--slug", required=True)
     parser.add_argument("--commit", required=True)
-    parser.add_argument("--plan", required=True, help="JSON list of [experiment, corpus, run, ...]")
+    parser.add_argument("--plan", required=True, help="JSON list of steps (bench/kaggle/kernel.py)")
     parser.add_argument(
         "--user", default=None, help="Kaggle user name (default: from the CLI config)"
     )
