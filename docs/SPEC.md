@@ -197,8 +197,11 @@ All in `application/ports.py`, all small.
 ```python
 class GramScheme(Protocol):
     name: str
+
     def index_grams(self, line: bytes) -> Iterable[bytes]: ...
-    def query_grams(self, literal: bytes) -> Sequence[bytes] | None: ...  # None means "no constraint"
+    def query_grams(
+        self, literal: bytes
+    ) -> Sequence[bytes] | None: ...  # None means "no constraint"
     def key(self, gram: bytes) -> int: ...  # unsigned 64-bit
 ```
 

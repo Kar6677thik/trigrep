@@ -1,0 +1,95 @@
+# Trigrep
+
+Exact indexed regex search over a pinned git snapshot. The index only narrows
+the set of files; the pinned ripgrep reads the candidates, so the output is
+ripgrep's output, byte for byte.
+
+**Status: milestone M1 of 4** (reference behaviour and a bounded trigram build).
+The regex planner, the correctness gate on real corpora, the sparse n-gram
+backend and every latency number come in later milestones
+([roadmap](docs/roadmap.md)). Until then this README makes no speed claims.
+
+## Problem
+
+Coding agents run regex searches constantly. ripgrep reads every file on every
+query, which is fine on a small repository and slow on a large monorepo. An
+index can shrink the set of files that must be read, but only if it never
+hides a real match.
+
+This project is modelled on Cursor's post
+["Fast regex search: indexing text for agent tools"](https://cursor.com/blog/fast-regex-search)
+(Vicent Marti, March 2026), which describes trigram indexes and **sparse
+n-grams** with a covering query, but publishes no index size, build time or
+latency figures. Measuring those honestly is the point here. Other sources:
+
+- Russ Cox, [Regular Expression Matching with a Trigram Index](https://swtch.com/~rsc/regexp/regexp4.html) (2012): the regex-to-trigram query analysis.
+- Zobel, Moffat and Sacks-Davis, [Searching Large Lexicons for Partially Specified Terms using Compressed Inverted Files](https://www.vldb.org/conf/1993/P290.PDF) (VLDB 1993).
+- GitHub, [The technology behind GitHub's new code search](https://github.blog/engineering/architecture-optimization/the-technology-behind-githubs-new-code-search/) (2023).
+- [ripgrep](https://github.com/BurntSushi/ripgrep) by Andrew Gallant, version 16.0.0: the baseline, the verifier and the definition of correct output.
+
+The full specification is [docs/SPEC.md](docs/SPEC.md).
+
+## Architecture
+
+```mermaid
+flowchart LR
+  git[(pinned commit)] -->|ls-tree, cat-file| export[read-only tree/ + file table]
+  export --> build[bounded trigram build] --> idx[(lookup.bin, postings.bin, meta.json)]
+  idx --> seal[seal record kept outside the index]
+  q[pattern] --> plan{plannable?}
+  plan -->|yes| look[posting lookups] --> rgc[rg over candidate files]
+  plan -->|no| rgs[rg over the whole tree]
+```
+
+Layers (`domain`, `application`, `adapters`, `entrypoints`) and the composition
+root are described in [ADR-0001](docs/adr/0001-architecture.md).
+
+## Quick start
+
+Needs [uv](https://docs.astral.sh/uv/) and git.
+
+```sh
+make setup                       # environment, hooks, pinned ripgrep (hash-checked)
+make check                       # lint, types, tests
+make corpora                     # fetch CPython v3.14.0 and Kubernetes v1.34.0 (depth 1)
+make index CORPUS=cpython        # export, build, seal
+uv run trigrep search --index indexes/cpython -F 'PyErr_SetString'
+make verify CORPUS=cpython        # trusted verification against the seal record
+                                 # (make index rewrites results/seals/<corpus>-trigram.json)
+```
+
+`make help` lists every target. A rebuilt export has new file timestamps and
+therefore a new seal; verify a fresh build against the record it wrote
+([ADR-0002](docs/adr/0002-verified-export-and-seal.md)).
+
+## Results
+
+M1 results are listed below once committed. Every number links to its raw data
+under `results/`.
+
+## Design decisions
+
+- [ADR-0001](docs/adr/0001-architecture.md) layered architecture, single composition root
+- [ADR-0002](docs/adr/0002-verified-export-and-seal.md) search a verified read-only export, trusted through an external seal
+- [ADR-0003](docs/adr/0003-stdlib-only-runtime.md) standard library only on the runtime path
+- [ADR-0004](docs/adr/0004-index-format.md) on-disk index format v1
+
+## Limitations
+
+- One immutable snapshot; no live edits, no incremental update.
+- Pure Python indexer and wrapper; one query at a time.
+- In M1 only `-F` without `-i` is planned; every other accepted flag runs a
+  full ripgrep scan.
+- Exactness is claimed only inside a trusted session (a passing
+  `verify --expect` against a seal record kept outside the index).
+- The benchmark host (a 4-core i5-8250U home server) is being reinstalled.
+  M1 numbers come from a cloud VM and are labelled that way.
+
+## Roadmap
+
+See [docs/roadmap.md](docs/roadmap.md).
+
+## Licence of the corpora
+
+CPython (PSF-2.0) and Kubernetes (Apache-2.0) are fetched at pinned commits and
+never committed here.
