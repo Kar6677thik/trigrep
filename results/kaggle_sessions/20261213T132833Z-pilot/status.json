@@ -1,0 +1,54 @@
+[
+  {
+    "experiment": "warm_latency",
+    "corpus": "cpython",
+    "run": "1",
+    "extra": [
+      "--per-stratum",
+      "1",
+      "--label",
+      "pilot"
+    ],
+    "ok": true,
+    "seconds": 114.57227277755737
+  },
+  {
+    "experiment": "warm_latency",
+    "corpus": "kubernetes",
+    "run": "1",
+    "extra": [
+      "--per-stratum",
+      "1",
+      "--label",
+      "pilot"
+    ],
+    "ok": true,
+    "seconds": 171.02572679519653
+  },
+  {
+    "experiment": "wrapper_control",
+    "corpus": "cpython",
+    "run": "1",
+    "extra": [
+      "--per-stratum",
+      "1",
+      "--label",
+      "pilot"
+    ],
+    "ok": true,
+    "seconds": 55.59644556045532
+  },
+  {
+    "experiment": "wrapper_control",
+    "corpus": "kubernetes",
+    "run": "1",
+    "extra": [
+      "--per-stratum",
+      "1",
+      "--label",
+      "pilot"
+    ],
+    "ok": true,
+    "seconds": 131.8159351348877
+  }
+]

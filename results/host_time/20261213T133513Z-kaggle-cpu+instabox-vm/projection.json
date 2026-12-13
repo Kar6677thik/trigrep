@@ -1,0 +1,96 @@
+{
+  "pilots": [
+    {
+      "experiment": "warm_latency",
+      "corpus": "cpython",
+      "seconds_per_block": 4.310486389375001,
+      "launch_seconds": 0.222089273,
+      "blocks": 8,
+      "path": "results/warm_latency/20261213T132252Z-cpython-run1-pilot"
+    },
+    {
+      "experiment": "warm_latency",
+      "corpus": "kubernetes",
+      "seconds_per_block": 6.577102301499991,
+      "launch_seconds": 0.273662889,
+      "blocks": 8,
+      "path": "results/warm_latency/20261213T132446Z-kubernetes-run1-pilot"
+    },
+    {
+      "experiment": "wrapper_control",
+      "corpus": "cpython",
+      "seconds_per_block": 5.955735634625,
+      "launch_seconds": 0.2214266615,
+      "blocks": 8,
+      "path": "results/wrapper_control/20261213T132737Z-cpython-run1-pilot"
+    },
+    {
+      "experiment": "wrapper_control",
+      "corpus": "kubernetes",
+      "seconds_per_block": 13.729976885750006,
+      "launch_seconds": 0.52307774,
+      "blocks": 8,
+      "path": "results/wrapper_control/20261213T132833Z-kubernetes-run1-pilot"
+    },
+    {
+      "experiment": "cold_latency",
+      "corpus": "cpython",
+      "seconds_per_block": 1.0613112077498954,
+      "launch_seconds": 0.1935089975,
+      "blocks": 8,
+      "path": "results/cold_latency/20261213T123941Z-cpython-run1-pilot"
+    },
+    {
+      "experiment": "cold_latency",
+      "corpus": "kubernetes",
+      "seconds_per_block": 2.1064361927492428,
+      "launch_seconds": 0.26901747600000003,
+      "blocks": 8,
+      "path": "results/cold_latency/20261213T124112Z-kubernetes-run1-pilot"
+    }
+  ],
+  "builds_s": {
+    "kaggle/cpython/trigram": 36.8,
+    "kaggle/cpython/sparse": 244.2,
+    "kaggle/kubernetes/trigram": 110.6,
+    "kaggle/kubernetes/sparse": 572.3,
+    "vm/cpython/trigram": 14.4,
+    "vm/kubernetes/trigram": 41.7,
+    "vm/cpython/sparse": 155.7,
+    "vm/kubernetes/sparse": 336.6
+  },
+  "gates_s": {
+    "vm/cpython/trigram": 69.0,
+    "vm/kubernetes/trigram": 141.0,
+    "vm/cpython/sparse": 150.0,
+    "vm/kubernetes/sparse": 183.0,
+    "kaggle/cpython/trigram": 478.0,
+    "kaggle/kubernetes/trigram": 977.0,
+    "kaggle/cpython/sparse": 1040.0,
+    "kaggle/kubernetes/sparse": 1268.0
+  },
+  "sources": [
+    "kaggle builds: results/kaggle_sessions/20261213T132833Z-pilot/setup.json",
+    "vm builds: results/build_cost (trigram at 1d87555; sparse 20261213T115901Z and 20261213T123135Z, host under load)",
+    "vm gates: job start times from instabox jobs ls to the result directory stamps; the final cold runs re-gate at the final commit",
+    "kaggle gates: not yet measured; VM gate seconds x 2.31 (median trigrep launch, kaggle 272 ms / vm 118 ms) x 3 sessions"
+  ],
+  "budget_h": 12.0,
+  "steps": [
+    {
+      "applied": "none",
+      "hours": {
+        "warm_latency": 2.1775177381749984,
+        "cold_latency": 0.10559158001663795,
+        "wrapper_control": 0.1312380834691667,
+        "builds": 1.2602499999999999,
+        "gates": 1.1961111111111111,
+        "reruns": 0.7306062769157871
+      },
+      "H": 5.601314789687701,
+      "notes": []
+    }
+  ],
+  "final_H": 5.601314789687701,
+  "verdict": "full matrix"
+}

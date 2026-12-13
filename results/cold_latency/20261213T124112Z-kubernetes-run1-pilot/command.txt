@@ -1,0 +1,1 @@
+python bench/run.py --experiment experiments/cold_latency.toml --corpus kubernetes --index /var/tmp/trigrep/indexes/kubernetes --host-label instabox-vm --per-stratum 1 --limit 8 --label pilot

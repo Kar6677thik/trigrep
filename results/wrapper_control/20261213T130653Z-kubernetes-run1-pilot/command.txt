@@ -1,0 +1,1 @@
+python bench/run.py --experiment experiments/wrapper_control.toml --corpus kubernetes --index /var/tmp/trigrep/indexes/kubernetes --host-label instabox-vm --per-stratum 1 --label pilot

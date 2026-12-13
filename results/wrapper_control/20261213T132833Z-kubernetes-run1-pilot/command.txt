@@ -1,0 +1,1 @@
+python bench/run.py --experiment experiments/wrapper_control.toml --corpus kubernetes --index indexes/kubernetes --host-label kaggle-cpu --run 1 --seal-dir kaggle-seals --per-stratum 1 --label pilot

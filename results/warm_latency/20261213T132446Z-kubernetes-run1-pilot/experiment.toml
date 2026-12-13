@@ -1,0 +1,8 @@
+# SPEC 6.6: every workload A query, all systems, 2 discarded warm-ups then 5 timed samples.
+name = "warm_latency"
+cache = "warm"
+seed = 1729
+queries = "all"
+systems = ["rg", "trigrep[trigram]", "trigrep[sparse]"]
+warmups = 2
+samples = 5
