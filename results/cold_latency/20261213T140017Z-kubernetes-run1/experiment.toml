@@ -1,0 +1,10 @@
+# SPEC 6.4 and 6.6: cold_ids (5 per stratum) x 3 repetitions; one reset and one
+# warm-up launch on corpus-mini before each system's single timed sample.
+name = "cold_latency"
+cache = "cold"
+seed = 1729
+queries = "cold_ids"
+systems = ["rg", "trigrep[trigram]", "trigrep[sparse]"]
+warmups = 0
+samples = 1
+repetitions = 3
