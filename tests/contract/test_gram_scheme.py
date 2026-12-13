@@ -9,13 +9,14 @@ from hypothesis import strategies as st
 from trigrep.domain.errors import IncompatibleIndexError
 from trigrep.domain.grams.base import GramScheme
 from trigrep.domain.grams.registry import scheme_from_params
+from trigrep.domain.grams.sparse import SparseScheme
 from trigrep.domain.grams.trigram import TrigramScheme
 
-SCHEMES: list[GramScheme] = [TrigramScheme()]
+SCHEMES: list[GramScheme] = [TrigramScheme(), SparseScheme(16), SparseScheme(8)]
 small_bytes = st.binary(max_size=40) | st.text(alphabet="ab\néK", max_size=30).map(str.encode)
 
 
-@pytest.fixture(params=SCHEMES, ids=lambda s: s.name)
+@pytest.fixture(params=SCHEMES, ids=lambda s: f"{s.name}-{dict(s.params).get('max_len', 3)}")
 def scheme(request: pytest.FixtureRequest) -> GramScheme:
     s: GramScheme = request.param
     return s

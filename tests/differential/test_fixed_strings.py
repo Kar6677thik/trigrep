@@ -1,4 +1,4 @@
-"""End-to-end checkpoint: export -> trigram index -> ``search -F`` equals the reference."""
+"""End-to-end checkpoint: export -> index (every backend) -> ``search -F`` equals the reference."""
 
 from __future__ import annotations
 
@@ -41,10 +41,10 @@ def _sorted_digest(data: bytes) -> str:
 
 @pytest.mark.parametrize("literal", LITERALS)
 def test_ordered_output_is_byte_identical(
-    mini_index: BuiltIndex, rg_settings: Settings, literal: str
+    gate_index: BuiltIndex, rg_settings: Settings, literal: str
 ) -> None:
-    ref_code, ref_out, ref_err = reference(mini_index.root, rg_settings, ["-F"], literal)
-    got = trigrep_search(mini_index.root, rg_settings, SearchRequest(literal, fixed=True))
+    ref_code, ref_out, ref_err = reference(gate_index.root, rg_settings, ["-F"], literal)
+    got = trigrep_search(gate_index, rg_settings, SearchRequest(literal, fixed=True))
     assert got.result.exit_code == ref_code
     assert got.result.stdout == ref_out
     if ref_code == 2:
@@ -53,12 +53,10 @@ def test_ordered_output_is_byte_identical(
 
 @pytest.mark.parametrize("literal", LITERALS)
 def test_unordered_output_has_same_records(
-    mini_index: BuiltIndex, rg_settings: Settings, literal: str
+    gate_index: BuiltIndex, rg_settings: Settings, literal: str
 ) -> None:
-    ref_code, ref_out, _ = reference(mini_index.root, rg_settings, ["-F"], literal, ordered=False)
-    got = trigrep_search(
-        mini_index.root, rg_settings, SearchRequest(literal, fixed=True, ordered=False)
-    )
+    ref_code, ref_out, _ = reference(gate_index.root, rg_settings, ["-F"], literal, ordered=False)
+    got = trigrep_search(gate_index, rg_settings, SearchRequest(literal, fixed=True, ordered=False))
     assert got.result.exit_code == ref_code
     assert _sorted_digest(got.result.stdout) == _sorted_digest(ref_out)
 
@@ -67,18 +65,18 @@ def test_unordered_output_has_same_records(
     "literal", ["needle_in_long_line", "needle_deep", "dash foo", "order foo", "résumé"]
 )
 def test_selective_literals_are_planned_with_few_candidates(
-    mini_index: BuiltIndex, rg_settings: Settings, literal: str
+    gate_index: BuiltIndex, rg_settings: Settings, literal: str
 ) -> None:
-    got = trigrep_search(mini_index.root, rg_settings, SearchRequest(literal, fixed=True))
+    got = trigrep_search(gate_index, rg_settings, SearchRequest(literal, fixed=True))
     assert got.outcome is Outcome.PLANNED
     assert got.candidates is not None
     assert 0 < got.candidates < 10
 
 
 def test_absent_literal_is_validated_not_scanned(
-    mini_index: BuiltIndex, rg_settings: Settings
+    gate_index: BuiltIndex, rg_settings: Settings
 ) -> None:
-    got = trigrep_search(mini_index.root, rg_settings, SearchRequest("zzqqxx-absent", fixed=True))
+    got = trigrep_search(gate_index, rg_settings, SearchRequest("zzqqxx-absent", fixed=True))
     assert got.outcome is Outcome.NO_CANDIDATES
     assert got.result.exit_code == 1
     assert got.result.stdout == b""
@@ -94,21 +92,17 @@ def test_absent_literal_is_validated_not_scanned(
     ],
 )
 def test_unplanned_queries_match_reference(
-    mini_index: BuiltIndex, rg_settings: Settings, pattern: str, flags: list[str]
+    gate_index: BuiltIndex, rg_settings: Settings, pattern: str, flags: list[str]
 ) -> None:
-    ref_code, ref_out, ref_err = reference(mini_index.root, rg_settings, flags, pattern)
-    got = trigrep_search(
-        mini_index.root, rg_settings, SearchRequest(pattern, scan_flags=tuple(flags))
-    )
+    ref_code, ref_out, ref_err = reference(gate_index.root, rg_settings, flags, pattern)
+    got = trigrep_search(gate_index, rg_settings, SearchRequest(pattern, scan_flags=tuple(flags)))
     assert got.outcome is not Outcome.PLANNED
     assert (got.result.exit_code, got.result.stdout) == (ref_code, ref_out)
     assert got.result.stderr == ref_err
 
 
-def test_force_scan_matches_reference(mini_index: BuiltIndex, rg_settings: Settings) -> None:
-    ref = reference(mini_index.root, rg_settings, ["-F"], "foo")
-    got = trigrep_search(
-        mini_index.root, rg_settings, SearchRequest("foo", fixed=True, force_scan=True)
-    )
+def test_force_scan_matches_reference(gate_index: BuiltIndex, rg_settings: Settings) -> None:
+    ref = reference(gate_index.root, rg_settings, ["-F"], "foo")
+    got = trigrep_search(gate_index, rg_settings, SearchRequest("foo", fixed=True, force_scan=True))
     assert got.outcome is Outcome.SCAN_FORCED
     assert (got.result.exit_code, got.result.stdout) == ref[:2]

@@ -43,3 +43,51 @@ def test_index_search_verify(
     (snap / "trigram" / "SEAL").write_text("0" * 64)
     assert main(["verify", "--index", str(snap), "--backend", "trigram"]) == 2
     make_writable(snap / "tree")
+
+
+def test_sparse_next_to_trigram(
+    mini_repo: MiniRepo, tmp_path: Path, capfd: pytest.CaptureFixture[str]
+) -> None:
+    snap, seals = tmp_path / "snap", tmp_path / "seals"
+    base = ["index", "--repo", str(mini_repo.path), "--commit", mini_repo.commit]
+    base += ["--out", str(snap), "--workers", "2"]
+    tri = [*base, "--backend", "trigram", "--seal-out", str(seals / "t.json")]
+    assert main(tri) == 0
+    sparse = [*base, "--backend", "sparse", "--sparse-max-len", "8"]
+    assert main([*sparse, "--seal-out", str(seals / "s.json")]) == 0
+    record = json.loads((seals / "s.json").read_bytes())
+    assert record["backend_params"] == {
+        "min_len": 3,
+        "max_len": 8,
+        "weight": "crc32-bigram",
+        "key": "blake2b8-le",
+    }
+    assert main([*sparse, "--seal-out", str(seals / "s.json")]) == 2  # exists: needs --force
+    capfd.readouterr()
+
+    assert main(["search", "--index", str(snap), "-F", "needle_deep"]) == 2
+    assert "--backend is required" in capfd.readouterr().err
+    for backend in ("trigram", "sparse"):
+        assert (
+            main(["search", "--index", str(snap), "--backend", backend, "-F", "needle_deep"]) == 0
+        )
+        assert "file.txt:1:" in capfd.readouterr().out
+        seal = seals / ("t.json" if backend == "trigram" else "s.json")
+        assert (
+            main(["verify", "--index", str(snap), "--backend", backend, "--expect", str(seal)]) == 0
+        )
+    assert (
+        main(
+            [
+                "verify",
+                "--index",
+                str(snap),
+                "--backend",
+                "sparse",
+                "--expect",
+                str(seals / "t.json"),
+            ]
+        )
+        == 2
+    )
+    make_writable(snap / "tree")

@@ -24,7 +24,8 @@ from bench.memsampler import TreeMemorySampler
 from scripts.fetch_corpus import CORPORA
 from trigrep.adapters.fs_tree import make_writable
 from trigrep.bootstrap import build_use_case, load_seal_record, verify_use_case
-from trigrep.domain.grams.trigram import TrigramScheme
+from trigrep.domain.grams.registry import SUPPORTED_BACKENDS, build_scheme
+from trigrep.domain.grams.sparse import DEFAULT_MAX_LEN, SUPPORTED_MAX_LEN
 from trigrep.domain.seal import canonical_json
 
 GATE_KB = 2_097_152  # 2.0 GiB, SPEC 4.4
@@ -46,11 +47,21 @@ def _rusage() -> dict[str, float | None]:
     }
 
 
+def seal_name(backend: str, sparse_max_len: int) -> str:
+    """``trigram``, ``sparse`` (max_len 16) or ``sparse8``: one seal record per configuration."""
+    if backend == "sparse" and sparse_max_len != DEFAULT_MAX_LEN:
+        return f"sparse{sparse_max_len}"
+    return backend
+
+
 def main() -> int:
     """CLI."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--corpus", choices=list(CORPORA), required=True)
-    parser.add_argument("--backend", choices=["trigram"], default="trigram")
+    parser.add_argument("--backend", choices=list(SUPPORTED_BACKENDS), default="trigram")
+    parser.add_argument(
+        "--sparse-max-len", type=int, choices=list(SUPPORTED_MAX_LEN), default=DEFAULT_MAX_LEN
+    )
     parser.add_argument("--workers", type=int, default=3)
     parser.add_argument(
         "--host-label", required=True, help="e.g. 'benchmark-host' or 'instabox-vm'"
@@ -67,14 +78,15 @@ def main() -> int:
         shutil.rmtree(snap)
     use_case, _ = build_use_case(ROOT / "corpora" / f"{args.corpus}.git", snap, args.workers)
 
+    scheme = build_scheme(args.backend, sparse_max_len=args.sparse_max_len)
     wall0 = time.perf_counter()
     with TreeMemorySampler() as sampler:
-        result = use_case.run(corpus.commit, TrigramScheme(), force=True)
+        result = use_case.run(corpus.commit, scheme, force=True)
     wall = time.perf_counter() - wall0
     cpu = _rusage()
 
     args.seal_dir.mkdir(parents=True, exist_ok=True)
-    seal_path = args.seal_dir / f"{args.corpus}-{args.backend}.json"
+    seal_path = args.seal_dir / f"{args.corpus}-{seal_name(args.backend, args.sparse_max_len)}.json"
     seal_path.write_bytes(canonical_json(result.record))
 
     verifier, store = verify_use_case(snap)
@@ -94,6 +106,7 @@ def main() -> int:
         "corpus": args.corpus,
         "commit": corpus.commit,
         "backend": args.backend,
+        "backend_params": dict(scheme.params),
         "workers": args.workers,
         "exported": result.exported,
         "wall_s": wall,
