@@ -12,6 +12,7 @@ import os
 import platform
 import subprocess
 import sys
+import threading
 import tomllib
 from collections.abc import Sequence
 from dataclasses import dataclass
@@ -100,6 +101,32 @@ def check_pin(rg_path: Path, pin: RipgrepPin) -> None:
 def candidate_spelling(path: str) -> str:
     """How a manifest path is passed to ripgrep so it prints like discovery does."""
     return "." + os.sep + path.replace("/", os.sep)
+
+
+def communicate_until(
+    proc: subprocess.Popen[bytes], stdin: bytes | None, timeout_s: float
+) -> tuple[bytes | None, bytes | None, bool]:
+    """``communicate`` with a deadline, without polling for the exit.
+
+    ``Popen.wait`` and ``communicate`` with a timeout poll ``waitpid`` with sleeps
+    that grow to 50 ms, which rounds every child's run time up to the next poll.
+    This waits blocking and enforces the deadline from a timer that kills the
+    child. Returns stdout, stderr and whether the deadline killed it.
+    """
+    fired = threading.Event()
+
+    def kill() -> None:
+        fired.set()
+        proc.kill()
+
+    timer = threading.Timer(timeout_s, kill)
+    timer.daemon = True
+    timer.start()
+    try:
+        stdout, stderr = proc.communicate(stdin)
+    finally:
+        timer.cancel()
+    return stdout, stderr, fired.is_set()
 
 
 class RipgrepEngine:
