@@ -1,0 +1,48 @@
+{
+  "experiment": "cold_latency",
+  "corpus": "cpython",
+  "run": 1,
+  "blocks": 120,
+  "systems": [
+    "rg",
+    "trigrep[trigram]",
+    "trigrep[sparse]"
+  ],
+  "voided": null,
+  "repeated_blocks_after_failed_reset": 0,
+  "elapsed_s": 90.61225082099554,
+  "seconds_per_block": 0.7551020901749629,
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 1.6188035589875653,
+      "files": 5054
+    },
+    "sparse": {
+      "seconds": 14.941996638008277,
+      "files": 5054
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 1.5950672320032027,
+      "files": 5054
+    },
+    "sparse": {
+      "seconds": 14.625612873001955,
+      "files": 5054
+    }
+  },
+  "host_load_at_end": {
+    "loadavg": [
+      "1.95",
+      "1.57",
+      "1.40"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 31.1,
+        "comm": "python"
+      }
+    ]
+  }
+}
