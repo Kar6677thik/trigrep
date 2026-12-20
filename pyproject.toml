@@ -13,7 +13,7 @@ trigrep = "trigrep.entrypoints.cli:main"
 [dependency-groups]
 dev = [
     "ruff==0.17.7",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "pytest==9.2.0",
     "hypothesis==6.173.2",
     "pytest-cov==7.1.0",
