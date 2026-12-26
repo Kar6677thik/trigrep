@@ -1,0 +1,100 @@
+{
+  "corpus": "linux",
+  "backend": "sparse",
+  "queries": 8,
+  "dropped_over_spool_cap": [],
+  "floors_p50_ms": {
+    "python -I -S -c pass": 20.2,
+    "python -c pass (clean venv)": 23.74,
+    "python -c pass (dev venv)": 30.84,
+    "search imports (-I -S)": 161.27,
+    "search imports (clean venv)": 165.63,
+    "search imports (dev venv)": 165.33
+  },
+  "all_p50_ms": {
+    "cli": 272.77,
+    "cli_clean_venv": 267.66,
+    "rg": 902.56,
+    "session_c_client": 68.08,
+    "session_open_caller": 60.36,
+    "session_python_client": 95.15
+  },
+  "per_query_p50_ms": {
+    "linux-hand-0": {
+      "cli": 212.01,
+      "cli_clean_venv": 205.65,
+      "rg": 871.15,
+      "session_c_client": 15.76,
+      "session_open_caller": 8.39,
+      "session_python_client": 44.77
+    },
+    "linux-hand-1": {
+      "cli": 227.03,
+      "cli_clean_venv": 226.85,
+      "rg": 867.63,
+      "session_c_client": 35.66,
+      "session_open_caller": 29.9,
+      "session_python_client": 63.95
+    },
+    "linux-hand-2": {
+      "cli": 204.37,
+      "cli_clean_venv": 208.91,
+      "rg": 855.63,
+      "session_c_client": 10.36,
+      "session_open_caller": 3.41,
+      "session_python_client": 38.38
+    },
+    "linux-hand-3": {
+      "cli": 434.19,
+      "cli_clean_venv": 431.69,
+      "rg": 935.12,
+      "session_c_client": 221.4,
+      "session_open_caller": 216.39,
+      "session_python_client": 245.75
+    },
+    "linux-hand-4": {
+      "cli": 275.1,
+      "cli_clean_venv": 272.23,
+      "rg": 896.24,
+      "session_c_client": 77.53,
+      "session_open_caller": 69.83,
+      "session_python_client": 104.76
+    },
+    "linux-hand-5": {
+      "cli": 264.18,
+      "cli_clean_venv": 249.09,
+      "rg": 1073.33,
+      "session_c_client": 57.29,
+      "session_open_caller": 50.59,
+      "session_python_client": 85.63
+    },
+    "linux-hand-6": {
+      "cli": 1066.77,
+      "cli_clean_venv": 1085.31,
+      "rg": 902.97,
+      "session_c_client": 876.35,
+      "session_open_caller": 864.97,
+      "session_python_client": 899.26
+    },
+    "linux-hand-7": {
+      "cli": 3575.46,
+      "cli_clean_venv": 3504.64,
+      "rg": 3328.33,
+      "session_c_client": 3333.94,
+      "session_open_caller": 3325.03,
+      "session_python_client": 3377.19
+    }
+  },
+  "trusted_verify_before": {
+    "sparse": {
+      "seconds": 269.9646527929999,
+      "files": 97261
+    }
+  },
+  "trusted_verify_after": {
+    "sparse": {
+      "seconds": 261.13281983900015,
+      "files": 97261
+    }
+  }
+}

@@ -68,9 +68,10 @@ Failure modes added in M5:
 | ripgrep hangs | the existing verify timeout; that request exits 2 |
 
 Capacity, measured on Kaggle with 3 workers (`results/build_cost/`): Linux v7.4
-has 97,261 files and 1.68 GB of text. Two trigram builds took 11 and 13 min and
-peaked at 591 and 593 MiB for an index of 10% of the text; one sparse build took
-60 min and 885 MiB for 86%. All are inside the 2 GiB limit.
+has 97,261 files and 1.68 GB of text. Three trigram builds took 11 to 13 min and
+peaked at 590 to 593 MiB for an index of 10% of the text; two sparse builds took
+60 and 61 min and peaked at 885 and 890 MiB for 86%. All are inside the 2 GiB
+limit.
 
 Linux timing pilot (`results/session_pilot/`, 8 hand-picked queries, one Kaggle
 session, not a benchmark result): ripgrep 941 ms p50, the CLI 332 ms, the
@@ -108,8 +109,20 @@ all samples in ms, trigram backend (`results/session_pilot/20261226T12[23]*`):
 These are pilots, one session per corpus; the README figures stay those of M4
 until the final M5 runs.
 
-Whether sparse joins the final Linux runs is decided from its own pilot, before
-the Linux workload is drawn.
+Linux sparse pilot (`results/session_pilot/20261226T130736Z-linux-sparse/`, same 8 queries, at
+`640b674`, before the faster decode). The two backends ran in different
+sessions, and the sessions differ in speed (ripgrep 903 against 941 ms), so this
+is an indication only. Prototype session, running caller, ms:
+
+| query | trigram at `640b674` | trigram at `145c3da` | sparse at `640b674` |
+| --- | --- | --- | --- |
+| rare literal (`kmem_cache_create_usercopy`) | 103 | 53 | 8 |
+| regex with a rare literal (`static int ..._probe_of\(`) | 114 | 72 | 70 |
+| all 8, p50 over all samples | 112 | 69 | 60 |
+
+On CPython and Kubernetes sparse was no faster end to end (M4). Here it may be,
+at about five times the build time and nine times the index size. The final
+Linux runs therefore include both backends, interleaved.
 
 Steps, each ending in green checks:
 
