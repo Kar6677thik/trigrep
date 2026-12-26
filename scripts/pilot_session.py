@@ -244,9 +244,13 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
     settings = Settings.from_env()
     rows = load_rows(args.corpus, args.per_stratum)
     samples: list[dict[str, Any]] = []
-    with tempfile.TemporaryDirectory(dir="/dev/shm") as tmp:
+    # output goes to tmpfs; executables beside the index, as tmpfs may be mounted noexec
+    with (
+        tempfile.TemporaryDirectory(dir="/dev/shm") as tmpfs,
+        tempfile.TemporaryDirectory(dir=index.parent) as tmp,
+    ):
         work = Path(tmp)
-        spool = Spool(work / "spool")
+        spool = Spool(Path(tmpfs) / "spool")
         clean = clean_venv(work / "venv")
         (work / "client.py").write_text(PY_CLIENT, encoding="utf-8")
         (work / "client.c").write_text(C_CLIENT, encoding="utf-8")
@@ -261,7 +265,7 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
             text=True,
             check=True,
         ).stderr
-        sock = str(work / "s")
+        sock = str(Path(tmpfs) / "s")
         t0 = time.perf_counter()
         server = subprocess.Popen(
             [

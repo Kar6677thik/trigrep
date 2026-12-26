@@ -5,8 +5,8 @@ private kernel. The session clones the repository at COMMIT, installs the locked
 environment and the pinned ripgrep, and fetches the corpora the plan names. The plan
 then builds indexes (measured, with seal records kept outside the snapshot, as
 CI does: ADR-0002), gates them, and runs experiments inside trusted sessions.
-A session is a fresh boot, so each warm run gets its own. Everything is copied
-to /kaggle/working/out for download.
+A session is a fresh boot, so each warm run gets its own. The result files the
+session wrote are copied to /kaggle/working/out for download.
 """
 
 from __future__ import annotations
@@ -51,6 +51,20 @@ def can_drop_caches() -> bool:
     return True
 
 
+def copy_new_results(repo: Path) -> None:
+    """Copy the files under results/ that this session wrote, not the committed ones."""
+    listing = subprocess.run(
+        ["git", "ls-files", "-z", "--others", "results"],
+        cwd=repo,
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+    for name in filter(None, listing.split("\0")):
+        (OUT / name).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(repo / name, OUT / name)
+
+
 def main() -> int:
     """Set up, build, run the plan, collect."""
     t0 = time.time()
@@ -80,7 +94,7 @@ def main() -> int:
             print("FAILED", exc, flush=True)
             ok = False
         status.append({"step": step, "ok": ok, "seconds": time.time() - r0})
-        shutil.copytree(repo / "results", OUT / "results", dirs_exist_ok=True)
+        copy_new_results(repo)
         if (repo / "kaggle-seals").exists():
             shutil.copytree(repo / "kaggle-seals", OUT / "seals", dirs_exist_ok=True)
         (OUT / "status.json").write_text(json.dumps(status, indent=2))
