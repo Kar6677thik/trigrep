@@ -24,6 +24,7 @@ class Corpus:
     tag: str
     commit: str
     licence: str
+    pilot: bool = False  # sized for a milestone, not benchmarked: skipped by --all
 
 
 CORPORA = {
@@ -40,6 +41,14 @@ CORPORA = {
         "v1.34.0",
         "f28b4c9efbca5c5c0af716d9f2d5702667ee8a45",
         "Apache-2.0",
+    ),
+    "linux": Corpus(
+        "linux",
+        "https://github.com/torvalds/linux.git",
+        "v7.4",
+        "87b69755cfd30f028f8f8822a7f1ea88036f7d88",
+        "GPL-2.0-only WITH Linux-syscall-note",
+        pilot=True,
     ),
 }
 
@@ -84,7 +93,7 @@ def main() -> int:
     if args.print_commit:
         print(CORPORA[args.print_commit].commit)
         return 0
-    names = list(CORPORA) if args.all else args.names
+    names = [n for n, c in CORPORA.items() if not c.pilot] if args.all else args.names
     if not names or any(n not in CORPORA for n in names):
         parser.error(f"name corpora from {list(CORPORA)} or pass --all")
     for name in names:
