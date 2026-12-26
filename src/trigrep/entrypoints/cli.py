@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import logging
 import sys
 import time
 from collections.abc import Sequence
@@ -17,14 +16,6 @@ _STARTED = time.perf_counter()
 EXIT_ERROR = 2
 BACKENDS = ["trigram", "sparse"]
 SCAN_ONLY_FLAGS = ("-v", "-w", "-x", "-S", "-l", "-c", "-o")
-_log = logging.getLogger("trigrep")
-
-
-class _JsonFormatter(logging.Formatter):
-    def format(self, record: logging.LogRecord) -> str:
-        return json.dumps(
-            {"level": record.levelname, "logger": record.name, "msg": record.getMessage()}
-        )
 
 
 class _Parser(argparse.ArgumentParser):
@@ -77,8 +68,10 @@ def _cmd_index(args: argparse.Namespace) -> int:
     from trigrep.bootstrap import build_use_case, checked_engine  # noqa: PLC0415
     from trigrep.domain.grams.registry import build_scheme  # noqa: PLC0415
     from trigrep.domain.seal import canonical_json  # noqa: PLC0415
+    from trigrep.entrypoints.json_logging import configure  # noqa: PLC0415
     from trigrep.settings import Settings  # noqa: PLC0415
 
+    configure()
     settings = Settings.from_env()
     checked_engine(settings, args.out, capture=True)
     use_case, _store = build_use_case(args.repo, args.out, args.workers)
@@ -146,7 +139,9 @@ def _cmd_search(args: argparse.Namespace) -> int:
 def _cmd_verify(args: argparse.Namespace) -> int:
     from trigrep.application.verify_index import DIAGNOSTIC_BANNER  # noqa: PLC0415
     from trigrep.bootstrap import load_seal_record, verify_use_case  # noqa: PLC0415
+    from trigrep.entrypoints.json_logging import configure  # noqa: PLC0415
 
+    configure()
     record = load_seal_record(args.expect) if args.expect else None
     use_case, _store = verify_use_case(args.index)
     report = use_case.verify_backend(args.backend, record)
@@ -163,9 +158,6 @@ def _cmd_verify(args: argparse.Namespace) -> int:
 def main(argv: Sequence[str] | None = None) -> int:
     """Entry point; returns ripgrep-style exit codes (0 match, 1 none, 2 error)."""
     args = _parser().parse_args(argv)
-    handler = logging.StreamHandler(sys.stderr)
-    handler.setFormatter(_JsonFormatter())
-    logging.basicConfig(level=logging.WARNING, handlers=[handler])
     commands = {"index": _cmd_index, "search": _cmd_search, "verify": _cmd_verify}
     try:
         return commands[args.command](args)

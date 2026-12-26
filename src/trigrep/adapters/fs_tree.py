@@ -10,7 +10,6 @@ from __future__ import annotations
 import os
 import stat
 import sys
-import uuid
 from collections.abc import Iterator
 from pathlib import Path
 
@@ -40,6 +39,8 @@ def is_link_like(st: os.stat_result) -> bool:
 
 class _StagedFile:
     def __init__(self, staging: Path, final: Path) -> None:
+        import uuid  # noqa: PLC0415 - only a build stages files
+
         self._tmp = staging / uuid.uuid4().hex
         self._final = final
         self._fh = open(long_path(self._tmp), "xb")  # noqa: SIM115 - closed in commit/discard
@@ -66,6 +67,8 @@ class FsTreeStore:
     def __init__(self, root: Path, staging: Path) -> None:
         self._root = root
         self._staging = staging
+        # stat() runs once per candidate of every query, so it builds no Path
+        self._stat_prefix = long_path(root) + os.sep
 
     @property
     def root(self) -> Path:
@@ -83,7 +86,7 @@ class FsTreeStore:
 
     def stat(self, path: str) -> FileStat:
         """Size and mtime of an exported file."""
-        st = os.stat(long_path(self._native(path)), follow_symlinks=False)
+        st = os.stat(self._stat_prefix + path.replace("/", os.sep), follow_symlinks=False)
         return FileStat(size=st.st_size, mtime_ns=st.st_mtime_ns)
 
     def read_chunks(self, path: str, chunk_bytes: int) -> Iterator[bytes]:

@@ -7,8 +7,10 @@ malformed list that still decodes could silently drop a candidate.
 
 from __future__ import annotations
 
+import re
 from bisect import bisect_left
 from collections.abc import Sequence
+from itertools import accumulate
 
 from trigrep.domain.errors import CorruptIndexError
 
@@ -17,6 +19,8 @@ GALLOP_RATIO = 32
 _SEVEN_BITS = 0x7F
 _CONTINUE = 0x80
 _MAX_VARINT_BYTES = 10
+_CONTINUE_BYTES = bytes(range(_CONTINUE, 256))
+_LONG_VARINT = re.compile(rb"[\x80-\xff]+[\x00-\x7f]")
 
 
 def encode(doc_ids: Sequence[int]) -> bytes:
@@ -38,35 +42,36 @@ def encode(doc_ids: Sequence[int]) -> bytes:
 def decode(data: bytes, n_docs: int, n_files: int) -> list[int]:
     """Decode exactly ``n_docs`` ids from ``data`` and validate them.
 
+    Most gaps fit in one byte, so runs of those are copied whole and Python code
+    runs only for the longer varints.
+
     Raises:
         CorruptIndexError: the list does not hold exactly ``n_docs`` strictly
             increasing ids below ``n_files`` that consume exactly ``data``.
     """
-    ids: list[int] = []
-    current = -1
-    value = 0
-    shift = 0
-    width = 0
-    for byte in data:
-        value |= (byte & _SEVEN_BITS) << shift
-        width += 1
-        if byte & _CONTINUE:
-            shift += 7
-            if width >= _MAX_VARINT_BYTES:
+    unfinished = len(data) - len(data.rstrip(_CONTINUE_BYTES))
+    if unfinished:
+        fault = "too long" if unfinished >= _MAX_VARINT_BYTES else "truncated"
+        raise CorruptIndexError(f"corrupt index: varint {fault}")
+    if data.isascii():
+        gaps = list(data)  # every varint is a single byte
+    else:
+        gaps = []
+        end = 0
+        for match in _LONG_VARINT.finditer(data):
+            start = match.start()
+            gaps.extend(data[end:start])
+            end = match.end()
+            if end - start > _MAX_VARINT_BYTES:
                 raise CorruptIndexError("corrupt index: varint too long")
-            continue
-        if current < 0:
-            current = value
-        else:
-            if value == 0:
-                raise CorruptIndexError("corrupt index: posting list not strictly increasing")
-            current += value
-        ids.append(current)
-        value = 0
-        shift = 0
-        width = 0
-    if width:
-        raise CorruptIndexError("corrupt index: truncated varint")
+            value = 0
+            for byte in reversed(data[start:end]):
+                value = value << 7 | byte & _SEVEN_BITS
+            gaps.append(value)
+        gaps.extend(data[end:])
+    if 0 in gaps and 0 in gaps[1:]:  # only the first value may be zero
+        raise CorruptIndexError("corrupt index: posting list not strictly increasing")
+    ids = list(accumulate(gaps))
     if len(ids) != n_docs:
         raise CorruptIndexError(
             f"corrupt index: posting list holds {len(ids)} ids, lookup says {n_docs}"
