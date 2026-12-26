@@ -110,7 +110,7 @@ def step_argv(py: str, step: list[str]) -> list[str]:
     into indexes/<corpus>, its seal record written to kaggle-seals/; ``rep`` (default 1)
     numbers the session's build among the repetitions.
     ``["gate", corpus, backend]``: G1 on that index against that seal record.
-    ``["session_pilot", corpus, backend]``: ``scripts/pilot_session.py``.
+    ``["session_pilot", corpus, backend, *extra]``: ``scripts/pilot_session.py``.
     ``[experiment, corpus, run, *extra]``: ``bench/run.py``.
     """
     kind, corpus = step[0], step[1]
@@ -128,7 +128,7 @@ def step_argv(py: str, step: list[str]) -> list[str]:
     if kind == "session_pilot":
         argv = [py, "scripts/pilot_session.py", "--corpus", corpus, "--backend", step[2]]
         argv += ["--index", f"indexes/{corpus}", "--seal-dir", "kaggle-seals"]
-        return [*argv, "--host-label", HOST]
+        return [*argv, "--host-label", HOST, *step[3:]]
     run, extra = step[2], step[3:]
     argv = [py, "bench/run.py", "--experiment", f"experiments/{kind}.toml"]
     argv += ["--corpus", corpus, "--index", f"indexes/{corpus}", "--host-label", HOST]

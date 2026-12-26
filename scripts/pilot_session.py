@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "src"))
 
+from bench.clock import require_fine_clock
 from bench.manifest import manifest, utc_stamp
 from bench.run import (
     SPOOL_CAP_BYTES,
@@ -57,8 +58,6 @@ SAMPLES = 5
 FLOOR_SAMPLES = 30
 MAX_REQUEST = 1 << 16
 READY_TIMEOUT_S = 30.0
-CLOCK_PROBE_NS = 200_000_000
-CLOCK_MAX_STEP_NS = 100_000
 HAND_PICKED: list[tuple[list[str], str]] = [
     (["-F"], "kmem_cache_create_usercopy"),
     (["-F"], "EXPORT_SYMBOL_NS_GPL"),
@@ -112,21 +111,6 @@ int main(int argc, char **argv) {
 """
 
 
-def require_fine_clock() -> None:
-    """Refuse to time anything while the host's clock moves in coarse steps."""
-    worst, prev = 0, time.perf_counter_ns()
-    steps, spins, start = 0, 0, prev
-    while spins < 2_000_000 and prev - start < CLOCK_PROBE_NS:
-        now = time.perf_counter_ns()
-        spins += 1
-        if now != prev:
-            steps += 1
-            worst = max(worst, now - prev)
-            prev = now
-    if steps == 0 or (prev - start) / steps > CLOCK_MAX_STEP_NS:
-        raise SystemExit(f"coarse clock ({steps} steps in {spins} reads); nothing was timed")
-
-
 def serve(sock_path: str, index: Path, backend: str) -> int:
     """The prototype: one request at a time, ripgrep writing to the client's own files."""
     if sys.platform == "win32":
@@ -159,6 +143,33 @@ def serve(sock_path: str, index: Path, backend: str) -> int:
                 conn.send(str(code).encode())
 
 
+def start_server(
+    script: Path, sock: Path, corpus: str, index: Path, backend: str
+) -> subprocess.Popen[bytes]:
+    """Run ``script --serve`` and wait until it listens; the script fixes which source it uses."""
+    argv = [sys.executable, str(script), "--serve", str(sock), "--corpus", corpus]
+    server = subprocess.Popen(
+        [*argv, "--index", str(index), "--backend", backend], env=pinned_env()
+    )
+    t0 = time.perf_counter()
+    while not sock.exists():
+        if server.poll() is not None or time.perf_counter() - t0 > READY_TIMEOUT_S:
+            server.kill()
+            raise SystemExit("the prototype did not start")
+        time.sleep(0.01)
+    return server
+
+
+def pinned_env() -> dict[str, str]:
+    """This checkout's ripgrep, also for a baseline checkout that has none of its own."""
+    settings = Settings.from_env()
+    return {
+        **base_env(),
+        "TRIGREP_RG_PATH": str(settings.rg_path),
+        "TRIGREP_RG_LOCK": str(settings.rg_lock),
+    }
+
+
 def held_call(sock_path: str, args: list[str], spool: Path) -> tuple[int, int, bytes, bytes]:
     """The same request from a process that is already running, such as an editor or an agent."""
     if sys.platform == "win32":
@@ -175,11 +186,11 @@ def held_call(sock_path: str, args: list[str], spool: Path) -> tuple[int, int, b
     return wall, code, out_path.read_bytes(), err_path.read_bytes()
 
 
-def clean_venv(where: Path) -> list[str]:
+def clean_venv(where: Path, src: Path = ROOT / "src") -> list[str]:
     """A console script in a virtualenv that holds trigrep and nothing else."""
     subprocess.run([sys.executable, "-m", "venv", "--without-pip", str(where)], check=True)
     site = next((where / "lib").glob("python*/site-packages"))
-    (site / "trigrep.pth").write_text(f"{ROOT / 'src'}\n", encoding="utf-8")
+    (site / "trigrep.pth").write_text(f"{src}\n", encoding="utf-8")
     script = where / "trigrep"
     script.write_text(
         "import sys\nfrom trigrep.entrypoints.cli import main\nsys.exit(main())\n",
@@ -259,6 +270,9 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
     parser.add_argument("--per-stratum", type=int, default=3)
     parser.add_argument("--host-label")
     parser.add_argument("--seal-dir", type=Path, default=ROOT / "results" / "seals")
+    parser.add_argument(
+        "--baseline", metavar="REV", help="also time this commit's CLI and session, interleaved"
+    )
     parser.add_argument("--serve", metavar="SOCKET", help="internal: run the prototype")
     args = parser.parse_args()
     index = args.index.resolve()
@@ -295,24 +309,22 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
             check=True,
         ).stderr
         sock = str(Path(tmpfs) / "s")
-        t0 = time.perf_counter()
-        server = subprocess.Popen(
-            [
-                *(sys.executable, __file__, "--serve", sock, "--corpus", args.corpus),
-                *("--index", str(index), "--backend", args.backend),
-            ],
-            env=base_env(),
-        )
+        old_tree, old_sock = work / "baseline", Path(tmpfs) / "s0"
+        served = (args.corpus, index, args.backend)
+        servers = [start_server(Path(__file__).resolve(), Path(sock), *served)]
+        git = ["git", "-C", str(ROOT), "worktree"]
         try:
-            while not Path(sock).exists():
-                if server.poll() is not None or time.perf_counter() - t0 > READY_TIMEOUT_S:
-                    raise SystemExit("the prototype did not start")
-                time.sleep(0.01)
+            old_cli: list[str] = []
+            if args.baseline:
+                subprocess.run([*git, "add", "--detach", str(old_tree), args.baseline], check=True)
+                old_cli = clean_venv(work / "venv0", old_tree / "src")
+                script = old_tree / "scripts" / "pilot_session.py"
+                servers.append(start_server(script, old_sock, *served))
             rng = random.Random(SEED)
             for row in rows:
                 query = [*row["flags"], "-e", row["pattern"]]
                 cli = ["search", "--index", str(index), "--backend", args.backend, "--unordered"]
-                tree, env = index / "tree", base_env()
+                tree, env = index / "tree", pinned_env()
                 launches: dict[str, Launch | None] = {
                     "rg": SYSTEMS["rg"](index, settings, row),
                     "cli": Launch([*trigrep_argv(), *cli, *query], tree, env),
@@ -323,6 +335,11 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
                     "session_c_client": Launch([str(work / "client"), sock, *query], tree, env),
                     "session_open_caller": None,
                 }
+                if args.baseline:
+                    launches["baseline_cli_clean_venv"] = Launch(
+                        [*old_cli, *cli, *query], tree, env
+                    )
+                    launches["baseline_session_open_caller"] = None
                 order = list(launches)
                 rng.shuffle(order)
                 want: tuple[int, str] | None = None
@@ -330,7 +347,11 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
                     launch = launches[system]
                     for i in range(WARMUPS + SAMPLES):
                         wall, code, stdout, stderr = (
-                            held_call(sock, query, spool.root)
+                            held_call(
+                                str(old_sock) if system.startswith("baseline") else sock,
+                                query,
+                                spool.root,
+                            )
                             if launch is None
                             else spool.time(launch)
                         )
@@ -351,8 +372,11 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
                                 }
                             )
         finally:
-            server.terminate()
-            server.wait()
+            for server in servers:
+                server.terminate()
+                server.wait()
+            if old_tree.exists():
+                subprocess.run([*git, "remove", "--force", str(old_tree)], check=True)
     require_fine_clock()
     after = trusted_verify(index, args.corpus, args.seal_dir.resolve(), [args.backend])
 
@@ -364,6 +388,7 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
     summary = {
         "corpus": args.corpus,
         "backend": args.backend,
+        "baseline": args.baseline,
         "queries": len(rows),
         "dropped_over_spool_cap": dropped,
         "floors_p50_ms": {

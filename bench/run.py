@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "src"))
 
+from bench.clock import CoarseClockError, require_fine_clock
 from bench.manifest import host_load, manifest, utc_stamp
 from trigrep.adapters.fs_tree import make_writable
 from trigrep.adapters.ripgrep import COMMON_FLAGS, communicate_until
@@ -533,6 +534,7 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
     exp = Experiment.load(args.experiment)
     settings = Settings.from_env()
     require_pinned(settings, args.index)
+    require_fine_clock()
     rows = [
         json.loads(x)
         for x in (ROOT / "workloads" / "A" / f"{args.corpus}.jsonl")
@@ -587,7 +589,8 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
                 fh.writelines(json.dumps(s) + "\n" for s in samples)
                 fh.flush()
                 n_blocks += 1
-        except RunVoided as exc:
+            require_fine_clock()
+        except (RunVoided, CoarseClockError) as exc:
             voided = str(exc)
     elapsed = time.perf_counter() - t_start
     after = trusted_verify(args.index, args.corpus, args.seal_dir, backends)
