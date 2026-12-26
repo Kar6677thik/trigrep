@@ -96,8 +96,8 @@ all samples in ms, trigram backend (`results/session_pilot/20261226T12[23]*`):
 
 - The one-shot CLI is faster on every query. ripgrep still wins all 24 on
   CPython.
-- The session gains where many ids are decoded or many files are checked, up to
-  a third per query. Selective queries that already took a few milliseconds and
+- The session gains where many ids are decoded or many files are checked, at
+  most about half (a rare Linux literal, 101 to 53 ms). Selective queries that already took a few milliseconds and
   full scans do not change beyond noise.
 - What is left in broad and `-i` queries is mostly ripgrep verifying the
   candidates (`child_s` in the gate stats), not trigrep.
