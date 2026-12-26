@@ -10,7 +10,9 @@ pin once, and hands the client's own stdout and stderr to ripgrep. Every output
 must hold the same records as ripgrep's. Linux only.
 
 Queries are the first N of each stratum of workload A (synthetic), or for the
-``linux`` corpus, which has no workload, the hand-picked list below.
+``linux`` corpus, which has no workload, the hand-picked list below. A hand-picked
+query whose reference output exceeds the spool cap is dropped before any timing
+and listed in the summary.
 """
 
 from __future__ import annotations
@@ -34,6 +36,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from bench.manifest import manifest, utc_stamp
 from bench.run import (
+    SPOOL_CAP_BYTES,
     SYSTEMS,
     Launch,
     Spool,
@@ -63,8 +66,8 @@ HAND_PICKED: list[tuple[list[str], str]] = [
     (["-F", "-i"], "SPIN_LOCK_IRQSAVE_NESTED"),
     ([], r"static int [a-z0-9_]+_probe_of\("),
     ([], r"(kzalloc|kcalloc)_node\("),
-    (["-F"], "return"),
-    ([], r"\w+\d\w+\s"),
+    (["-F"], "EINVAL"),
+    ([], r"\b[a-z]{24}\b"),
 ]
 SEARCH_IMPORTS = (
     "import trigrep.entrypoints.cli, trigrep.application.search, trigrep.bootstrap, "
@@ -197,6 +200,30 @@ def load_rows(corpus: str, per_stratum: int) -> list[dict[str, Any]]:
     ]
 
 
+def screen(rows: list[dict[str, Any]], index: Path, settings: Settings) -> list[dict[str, Any]]:
+    """Rows whose reference output fits under the spool cap, as workload A was screened."""
+    kept = []
+    for row in rows:
+        launch = SYSTEMS["rg"](index, settings, row)
+        with subprocess.Popen(
+            launch.argv,
+            cwd=launch.cwd,
+            env=launch.env,
+            stdin=subprocess.DEVNULL,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.DEVNULL,
+        ) as proc:
+            assert proc.stdout is not None  # noqa: S101
+            size = 0
+            while size < SPOOL_CAP_BYTES and (chunk := proc.stdout.read(1 << 20)):
+                size += len(chunk)
+            if size < SPOOL_CAP_BYTES:
+                kept.append(row)
+            else:
+                proc.kill()
+    return kept
+
+
 def floors(clean_py: str, spool: Spool) -> list[dict[str, Any]]:
     """Interpreter and import cost alone, in seeded order, plus one import trace."""
     dev = sys.executable
@@ -242,7 +269,9 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
     require_fine_clock()
     before = trusted_verify(index, args.corpus, args.seal_dir.resolve(), [args.backend])
     settings = Settings.from_env()
-    rows = load_rows(args.corpus, args.per_stratum)
+    drawn = load_rows(args.corpus, args.per_stratum)
+    rows = screen(drawn, index, settings)
+    dropped = [r["id"] for r in drawn if r not in rows]
     samples: list[dict[str, Any]] = []
     # output goes to tmpfs; executables beside the index, as tmpfs may be mounted noexec
     with (
@@ -336,6 +365,7 @@ def main() -> int:  # noqa: PLR0915 - straight-line driver
         "corpus": args.corpus,
         "backend": args.backend,
         "queries": len(rows),
+        "dropped_over_spool_cap": dropped,
         "floors_p50_ms": {
             c: p50([s for s in samples if s.get("case") == c])
             for c in sorted({s["case"] for s in samples if s["kind"] == "floor"})
