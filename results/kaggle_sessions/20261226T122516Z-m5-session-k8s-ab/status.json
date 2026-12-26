@@ -1,0 +1,32 @@
+[
+  {
+    "step": [
+      "build",
+      "kubernetes",
+      "trigram",
+      "fresh"
+    ],
+    "ok": true,
+    "seconds": 82.84561014175415
+  },
+  {
+    "step": [
+      "gate",
+      "kubernetes",
+      "trigram"
+    ],
+    "ok": true,
+    "seconds": 280.2034947872162
+  },
+  {
+    "step": [
+      "session_pilot",
+      "kubernetes",
+      "trigram",
+      "--baseline",
+      "640b674"
+    ],
+    "ok": true,
+    "seconds": 211.3777596950531
+  }
+]

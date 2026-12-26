@@ -1,0 +1,23 @@
+[
+  {
+    "step": [
+      "build",
+      "linux",
+      "trigram",
+      "fresh"
+    ],
+    "ok": true,
+    "seconds": 818.9824094772339
+  },
+  {
+    "step": [
+      "session_pilot",
+      "linux",
+      "trigram",
+      "--baseline",
+      "640b674"
+    ],
+    "ok": true,
+    "seconds": 468.0535900592804
+  }
+]

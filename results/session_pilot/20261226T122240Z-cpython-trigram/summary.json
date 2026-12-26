@@ -1,0 +1,279 @@
+{
+  "corpus": "cpython",
+  "backend": "trigram",
+  "baseline": "640b674",
+  "queries": 24,
+  "dropped_over_spool_cap": [],
+  "floors_p50_ms": {
+    "python -I -S -c pass": 20.86,
+    "python -c pass (clean venv)": 25.21,
+    "python -c pass (dev venv)": 32.06,
+    "search imports (-I -S)": 139.16,
+    "search imports (clean venv)": 142.76,
+    "search imports (dev venv)": 144.7
+  },
+  "all_p50_ms": {
+    "baseline_cli_clean_venv": 227.62,
+    "baseline_session_open_caller": 20.09,
+    "cli": 184.28,
+    "cli_clean_venv": 182.85,
+    "rg": 66.34,
+    "session_c_client": 22.83,
+    "session_open_caller": 16.32,
+    "session_python_client": 52.5
+  },
+  "per_query_p50_ms": {
+    "cpython-S1-00": {
+      "baseline_cli_clean_venv": 205.35,
+      "baseline_session_open_caller": 6.59,
+      "cli": 169.08,
+      "cli_clean_venv": 170.08,
+      "rg": 63.74,
+      "session_c_client": 13.74,
+      "session_open_caller": 6.26,
+      "session_python_client": 42.5
+    },
+    "cpython-S1-01": {
+      "baseline_cli_clean_venv": 211.3,
+      "baseline_session_open_caller": 4.01,
+      "cli": 180.05,
+      "cli_clean_venv": 172.97,
+      "rg": 61.95,
+      "session_c_client": 12.36,
+      "session_open_caller": 3.76,
+      "session_python_client": 40.51
+    },
+    "cpython-S1-02": {
+      "baseline_cli_clean_venv": 205.32,
+      "baseline_session_open_caller": 6.69,
+      "cli": 173.68,
+      "cli_clean_venv": 173.7,
+      "rg": 61.51,
+      "session_c_client": 13.85,
+      "session_open_caller": 6.62,
+      "session_python_client": 44.03
+    },
+    "cpython-S2-00": {
+      "baseline_cli_clean_venv": 268.8,
+      "baseline_session_open_caller": 67.07,
+      "cli": 214.15,
+      "cli_clean_venv": 214.14,
+      "rg": 64.79,
+      "session_c_client": 53.44,
+      "session_open_caller": 45.66,
+      "session_python_client": 80.57
+    },
+    "cpython-S2-01": {
+      "baseline_cli_clean_venv": 289.4,
+      "baseline_session_open_caller": 87.81,
+      "cli": 221.87,
+      "cli_clean_venv": 220.07,
+      "rg": 66.55,
+      "session_c_client": 65.65,
+      "session_open_caller": 60.64,
+      "session_python_client": 95.04
+    },
+    "cpython-S2-02": {
+      "baseline_cli_clean_venv": 229.53,
+      "baseline_session_open_caller": 26.12,
+      "cli": 187.21,
+      "cli_clean_venv": 184.78,
+      "rg": 62.43,
+      "session_c_client": 26.91,
+      "session_open_caller": 19.93,
+      "session_python_client": 57.71
+    },
+    "cpython-S3-00": {
+      "baseline_cli_clean_venv": 209.46,
+      "baseline_session_open_caller": 7.69,
+      "cli": 175.97,
+      "cli_clean_venv": 178.04,
+      "rg": 63.06,
+      "session_c_client": 14.8,
+      "session_open_caller": 7.18,
+      "session_python_client": 44.26
+    },
+    "cpython-S3-01": {
+      "baseline_cli_clean_venv": 211.9,
+      "baseline_session_open_caller": 8.43,
+      "cli": 176.38,
+      "cli_clean_venv": 176.29,
+      "rg": 62.47,
+      "session_c_client": 15.85,
+      "session_open_caller": 9.32,
+      "session_python_client": 44.81
+    },
+    "cpython-S3-02": {
+      "baseline_cli_clean_venv": 208.01,
+      "baseline_session_open_caller": 3.42,
+      "cli": 171.28,
+      "cli_clean_venv": 170.08,
+      "rg": 63.1,
+      "session_c_client": 10.53,
+      "session_open_caller": 3.57,
+      "session_python_client": 41.27
+    },
+    "cpython-S4-00": {
+      "baseline_cli_clean_venv": 214.61,
+      "baseline_session_open_caller": 3.96,
+      "cli": 171.97,
+      "cli_clean_venv": 179.06,
+      "rg": 63.32,
+      "session_c_client": 11.38,
+      "session_open_caller": 3.74,
+      "session_python_client": 40.85
+    },
+    "cpython-S4-01": {
+      "baseline_cli_clean_venv": 220.06,
+      "baseline_session_open_caller": 4.09,
+      "cli": 186.16,
+      "cli_clean_venv": 172.01,
+      "rg": 61.81,
+      "session_c_client": 10.68,
+      "session_open_caller": 4.05,
+      "session_python_client": 41.58
+    },
+    "cpython-S4-02": {
+      "baseline_cli_clean_venv": 207.46,
+      "baseline_session_open_caller": 3.43,
+      "cli": 173.12,
+      "cli_clean_venv": 167.76,
+      "rg": 64.16,
+      "session_c_client": 10.29,
+      "session_open_caller": 3.2,
+      "session_python_client": 40.64
+    },
+    "cpython-S5-00": {
+      "baseline_cli_clean_venv": 227.9,
+      "baseline_session_open_caller": 22.25,
+      "cli": 184.19,
+      "cli_clean_venv": 177.52,
+      "rg": 69.45,
+      "session_c_client": 22.32,
+      "session_open_caller": 21.58,
+      "session_python_client": 51.19
+    },
+    "cpython-S5-01": {
+      "baseline_cli_clean_venv": 249.64,
+      "baseline_session_open_caller": 48.07,
+      "cli": 203.15,
+      "cli_clean_venv": 197.18,
+      "rg": 66.65,
+      "session_c_client": 41.14,
+      "session_open_caller": 32.18,
+      "session_python_client": 68.47
+    },
+    "cpython-S5-02": {
+      "baseline_cli_clean_venv": 259.21,
+      "baseline_session_open_caller": 57.77,
+      "cli": 207.21,
+      "cli_clean_venv": 202.85,
+      "rg": 67.58,
+      "session_c_client": 53.21,
+      "session_open_caller": 41.64,
+      "session_python_client": 80.69
+    },
+    "cpython-S6-00": {
+      "baseline_cli_clean_venv": 231.57,
+      "baseline_session_open_caller": 14.08,
+      "cli": 181.45,
+      "cli_clean_venv": 181.69,
+      "rg": 66.64,
+      "session_c_client": 19.78,
+      "session_open_caller": 11.61,
+      "session_python_client": 48.27
+    },
+    "cpython-S6-01": {
+      "baseline_cli_clean_venv": 223.5,
+      "baseline_session_open_caller": 20.42,
+      "cli": 183.35,
+      "cli_clean_venv": 182.43,
+      "rg": 67.9,
+      "session_c_client": 23.32,
+      "session_open_caller": 16.3,
+      "session_python_client": 52.5
+    },
+    "cpython-S6-02": {
+      "baseline_cli_clean_venv": 216.18,
+      "baseline_session_open_caller": 11.4,
+      "cli": 178.19,
+      "cli_clean_venv": 178.97,
+      "rg": 64.43,
+      "session_c_client": 16.47,
+      "session_open_caller": 8.86,
+      "session_python_client": 46.04
+    },
+    "cpython-S7-00": {
+      "baseline_cli_clean_venv": 248.22,
+      "baseline_session_open_caller": 42.71,
+      "cli": 209.76,
+      "cli_clean_venv": 224.92,
+      "rg": 67.93,
+      "session_c_client": 48.21,
+      "session_open_caller": 44.42,
+      "session_python_client": 78.36
+    },
+    "cpython-S7-01": {
+      "baseline_cli_clean_venv": 231.8,
+      "baseline_session_open_caller": 18.91,
+      "cli": 182.66,
+      "cli_clean_venv": 185.61,
+      "rg": 77.41,
+      "session_c_client": 24.11,
+      "session_open_caller": 16.63,
+      "session_python_client": 56.37
+    },
+    "cpython-S7-02": {
+      "baseline_cli_clean_venv": 232.28,
+      "baseline_session_open_caller": 27.36,
+      "cli": 196.2,
+      "cli_clean_venv": 192.15,
+      "rg": 68.25,
+      "session_c_client": 35.95,
+      "session_open_caller": 27.71,
+      "session_python_client": 64.69
+    },
+    "cpython-S8-00": {
+      "baseline_cli_clean_venv": 301.42,
+      "baseline_session_open_caller": 92.7,
+      "cli": 262.05,
+      "cli_clean_venv": 273.11,
+      "rg": 96.18,
+      "session_c_client": 97.21,
+      "session_open_caller": 89.87,
+      "session_python_client": 127.2
+    },
+    "cpython-S8-01": {
+      "baseline_cli_clean_venv": 445.68,
+      "baseline_session_open_caller": 238.39,
+      "cli": 399.8,
+      "cli_clean_venv": 399.38,
+      "rg": 238.91,
+      "session_c_client": 239.93,
+      "session_open_caller": 236.75,
+      "session_python_client": 270.72
+    },
+    "cpython-S8-02": {
+      "baseline_cli_clean_venv": 324.49,
+      "baseline_session_open_caller": 123.12,
+      "cli": 292.04,
+      "cli_clean_venv": 291.55,
+      "rg": 127.02,
+      "session_c_client": 128.32,
+      "session_open_caller": 121.97,
+      "session_python_client": 160.47
+    }
+  },
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 3.9202284670000154,
+      "files": 5054
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 3.802835926999933,
+      "files": 5054
+    }
+  }
+}

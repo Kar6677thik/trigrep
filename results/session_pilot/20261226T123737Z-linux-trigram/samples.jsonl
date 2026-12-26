@@ -1,0 +1,500 @@
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 0, "wall_ns": 20954974}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 0, "wall_ns": 138647822}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 0, "wall_ns": 140050946}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 0, "wall_ns": 140487908}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 0, "wall_ns": 31887940}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 0, "wall_ns": 24964237}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 1, "wall_ns": 135967506}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 1, "wall_ns": 25274502}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 1, "wall_ns": 33308375}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 1, "wall_ns": 141035702}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 1, "wall_ns": 140482954}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 1, "wall_ns": 21799105}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 2, "wall_ns": 31741106}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 2, "wall_ns": 20792490}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 2, "wall_ns": 137152630}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 2, "wall_ns": 136216499}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 2, "wall_ns": 138777087}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 2, "wall_ns": 25138226}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 3, "wall_ns": 31909099}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 3, "wall_ns": 138175575}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 3, "wall_ns": 25277103}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 3, "wall_ns": 142536159}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 3, "wall_ns": 21283454}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 3, "wall_ns": 140814610}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 4, "wall_ns": 136577463}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 4, "wall_ns": 20986961}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 4, "wall_ns": 31854577}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 4, "wall_ns": 24500903}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 4, "wall_ns": 142605506}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 4, "wall_ns": 141043607}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 5, "wall_ns": 20506665}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 5, "wall_ns": 31237251}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 5, "wall_ns": 138648297}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 5, "wall_ns": 141090152}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 5, "wall_ns": 24701182}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 5, "wall_ns": 144818442}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 6, "wall_ns": 32667984}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 6, "wall_ns": 24806262}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 6, "wall_ns": 20425009}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 6, "wall_ns": 137094867}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 6, "wall_ns": 134277960}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 6, "wall_ns": 140767976}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 7, "wall_ns": 31571924}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 7, "wall_ns": 137494537}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 7, "wall_ns": 140937137}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 7, "wall_ns": 21281842}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 7, "wall_ns": 142237415}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 7, "wall_ns": 25523970}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 8, "wall_ns": 142377608}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 8, "wall_ns": 32694861}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 8, "wall_ns": 21192940}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 8, "wall_ns": 142481948}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 8, "wall_ns": 25307079}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 8, "wall_ns": 140964442}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 9, "wall_ns": 20810704}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 9, "wall_ns": 138004464}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 9, "wall_ns": 141745041}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 9, "wall_ns": 141691737}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 9, "wall_ns": 25015156}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 9, "wall_ns": 32905577}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 10, "wall_ns": 136065201}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 10, "wall_ns": 133421578}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 10, "wall_ns": 20265675}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 10, "wall_ns": 23653590}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 10, "wall_ns": 30969889}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 10, "wall_ns": 137077880}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 11, "wall_ns": 24644238}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 11, "wall_ns": 31860426}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 11, "wall_ns": 21366089}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 11, "wall_ns": 140115474}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 11, "wall_ns": 140468187}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 11, "wall_ns": 141502586}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 12, "wall_ns": 139827571}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 12, "wall_ns": 21029916}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 12, "wall_ns": 139019071}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 12, "wall_ns": 32869509}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 12, "wall_ns": 141900246}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 12, "wall_ns": 24556904}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 13, "wall_ns": 24689131}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 13, "wall_ns": 20452784}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 13, "wall_ns": 31306353}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 13, "wall_ns": 142586904}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 13, "wall_ns": 139939226}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 13, "wall_ns": 139831140}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 14, "wall_ns": 20414125}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 14, "wall_ns": 31084108}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 14, "wall_ns": 135350205}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 14, "wall_ns": 24028964}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 14, "wall_ns": 137945015}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 14, "wall_ns": 138829054}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 15, "wall_ns": 139909915}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 15, "wall_ns": 23993816}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 15, "wall_ns": 31975855}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 15, "wall_ns": 20783194}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 15, "wall_ns": 135016755}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 15, "wall_ns": 139082992}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 16, "wall_ns": 138317276}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 16, "wall_ns": 23864510}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 16, "wall_ns": 31448569}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 16, "wall_ns": 137478456}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 16, "wall_ns": 21325531}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 16, "wall_ns": 136151156}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 17, "wall_ns": 138350997}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 17, "wall_ns": 137682185}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 17, "wall_ns": 32124207}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 17, "wall_ns": 25101772}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 17, "wall_ns": 21179395}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 17, "wall_ns": 145249139}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 18, "wall_ns": 24465727}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 18, "wall_ns": 20686814}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 18, "wall_ns": 135912831}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 18, "wall_ns": 139730714}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 18, "wall_ns": 140167999}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 18, "wall_ns": 32025585}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 19, "wall_ns": 158666949}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 19, "wall_ns": 155929147}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 19, "wall_ns": 145488528}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 19, "wall_ns": 24016074}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 19, "wall_ns": 20608620}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 19, "wall_ns": 30975107}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 20, "wall_ns": 20121150}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 20, "wall_ns": 138916624}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 20, "wall_ns": 31922633}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 20, "wall_ns": 24884355}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 20, "wall_ns": 139823283}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 20, "wall_ns": 134317956}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 21, "wall_ns": 30915813}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 21, "wall_ns": 141004082}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 21, "wall_ns": 24620450}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 21, "wall_ns": 20741822}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 21, "wall_ns": 138252051}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 21, "wall_ns": 141816388}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 22, "wall_ns": 31393245}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 22, "wall_ns": 136322569}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 22, "wall_ns": 138552862}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 22, "wall_ns": 24291803}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 22, "wall_ns": 20193878}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 22, "wall_ns": 136061307}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 23, "wall_ns": 140005208}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 23, "wall_ns": 20665653}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 23, "wall_ns": 139662097}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 23, "wall_ns": 144220435}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 23, "wall_ns": 25114342}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 23, "wall_ns": 32590647}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 24, "wall_ns": 136408183}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 24, "wall_ns": 141295768}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 24, "wall_ns": 24067464}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 24, "wall_ns": 31705347}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 24, "wall_ns": 20324836}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 24, "wall_ns": 136623678}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 25, "wall_ns": 138168807}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 25, "wall_ns": 33075543}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 25, "wall_ns": 141775912}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 25, "wall_ns": 143661898}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 25, "wall_ns": 25337174}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 25, "wall_ns": 20737759}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 26, "wall_ns": 24303024}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 26, "wall_ns": 139099582}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 26, "wall_ns": 31865305}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 26, "wall_ns": 19959484}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 26, "wall_ns": 139444971}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 26, "wall_ns": 135437568}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 27, "wall_ns": 31633872}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 27, "wall_ns": 141360974}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 27, "wall_ns": 25108661}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 27, "wall_ns": 20883270}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 27, "wall_ns": 141135293}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 27, "wall_ns": 138190707}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 28, "wall_ns": 140394878}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 28, "wall_ns": 137660552}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 28, "wall_ns": 146771365}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 28, "wall_ns": 31102033}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 28, "wall_ns": 24640205}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 28, "wall_ns": 21856900}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 29, "wall_ns": 141679233}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 29, "wall_ns": 20653245}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 29, "wall_ns": 25693029}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 29, "wall_ns": 33913229}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 29, "wall_ns": 141239247}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 29, "wall_ns": 136991142}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 52512623, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 53241340, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 54760763, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 52398330, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 51591397, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 101114199, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 102353689, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 100248996, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 98597624, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 100841695, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 233185896, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 235094531, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 232470578, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 233615751, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 233867185, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 234977938, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 254083475, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 286450300, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 236166923, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 237618478, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 313838913, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 318431919, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 321178578, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 317856760, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 312253733, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 58514346, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 59923401, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 57869748, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 59758374, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 57620721, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 86809477, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 88374031, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 87514871, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 89017499, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 87633380, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 776302423, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 773514769, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 774006370, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 770839342, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-0", "stratum": "hand-picked", "flags": ["-F"], "pattern": "kmem_cache_create_usercopy", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 779321294, "exit": 0, "stdout_bytes": 3953}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 82480235, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 84359428, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 84343270, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 105840117, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 83431793, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 787207007, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 778600877, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 780057265, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 767890102, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 782570815, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 229903767, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 231770610, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 234261812, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 230325699, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 232486011, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 46549243, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 47838070, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 46280248, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 46014137, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 46927128, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 53868428, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 52033038, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 52165531, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 51741865, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 52397320, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 74020848, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 73351365, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 73051014, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 76572021, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 73536742, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 290278753, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 288051394, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 311309571, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 317507849, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 289915448, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 230233927, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 230633292, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 228027011, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 228337356, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-1", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EXPORT_SYMBOL_NS_GPL", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 226874379, "exit": 0, "stdout_bytes": 180922}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 3850370, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 3470887, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 3512266, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 3693947, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 3523298, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 182913460, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 183380409, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 186868334, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 186224110, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 185647016, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 772815861, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 768953923, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 769980600, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 768764588, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 776641755, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 40360973, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 41315068, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 40817417, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 40281380, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 39828120, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 10098685, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 10368040, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 10122416, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 9819342, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 9950321, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 3433053, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 3539067, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 3558969, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 3765917, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 3701300, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 228882447, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 280911436, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 225543058, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 213958247, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 217980179, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 183980063, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 181698958, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 182481763, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 180581460, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-2", "stratum": "hand-picked", "flags": ["-F"], "pattern": "zz_absent_identifier_qx", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 183087098, "exit": 1, "stdout_bytes": 0}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 448404236, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 449551946, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 449803270, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 448678750, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 446535554, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 863856291, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 860274333, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 862240813, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 936964509, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 863824619, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 265468689, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 266224775, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 271031934, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 268984913, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 267453516, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 341447508, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 340207040, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 337447571, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 336988188, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 337810151, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 553602799, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 558867312, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 557370664, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 553915751, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 553156300, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 444550521, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 447242337, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 451789889, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 450643510, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 449425015, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 294633804, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 291740861, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 289389835, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 292207880, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 294559328, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 256671768, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 255740895, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 254985618, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 264915543, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-3", "stratum": "hand-picked", "flags": ["-F", "-i"], "pattern": "SPIN_LOCK_IRQSAVE_NESTED", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 258506191, "exit": 0, "stdout_bytes": 2837}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 260076144, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 262312416, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 257474186, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 259527698, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 257065917, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 106794391, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 108021889, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 106936035, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 109636306, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 107997452, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 270537590, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 276348811, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 255581096, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 254998760, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 259206729, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 71797228, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 70646267, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 71882522, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 71158909, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 73297213, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 77862556, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 78441949, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 78407715, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 78597986, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 80812133, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 807695854, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 804890326, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 805533952, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 801741344, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 801962027, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 114016933, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 113244588, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 113541638, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 111912936, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 114139678, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 332060517, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 341052585, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 382058903, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 334856781, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-4", "stratum": "hand-picked", "flags": [], "pattern": "static int [a-z0-9_]+_probe_of\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 337871100, "exit": 0, "stdout_bytes": 2774}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 102408829, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 103565822, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 103161458, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 103743812, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 103388392, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 813656715, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 815976393, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 820246657, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 813466674, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 816001071, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 254594661, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 250840307, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 250013993, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 252330864, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 249403204, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 275156461, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 268905587, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 250811074, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 252081594, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 255878181, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 105639144, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 105439501, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 105370484, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 108762924, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 106862825, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 72602291, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 74417432, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 72768429, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 72267228, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 72444079, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 67110961, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 65507972, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 66914489, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 65431324, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 66906016, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 324452370, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 322591908, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 323932282, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 321829047, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-5", "stratum": "hand-picked", "flags": [], "pattern": "(kzalloc|kcalloc)_node\\(", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 324827352, "exit": 0, "stdout_bytes": 28764}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 827438404, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 812910597, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 817134225, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 900577856, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 818118963, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 742000621, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 738971765, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 737808881, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 741748308, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 744443560, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 765594997, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 766812619, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 750151998, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 748925932, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 747493527, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 553713488, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 560373353, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 555763681, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 557700317, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 555617233, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 1099688162, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 1100344984, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 1094155412, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 1089583111, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 1110636886, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 611414919, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 600513220, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 599344716, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 631160840, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 600704166, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 915153005, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 882856990, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 877522628, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 889867552, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 885976387, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 602126928, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 578170813, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 1473129979, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 2052986346, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-6", "stratum": "hand-picked", "flags": ["-F"], "pattern": "EINVAL", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 1087346424, "exit": 0, "stdout_bytes": 7018049}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_session_open_caller", "sample": 0, "wall_ns": 4070700367, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_session_open_caller", "sample": 1, "wall_ns": 4281270291, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_session_open_caller", "sample": 2, "wall_ns": 4782131102, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_session_open_caller", "sample": 3, "wall_ns": 4858473139, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_session_open_caller", "sample": 4, "wall_ns": 3918440177, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 3800346430, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 4004991390, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 3922881336, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 3784493617, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 3942095627, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 3762451760, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 3875391967, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 3848816651, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 3876224952, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 3959040435, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 4033436334, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 3878923668, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 3899517101, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 3929855677, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 3912437783, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 4146574987, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 3960847450, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 3936911208, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 4146781853, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 3956822249, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 3740984175, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 4044002653, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 3873848660, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 3786865343, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 3870343832, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 3948183125, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 3977086861, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 4032837729, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 3966695012, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 4139716471, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 0, "wall_ns": 4016614824, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 1, "wall_ns": 3973494070, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 2, "wall_ns": 4123405056, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 3, "wall_ns": 4074237868, "exit": 0, "stdout_bytes": 2045}
+{"id": "linux-hand-7", "stratum": "hand-picked", "flags": [], "pattern": "\\b[a-z]{24}\\b", "kind": "query", "system": "baseline_cli_clean_venv", "sample": 4, "wall_ns": 4176842002, "exit": 0, "stdout_bytes": 2045}

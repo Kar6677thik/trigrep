@@ -1,0 +1,32 @@
+[
+  {
+    "step": [
+      "build",
+      "cpython",
+      "trigram",
+      "fresh"
+    ],
+    "ok": true,
+    "seconds": 43.492422342300415
+  },
+  {
+    "step": [
+      "gate",
+      "cpython",
+      "trigram"
+    ],
+    "ok": true,
+    "seconds": 154.88411474227905
+  },
+  {
+    "step": [
+      "session_pilot",
+      "cpython",
+      "trigram",
+      "--baseline",
+      "640b674"
+    ],
+    "ok": true,
+    "seconds": 213.40547609329224
+  }
+]

@@ -84,9 +84,32 @@ gate data (`results/gate/20261213T150225Z-kubernetes-trigram/`) shows where:
 | lookup | about 290 ns per decoded document id | varints decoded byte by byte in Python |
 | candidate check | about 43 us per candidate, 261 ms for 6,041 files | a `Path` built and made absolute for every `stat` |
 
-Both are fixed in step 1, with before and after in one session. Whether sparse
-joins the final Linux runs is decided from its own pilot, before the Linux
-workload is drawn.
+Both are fixed in `145c3da`, together with the search imports. Before
+(`640b674`) and after, interleaved in one Kaggle session per corpus, p50 over
+all samples in ms, trigram backend (`results/session_pilot/20261226T12[23]*`):
+
+| corpus | queries | one-shot CLI | prototype session, running caller | ripgrep |
+| --- | --- | --- | --- | --- |
+| CPython | 24 | 228 -> 183 | 20 -> 16 | 66 |
+| Kubernetes | 24 | 155 -> 128 | 22 -> 17 | 184 |
+| Linux | 8 | 328 -> 258 | 110 -> 69 | 810 |
+
+- The one-shot CLI is faster on every query. ripgrep still wins all 24 on
+  CPython.
+- The session gains where many ids are decoded or many files are checked, up to
+  a third per query. Selective queries that already took a few milliseconds and
+  full scans do not change beyond noise.
+- What is left in broad and `-i` queries is mostly ripgrep verifying the
+  candidates (`child_s` in the gate stats), not trigrep.
+- In the Linux run, three consecutive C client samples of one query are 2 to 3
+  times the others. They are kept.
+- G1 at `145c3da`: 0 mismatches on CPython and Kubernetes (`results/gate/`).
+
+These are pilots, one session per corpus; the README figures stay those of M4
+until the final M5 runs.
+
+Whether sparse joins the final Linux runs is decided from its own pilot, before
+the Linux workload is drawn.
 
 Steps, each ending in green checks:
 

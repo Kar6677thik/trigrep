@@ -1,0 +1,33 @@
+{
+  "host_label": "kaggle-cpu",
+  "utc": "20261226T122516Z",
+  "cpu": "AMD EPYC 7B12",
+  "cpu_count": 4,
+  "mem_total_kb": 32869168,
+  "os": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "kernel": "6.18.67+",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "git": "git version 2.43.0",
+  "trigrep_head": "145c3dac91b191e7a92a5aa321f43f5df3a018e5",
+  "trigrep_dirty": false,
+  "ripgrep_version": "16.0.0",
+  "ripgrep_executable_sha256": "a60f4ad2206cb0234c077d9789231fd8a0f9895ff2e2dbbb3d2c944dc14b2613",
+  "storage": "NAME  ROTA MODEL             SIZE\nloop0    0                     1G\nloop1    0                    96G\nloop2    0                    20G\nsda      0 PersistentDisk      8T\nsdb      0 PersistentDisk    128G",
+  "governor": "",
+  "host_load_at_start": {
+    "loadavg": [
+      "2.68",
+      "2.03",
+      "1.10"
+    ],
+    "busy_processes": [
+      {
+        "pcpu": 10.8,
+        "comm": "python"
+      }
+    ]
+  },
+  "seed": 1729,
+  "warmups": 2,
+  "samples": 5
+}
