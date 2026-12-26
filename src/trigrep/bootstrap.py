@@ -1,24 +1,29 @@
-"""Composition root: the only module that constructs concrete adapters."""
+"""Composition root: the only module that constructs concrete adapters.
+
+Build and verify code is imported inside the functions that wire it, because
+every import at module level is paid again by every ``trigrep search``.
+"""
 
 from __future__ import annotations
 
 import json
 import time
 from pathlib import Path
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from trigrep import __version__
-from trigrep.adapters.disk_index_writer import BuildCaps, DiskPostingBuilder
-from trigrep.adapters.git_snapshot import GitSnapshotSource
 from trigrep.adapters.mmap_index_reader import MmapIndexReader
 from trigrep.adapters.ripgrep import RipgrepEngine, RipgrepPin, check_pin
 from trigrep.adapters.snapshot_dir import SnapshotDir
-from trigrep.application.build_index import BuildIndex
 from trigrep.application.search import Search
-from trigrep.application.verify_index import VerifyIndex
 from trigrep.domain.errors import TrustError, UsageError
 from trigrep.domain.grams.registry import SUPPORTED_BACKENDS, scheme_from_params
 from trigrep.settings import Settings
+
+if TYPE_CHECKING:
+    from trigrep.adapters.disk_index_writer import BuildCaps
+    from trigrep.application.build_index import BuildIndex
+    from trigrep.application.verify_index import VerifyIndex
 
 
 def checked_engine(settings: Settings, tree_root: Path, *, capture: bool) -> RipgrepEngine:
@@ -47,6 +52,11 @@ def build_use_case(
     repo: Path, out: Path, workers: int, caps: BuildCaps | None = None
 ) -> tuple[BuildIndex, SnapshotDir]:
     """Wire ``trigrep index``."""
+    from trigrep.adapters.disk_index_writer import DiskPostingBuilder  # noqa: PLC0415
+    from trigrep.adapters.git_snapshot import GitSnapshotSource  # noqa: PLC0415
+    from trigrep.application.build_index import BuildIndex  # noqa: PLC0415
+    from trigrep.application.verify_index import VerifyIndex  # noqa: PLC0415
+
     store = SnapshotDir(out)
     builder = DiskPostingBuilder(store.tree().root, workers, caps)
     verifier = VerifyIndex(store, lambda b: MmapIndexReader(store, b))
@@ -84,6 +94,8 @@ def search_use_case(
 
 def verify_use_case(index: Path) -> tuple[VerifyIndex, SnapshotDir]:
     """Wire ``trigrep verify``."""
+    from trigrep.application.verify_index import VerifyIndex  # noqa: PLC0415
+
     store = SnapshotDir(index)
     return VerifyIndex(store, lambda b: MmapIndexReader(store, b)), store
 

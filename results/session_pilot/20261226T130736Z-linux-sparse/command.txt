@@ -1,0 +1,1 @@
+python scripts/pilot_session.py --corpus linux --backend sparse --index indexes/linux --seal-dir kaggle-seals --host-label kaggle-cpu

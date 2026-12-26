@@ -1,0 +1,900 @@
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 0, "wall_ns": 24475482}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 0, "wall_ns": 183162711}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 0, "wall_ns": 188402010}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 0, "wall_ns": 188426398}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 0, "wall_ns": 33322971}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 0, "wall_ns": 27356658}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 1, "wall_ns": 179511356}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 1, "wall_ns": 25907231}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 1, "wall_ns": 33271302}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 1, "wall_ns": 183601892}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 1, "wall_ns": 188502260}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 1, "wall_ns": 25039392}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 2, "wall_ns": 33964791}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 2, "wall_ns": 22336493}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 2, "wall_ns": 184188909}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 2, "wall_ns": 180006330}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 2, "wall_ns": 186767126}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 2, "wall_ns": 25973951}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 3, "wall_ns": 35156610}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 3, "wall_ns": 187584864}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 3, "wall_ns": 28503602}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 3, "wall_ns": 180557129}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 3, "wall_ns": 22666897}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 3, "wall_ns": 185846217}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 4, "wall_ns": 189412376}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 4, "wall_ns": 23574397}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 4, "wall_ns": 34621409}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 4, "wall_ns": 26440029}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 4, "wall_ns": 178453054}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 4, "wall_ns": 187990185}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 5, "wall_ns": 22432605}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 5, "wall_ns": 36918708}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 5, "wall_ns": 186008763}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 5, "wall_ns": 187352662}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 5, "wall_ns": 28214056}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 5, "wall_ns": 186667781}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 6, "wall_ns": 32857955}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 6, "wall_ns": 25134068}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 6, "wall_ns": 21191977}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 6, "wall_ns": 181727817}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 6, "wall_ns": 190781374}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 6, "wall_ns": 191991548}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 7, "wall_ns": 36366065}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 7, "wall_ns": 180634191}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 7, "wall_ns": 180560050}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 7, "wall_ns": 21393293}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 7, "wall_ns": 185640606}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 7, "wall_ns": 27703826}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 8, "wall_ns": 203085856}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 8, "wall_ns": 36710070}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 8, "wall_ns": 25338597}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 8, "wall_ns": 178589863}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 8, "wall_ns": 25585816}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 8, "wall_ns": 183614925}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 9, "wall_ns": 20711867}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 9, "wall_ns": 175544303}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 9, "wall_ns": 194715276}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 9, "wall_ns": 195069742}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 9, "wall_ns": 25795146}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 9, "wall_ns": 34017226}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 10, "wall_ns": 185360172}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 10, "wall_ns": 179309723}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 10, "wall_ns": 21064010}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 10, "wall_ns": 25709252}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 10, "wall_ns": 32513639}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 10, "wall_ns": 185770453}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 11, "wall_ns": 25893627}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 11, "wall_ns": 33481360}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 11, "wall_ns": 22345977}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 11, "wall_ns": 193470029}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 11, "wall_ns": 188666678}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 11, "wall_ns": 189410960}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 12, "wall_ns": 183082215}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 12, "wall_ns": 21190358}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 12, "wall_ns": 186625222}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 12, "wall_ns": 38055560}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 12, "wall_ns": 188249751}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 12, "wall_ns": 26448624}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 13, "wall_ns": 26986950}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 13, "wall_ns": 23135638}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 13, "wall_ns": 34446024}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 13, "wall_ns": 182901694}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 13, "wall_ns": 207336011}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 13, "wall_ns": 253283221}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 14, "wall_ns": 23734975}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 14, "wall_ns": 39401334}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 14, "wall_ns": 216967102}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 14, "wall_ns": 39002688}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 14, "wall_ns": 213998785}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 14, "wall_ns": 199437694}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 15, "wall_ns": 191523122}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 15, "wall_ns": 26914569}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 15, "wall_ns": 32446466}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 15, "wall_ns": 22176717}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 15, "wall_ns": 194241717}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 15, "wall_ns": 190795600}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 16, "wall_ns": 196971839}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 16, "wall_ns": 25512916}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 16, "wall_ns": 33741155}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 16, "wall_ns": 189910629}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 16, "wall_ns": 21900694}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 16, "wall_ns": 184787468}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 17, "wall_ns": 192475632}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 17, "wall_ns": 178600817}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 17, "wall_ns": 32835625}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 17, "wall_ns": 25195292}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 17, "wall_ns": 22949234}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 17, "wall_ns": 191799745}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 18, "wall_ns": 25738392}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 18, "wall_ns": 24492902}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 18, "wall_ns": 186561838}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 18, "wall_ns": 243039883}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 18, "wall_ns": 222684905}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 18, "wall_ns": 39499530}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 19, "wall_ns": 210496631}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 19, "wall_ns": 188628384}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 19, "wall_ns": 199375508}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 19, "wall_ns": 27852240}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 19, "wall_ns": 24923548}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 19, "wall_ns": 36658225}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 20, "wall_ns": 24597716}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 20, "wall_ns": 196601283}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 20, "wall_ns": 35584804}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 20, "wall_ns": 28326292}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 20, "wall_ns": 191366958}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 20, "wall_ns": 189668378}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 21, "wall_ns": 34779999}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 21, "wall_ns": 201735479}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 21, "wall_ns": 28619281}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 21, "wall_ns": 22985248}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 21, "wall_ns": 190636289}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 21, "wall_ns": 196325748}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 22, "wall_ns": 37059365}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 22, "wall_ns": 189504529}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 22, "wall_ns": 203900168}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 22, "wall_ns": 29243654}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 22, "wall_ns": 25324799}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 22, "wall_ns": 187798252}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 23, "wall_ns": 184888199}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 23, "wall_ns": 24582362}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 23, "wall_ns": 199865849}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 23, "wall_ns": 190321059}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 23, "wall_ns": 25495223}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 23, "wall_ns": 35905418}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 24, "wall_ns": 190851024}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 24, "wall_ns": 204717885}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 24, "wall_ns": 29951743}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 24, "wall_ns": 35863896}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 24, "wall_ns": 24512844}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 24, "wall_ns": 190946668}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 25, "wall_ns": 192015953}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 25, "wall_ns": 35054114}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 25, "wall_ns": 186252817}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 25, "wall_ns": 203450196}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 25, "wall_ns": 26244015}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 25, "wall_ns": 24812941}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 26, "wall_ns": 26636388}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 26, "wall_ns": 185247214}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 26, "wall_ns": 32952841}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 26, "wall_ns": 21870802}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 26, "wall_ns": 191235042}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 26, "wall_ns": 180714931}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 27, "wall_ns": 32733970}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 27, "wall_ns": 184050817}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 27, "wall_ns": 25595032}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 27, "wall_ns": 22840834}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 27, "wall_ns": 188409534}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 27, "wall_ns": 179918911}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 28, "wall_ns": 212121023}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 28, "wall_ns": 214450426}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 28, "wall_ns": 197089502}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 28, "wall_ns": 37503537}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 28, "wall_ns": 27086325}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 28, "wall_ns": 22979876}
+{"kind": "floor", "case": "search imports (dev venv)", "sample": 29, "wall_ns": 195669805}
+{"kind": "floor", "case": "python -I -S -c pass", "sample": 29, "wall_ns": 24001270}
+{"kind": "floor", "case": "python -c pass (clean venv)", "sample": 29, "wall_ns": 27325410}
+{"kind": "floor", "case": "python -c pass (dev venv)", "sample": 29, "wall_ns": 34091963}
+{"kind": "floor", "case": "search imports (clean venv)", "sample": 29, "wall_ns": 190684309}
+{"kind": "floor", "case": "search imports (-I -S)", "sample": 29, "wall_ns": 189567266}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 15902002, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 16020717, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 15156194, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 15862315, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 15676506, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 221084886, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 232549947, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 218961555, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 220742891, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 224046198, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 230086979, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 212754837, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 222642675, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 217946163, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 218238290, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 45952057, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 44383650, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 45053455, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 48150354, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 44088584, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 65984174, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 71369794, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 68884951, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 69932439, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 66950582, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 7274743, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 7340763, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 7017415, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 7135150, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-00", "stratum": "S1", "flags": ["-F"], "pattern": "e2c66021bf380d243262637abd025034b2714d0", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 6933298, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 11760800, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 12018076, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 11888961, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 12127773, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 11738535, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 237650695, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 227111591, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 226600413, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 227047235, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 235366318, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 44068470, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 42238528, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 43372366, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 44142308, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 44090671, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 4052604, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 3623115, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 3585673, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 3795450, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 3873857, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 69247481, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 66690576, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 65786883, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 67071697, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 64515115, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 236241736, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 225042006, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 218404954, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 224646021, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-01", "stratum": "S1", "flags": ["-F"], "pattern": "ddfma0802", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 225383123, "exit": 0, "stdout_bytes": 106}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 78427555, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 78584245, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 88477597, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 87564049, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 88367607, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 46795476, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 46601259, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 48328625, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 49950017, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 46651260, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 7251215, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 7250682, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 7198223, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 6758185, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 6989796, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 15452750, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 15414949, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 15244920, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 15102600, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 16827719, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 244428799, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 220451454, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 224648281, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 222202875, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 244242219, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 226508896, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 238997839, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 249372516, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 242314768, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S1-02", "stratum": "S1", "flags": ["-F"], "pattern": "ce0a95af6b1d41bbc2907d3a48d179105f71bc15", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 225878857, "exit": 0, "stdout_bytes": 76}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 71253809, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 73781249, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 72739664, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 76941490, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 78751005, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 292710225, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 278485151, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 279677234, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 296203636, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 317896915, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 293637638, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 290140157, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 278901847, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 302385006, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 300287181, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 110850570, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 107577906, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 110694879, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 109504247, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 112317265, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 78122244, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 99890669, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 86693714, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 95979979, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 116904896, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 72570050, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 74098623, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 70994400, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 68127748, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-00", "stratum": "S2", "flags": ["-F"], "pattern": "instances", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 68148823, "exit": 0, "stdout_bytes": 136646}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 312073876, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 308105066, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 331145014, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 324681753, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 336193932, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 80039014, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 76061337, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 72454709, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 71920997, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 72759420, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 94221240, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 94595346, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 102200163, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 97698531, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 94969553, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 90969274, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 90274866, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 88269018, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 90440699, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 90892833, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 121665189, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 127671757, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 123416365, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 122389983, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 134029170, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 297273053, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 305242569, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 306250477, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 293249010, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-01", "stratum": "S2", "flags": ["-F"], "pattern": "print", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 308796128, "exit": 0, "stdout_bytes": 1565337}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 235477263, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 245460190, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 236585384, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 255995384, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 281745691, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 27104705, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 28014876, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 27271878, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 27796480, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 29786192, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 234005261, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 250907356, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 236337627, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 227579211, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 234569817, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 36325891, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 37290954, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 36009076, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 37114075, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 38420275, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 65741352, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 63950553, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 66168237, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 66273713, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 65726376, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 65340725, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 65453562, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 64912486, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 69430779, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S2-02", "stratum": "S2", "flags": ["-F"], "pattern": "anything", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 68665578, "exit": 0, "stdout_bytes": 46084}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 7761989, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 7977493, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 7693139, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 8124054, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 7519249, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 65073622, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 65693256, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 69827695, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 70323928, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 69331451, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 220972945, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 221380564, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 225071713, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 217955675, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 230302872, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 209101654, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 228188159, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 233506705, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 213314724, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 228980594, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 43958590, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 44147116, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 43739902, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 46824925, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 48990401, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 15836692, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 15953330, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 15847850, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 17012195, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-00", "stratum": "S3", "flags": ["-F"], "pattern": "busr", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 15951230, "exit": 0, "stdout_bytes": 72}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 65388185, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 66948439, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 66214864, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 67597138, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 65836684, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 255885709, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 252052040, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 226830767, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 230585125, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 235377279, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 8647382, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 9399564, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 8128466, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 8135210, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 8108685, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 63012693, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 54646533, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 48462790, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 48132365, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 49846972, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 214037223, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 234408470, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 227384782, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 227124690, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 224985695, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 16302002, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 16740419, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 17192183, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 16805219, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-01", "stratum": "S3", "flags": ["-F"], "pattern": "a443", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 16586494, "exit": 0, "stdout_bytes": 3866}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 232714832, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 249710342, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 233813990, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 231437101, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 238325773, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 213694115, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 218263839, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 224543139, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 219770994, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 218932279, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 65858862, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 63480552, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 65914508, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 69128625, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 65999512, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 11690287, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 12097977, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 11530952, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 11656294, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 11479136, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 3845829, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 3418622, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 3685392, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 3477576, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 3566025, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 42219654, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 41874582, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 42589807, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 43484264, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S3-02", "stratum": "S3", "flags": ["-F"], "pattern": "BcBC", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 43780076, "exit": 0, "stdout_bytes": 2045}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 238252813, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 217652107, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 221399185, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 218235969, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 228856506, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 4060495, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 3966323, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 4275226, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 4153090, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 3791530, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 11941554, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 11807164, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 11427054, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 11460211, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 11259240, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 65452762, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 65136966, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 66091095, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 65366205, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 64643429, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 39543153, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 40174395, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 40058503, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 40475803, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 45507109, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 221276758, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 211106940, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 227243994, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 257143233, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-00", "stratum": "S4", "flags": ["-F"], "pattern": "test_negative_lookahead_lhc", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 285494750, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 12459015, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 12397162, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 12469671, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 13158868, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 12837062, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 234702038, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 219250089, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 214364144, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 238877079, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 221497638, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 68970598, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 63406602, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 65082345, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 64961408, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 65313941, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 3619804, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 3551968, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 3511927, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 3415321, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 3736572, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 218415843, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 220236371, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 223375837, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 230563350, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 224776906, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 44690148, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 46884391, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 41926486, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 40855979, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-01", "stratum": "S4", "flags": ["-F"], "pattern": "e0be484c6c82f400c9a26b35a82537d5da9d_xhf", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 41961263, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 65582098, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 67868579, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 67500405, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 68422395, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 71084807, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 4423198, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 4026990, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 4398960, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 3859338, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 4117688, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 42131517, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 40264545, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 40273845, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 44879242, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 43173620, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 11820897, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 10830402, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 10863785, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 10961650, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 10962518, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 227551571, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 213432156, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 215475533, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 216814282, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 220105879, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 217481713, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 228966015, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 225626932, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 221791598, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S4-02", "stratum": "S4", "flags": ["-F"], "pattern": "opendarwin_sqf", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 236382287, "exit": 1, "stdout_bytes": 0}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 31376647, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 30478953, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 30341314, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 31046636, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 32919999, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 24129347, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 23349618, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 24570703, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 26134176, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 22789736, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 70240802, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 69706419, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 70913089, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 71070374, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 71784191, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 233377258, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 258733775, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 271050429, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 243071321, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 232257099, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 248713772, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 239879874, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 232229766, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 226172648, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 234792593, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 61074252, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 60763897, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 61481360, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 58497099, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-00", "stratum": "S5", "flags": [], "pattern": "check_duplicates|test_is_core_binding", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 61267755, "exit": 0, "stdout_bytes": 208}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 268655229, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 271125643, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 267265413, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 264150598, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 275917714, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 273978573, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 265870682, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 257058891, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 265351310, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 283371034, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 70397019, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 73547111, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 73321905, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 70125683, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 70239754, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 94208413, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 95019012, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 91428505, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 86734206, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 86146837, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 57914008, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 59056512, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 55945771, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 58279341, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 59208380, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 51053551, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 51973950, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 50856357, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 51466921, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-01", "stratum": "S5", "flags": [], "pattern": "mt_continue_should_break|last_modif|Catmur|keyworded", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 54302820, "exit": 0, "stdout_bytes": 1695}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 69170580, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 66992476, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 68134930, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 67297824, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 67404808, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 74177720, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 70301607, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 71992664, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 71773837, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 73482272, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 62427192, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 61086889, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 67554452, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 77032955, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 59450609, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 274865266, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 283762493, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 283547869, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 281760595, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 262589637, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 98623910, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 105573937, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 115248486, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 101258799, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 101415518, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 291088003, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 295812243, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 270575269, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 280923673, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S5-02", "stratum": "S5", "flags": [], "pattern": "aBBBACB|initialize|resx805", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 282251636, "exit": 0, "stdout_bytes": 202179}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 236618479, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 234800861, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 232240639, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 233601623, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 233067088, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 69275438, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 66818493, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 71846839, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 69493881, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 72255185, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 247946261, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 231256053, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 225308890, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 224100670, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 252836767, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 52259091, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 53833006, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 54190556, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 57726342, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 58928806, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 22699685, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 22806777, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 22872431, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 22180517, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 21702974, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 14090886, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 14253471, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 13798223, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 13802937, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-00", "stratum": "S6", "flags": [], "pattern": "meth.*selected_npn_protocol", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 14422277, "exit": 0, "stdout_bytes": 466}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 70263494, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 70150613, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 72558980, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 72961384, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 69990430, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 242654876, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 232177091, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 238436980, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 232689808, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 239178313, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 20484984, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 20535146, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 21426104, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 23030693, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 19267231, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 229269865, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 234160026, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 233805277, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 230020886, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 246850485, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 29413806, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 32662983, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 30506609, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 32291698, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 29404577, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 60291814, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 57519353, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 59499785, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 61630660, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-01", "stratum": "S6", "flags": [], "pattern": "assert_python_ok\\w*\\(", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 61643735, "exit": 0, "stdout_bytes": 33412}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 50075537, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 44405437, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 44392540, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 46752774, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 47451789, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 239312953, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 229877386, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 226444346, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 239627735, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 217584541, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 239159925, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 224763921, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 228798918, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 232414530, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 235152964, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 67751336, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 65538123, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 65161504, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 67580012, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 67423802, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 10213884, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 9217069, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 10260681, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 8678560, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 9079597, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 17136391, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 16991776, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 17389836, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 16269978, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S6-02", "stratum": "S6", "flags": [], "pattern": "attrExtEnt\\s*=", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 17244070, "exit": 0, "stdout_bytes": 600}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 80982435, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 83334954, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 84699236, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 93685636, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 81604906, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 264610692, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 262011876, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 288023796, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 298463921, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 262861292, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 257574379, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 282740734, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 258102966, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 267423374, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 261450166, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 50383870, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 48732822, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 48071738, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 48231489, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 62307655, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 72830308, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 70536511, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 72579467, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 72485138, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 71791040, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 45101646, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 40952670, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 40110685, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 40981504, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-00", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "e74b607a5996fa992213bb953dacb537749e186e", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 43182190, "exit": 0, "stdout_bytes": 82}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 61022787, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 59342529, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 61186579, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 61957004, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 56588987, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 26504156, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 18061374, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 19965225, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 20438340, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 18925910, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 239127225, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 229601983, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 231387131, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 232056400, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 229149718, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 248005682, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 235046167, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 239707424, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 230058105, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 245879623, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 73158381, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 72383895, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 71908899, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 71380850, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 68933979, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 29061650, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 28262999, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 26189897, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 28060939, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-01", "stratum": "S7", "flags": ["-i"], "pattern": "_py___format__", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 28588101, "exit": 0, "stdout_bytes": 194}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 246755107, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 229773933, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 242133784, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 247046123, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 267653019, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 98367887, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 90292119, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 77411228, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 79005269, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 73857118, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 30388687, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 30615577, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 28155412, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 27113146, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 27296614, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 66577167, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 67551383, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 65884778, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 69511222, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 79923175, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 37724011, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 38987998, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 37891736, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 38002830, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 39627165, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 239166864, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 252194611, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 261095456, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 247675423, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S7-02", "stratum": "S7", "flags": ["-F", "-i"], "pattern": "eb74749262e55b5f32c1280aab7dd841cbbe42", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 252403511, "exit": 0, "stdout_bytes": 84}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 102985365, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 104211272, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 99769304, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 103381368, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 101338909, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 132565187, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 132821908, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 133671631, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 131564825, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 129929136, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 96762708, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 102811766, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 101875589, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 96417242, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 95227691, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 311402495, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 300119990, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 301130229, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 322574813, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 304043437, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 101071275, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 104032074, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 101567075, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 100240880, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 99379612, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 328768974, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 339285401, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 353987076, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 308201187, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-00", "stratum": "S8", "flags": [], "pattern": "\\d{4}-\\d\\d-\\d\\d", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 308042460, "exit": 0, "stdout_bytes": 719177}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 244725429, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 251661959, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 245267765, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 252273542, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 254668861, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 278311644, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 280327143, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 279594588, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 283059022, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 274551787, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 448815551, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 443546922, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 444935948, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 440875466, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 442622978, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 450072819, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 461054511, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 462769137, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 443294389, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 455843531, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 251068187, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 253732815, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 250246772, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 244556904, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 241933932, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 257227343, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 250216569, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 239602661, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 243234135, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-01", "stratum": "S8", "flags": [], "pattern": "\\w+\\d", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 234899156, "exit": 0, "stdout_bytes": 47589995}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli", "sample": 0, "wall_ns": 330293405, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli", "sample": 1, "wall_ns": 347791101, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli", "sample": 2, "wall_ns": 351881344, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli", "sample": 3, "wall_ns": 374528450, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli", "sample": 4, "wall_ns": 333966682, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_c_client", "sample": 0, "wall_ns": 132748222, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_c_client", "sample": 1, "wall_ns": 132540242, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_c_client", "sample": 2, "wall_ns": 131144319, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_c_client", "sample": 3, "wall_ns": 135079090, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_c_client", "sample": 4, "wall_ns": 129846342, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli_clean_venv", "sample": 0, "wall_ns": 328746202, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli_clean_venv", "sample": 1, "wall_ns": 325808465, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli_clean_venv", "sample": 2, "wall_ns": 338090529, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli_clean_venv", "sample": 3, "wall_ns": 338601658, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "cli_clean_venv", "sample": 4, "wall_ns": 337818705, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "rg", "sample": 0, "wall_ns": 130727226, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "rg", "sample": 1, "wall_ns": 128337154, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "rg", "sample": 2, "wall_ns": 125942711, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "rg", "sample": 3, "wall_ns": 128160509, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "rg", "sample": 4, "wall_ns": 129982469, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_open_caller", "sample": 0, "wall_ns": 120850209, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_open_caller", "sample": 1, "wall_ns": 123588059, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_open_caller", "sample": 2, "wall_ns": 122516925, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_open_caller", "sample": 3, "wall_ns": 122094157, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_open_caller", "sample": 4, "wall_ns": 125167727, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_python_client", "sample": 0, "wall_ns": 164676507, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_python_client", "sample": 1, "wall_ns": 166122323, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_python_client", "sample": 2, "wall_ns": 158759261, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_python_client", "sample": 3, "wall_ns": 160989898, "exit": 0, "stdout_bytes": 218340}
+{"id": "cpython-S8-02", "stratum": "S8", "flags": [], "pattern": "[A-Z]{3}\\d{3}", "kind": "query", "system": "session_python_client", "sample": 4, "wall_ns": 166087036, "exit": 0, "stdout_bytes": 218340}

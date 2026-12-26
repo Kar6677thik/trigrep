@@ -1,0 +1,1 @@
+python scripts/pilot_session.py --corpus kubernetes --backend trigram --index indexes/kubernetes --seal-dir kaggle-seals --host-label kaggle-cpu

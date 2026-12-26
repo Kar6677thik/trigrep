@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "src"))
 
+from bench.clock import require_fine_clock
 from bench.manifest import manifest, utc_stamp
 from bench.memsampler import TreeMemorySampler
 
@@ -80,6 +81,7 @@ def main() -> int:
     use_case, _ = build_use_case(ROOT / "corpora" / f"{args.corpus}.git", snap, args.workers)
 
     scheme = build_scheme(args.backend, sparse_max_len=args.sparse_max_len)
+    require_fine_clock()
     wall0 = time.perf_counter()
     with TreeMemorySampler() as sampler:
         result = use_case.run(corpus.commit, scheme, force=True)
@@ -94,6 +96,7 @@ def main() -> int:
     v0 = time.perf_counter()
     report = verifier.verify_backend(args.backend, load_seal_record(seal_path))
     verify_s = time.perf_counter() - v0
+    require_fine_clock()
 
     snapshot = json.loads(store.read("snapshot.json"))
     bdir = snap / args.backend

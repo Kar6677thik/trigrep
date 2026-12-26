@@ -1,0 +1,1 @@
+python scripts/pilot_session.py --corpus linux --backend trigram --index indexes/linux --seal-dir kaggle-seals --host-label kaggle-cpu --baseline 640b674

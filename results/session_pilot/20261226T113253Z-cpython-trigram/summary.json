@@ -1,0 +1,227 @@
+{
+  "corpus": "cpython",
+  "backend": "trigram",
+  "queries": 24,
+  "floors_p50_ms": {
+    "python -I -S -c pass": 22.98,
+    "python -c pass (clean venv)": 26.54,
+    "python -c pass (dev venv)": 34.7,
+    "search imports (-I -S)": 187.69,
+    "search imports (clean venv)": 189.71,
+    "search imports (dev venv)": 191.76
+  },
+  "all_p50_ms": {
+    "cli": 239.14,
+    "cli_clean_venv": 237.13,
+    "rg": 70.28,
+    "session_c_client": 29.23,
+    "session_open_caller": 20.46,
+    "session_python_client": 60.53
+  },
+  "per_query_p50_ms": {
+    "cpython-S1-00": {
+      "cli": 221.08,
+      "cli_clean_venv": 218.24,
+      "rg": 68.88,
+      "session_c_client": 15.86,
+      "session_open_caller": 7.14,
+      "session_python_client": 45.05
+    },
+    "cpython-S1-01": {
+      "cli": 225.04,
+      "cli_clean_venv": 227.11,
+      "rg": 66.69,
+      "session_c_client": 11.89,
+      "session_open_caller": 3.8,
+      "session_python_client": 44.07
+    },
+    "cpython-S1-02": {
+      "cli": 224.65,
+      "cli_clean_venv": 239.0,
+      "rg": 87.56,
+      "session_c_client": 15.41,
+      "session_open_caller": 7.2,
+      "session_python_client": 46.8
+    },
+    "cpython-S2-00": {
+      "cli": 293.64,
+      "cli_clean_venv": 292.71,
+      "rg": 70.99,
+      "session_c_client": 95.98,
+      "session_open_caller": 73.78,
+      "session_python_client": 110.69
+    },
+    "cpython-S2-01": {
+      "cli": 324.68,
+      "cli_clean_venv": 305.24,
+      "rg": 72.76,
+      "session_c_client": 94.97,
+      "session_open_caller": 90.44,
+      "session_python_client": 123.42
+    },
+    "cpython-S2-02": {
+      "cli": 245.46,
+      "cli_clean_venv": 234.57,
+      "rg": 65.74,
+      "session_c_client": 37.11,
+      "session_open_caller": 27.8,
+      "session_python_client": 65.45
+    },
+    "cpython-S3-00": {
+      "cli": 221.38,
+      "cli_clean_venv": 228.19,
+      "rg": 69.33,
+      "session_c_client": 15.95,
+      "session_open_caller": 7.76,
+      "session_python_client": 44.15
+    },
+    "cpython-S3-01": {
+      "cli": 235.38,
+      "cli_clean_venv": 227.12,
+      "rg": 66.21,
+      "session_c_client": 16.74,
+      "session_open_caller": 8.14,
+      "session_python_client": 49.85
+    },
+    "cpython-S3-02": {
+      "cli": 233.81,
+      "cli_clean_venv": 218.93,
+      "rg": 65.91,
+      "session_c_client": 11.66,
+      "session_open_caller": 3.57,
+      "session_python_client": 42.59
+    },
+    "cpython-S4-00": {
+      "cli": 221.4,
+      "cli_clean_venv": 227.24,
+      "rg": 65.37,
+      "session_c_client": 11.46,
+      "session_open_caller": 4.06,
+      "session_python_client": 40.17
+    },
+    "cpython-S4-01": {
+      "cli": 221.5,
+      "cli_clean_venv": 223.38,
+      "rg": 65.08,
+      "session_c_client": 12.47,
+      "session_open_caller": 3.55,
+      "session_python_client": 41.96
+    },
+    "cpython-S4-02": {
+      "cli": 225.63,
+      "cli_clean_venv": 216.81,
+      "rg": 67.87,
+      "session_c_client": 10.96,
+      "session_open_caller": 4.12,
+      "session_python_client": 42.13
+    },
+    "cpython-S5-00": {
+      "cli": 234.79,
+      "cli_clean_venv": 243.07,
+      "rg": 70.91,
+      "session_c_client": 31.05,
+      "session_open_caller": 24.13,
+      "session_python_client": 61.07
+    },
+    "cpython-S5-01": {
+      "cli": 265.87,
+      "cli_clean_venv": 268.66,
+      "rg": 70.4,
+      "session_c_client": 58.28,
+      "session_open_caller": 51.47,
+      "session_python_client": 91.43
+    },
+    "cpython-S5-02": {
+      "cli": 281.76,
+      "cli_clean_venv": 282.25,
+      "rg": 71.99,
+      "session_c_client": 67.4,
+      "session_open_caller": 62.43,
+      "session_python_client": 101.42
+    },
+    "cpython-S6-00": {
+      "cli": 231.26,
+      "cli_clean_venv": 233.6,
+      "rg": 69.49,
+      "session_c_client": 22.7,
+      "session_open_caller": 14.09,
+      "session_python_client": 54.19
+    },
+    "cpython-S6-01": {
+      "cli": 238.44,
+      "cli_clean_venv": 233.81,
+      "rg": 70.26,
+      "session_c_client": 30.51,
+      "session_open_caller": 20.54,
+      "session_python_client": 60.29
+    },
+    "cpython-S6-02": {
+      "cli": 232.41,
+      "cli_clean_venv": 229.88,
+      "rg": 67.42,
+      "session_c_client": 17.14,
+      "session_open_caller": 9.22,
+      "session_python_client": 46.75
+    },
+    "cpython-S7-00": {
+      "cli": 261.45,
+      "cli_clean_venv": 264.61,
+      "rg": 72.49,
+      "session_c_client": 48.73,
+      "session_open_caller": 40.98,
+      "session_python_client": 83.33
+    },
+    "cpython-S7-01": {
+      "cli": 231.39,
+      "cli_clean_venv": 239.71,
+      "rg": 71.91,
+      "session_c_client": 28.26,
+      "session_open_caller": 19.97,
+      "session_python_client": 61.02
+    },
+    "cpython-S7-02": {
+      "cli": 252.19,
+      "cli_clean_venv": 246.76,
+      "rg": 79.01,
+      "session_c_client": 38.0,
+      "session_open_caller": 28.16,
+      "session_python_client": 67.55
+    },
+    "cpython-S8-00": {
+      "cli": 328.77,
+      "cli_clean_venv": 304.04,
+      "rg": 101.07,
+      "session_c_client": 102.99,
+      "session_open_caller": 96.76,
+      "session_python_client": 132.57
+    },
+    "cpython-S8-01": {
+      "cli": 443.55,
+      "cli_clean_venv": 455.84,
+      "rg": 251.66,
+      "session_c_client": 250.25,
+      "session_open_caller": 243.23,
+      "session_python_client": 279.59
+    },
+    "cpython-S8-02": {
+      "cli": 347.79,
+      "cli_clean_venv": 337.82,
+      "rg": 128.34,
+      "session_c_client": 132.54,
+      "session_open_caller": 122.52,
+      "session_python_client": 164.68
+    }
+  },
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 3.8587139270000534,
+      "files": 5054
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 3.908517721999999,
+      "files": 5054
+    }
+  }
+}

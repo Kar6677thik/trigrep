@@ -1,0 +1,21 @@
+[
+  {
+    "step": [
+      "build",
+      "linux",
+      "sparse",
+      "fresh"
+    ],
+    "ok": true,
+    "seconds": 3991.9708881378174
+  },
+  {
+    "step": [
+      "session_pilot",
+      "linux",
+      "sparse"
+    ],
+    "ok": true,
+    "seconds": 821.2221536636353
+  }
+]

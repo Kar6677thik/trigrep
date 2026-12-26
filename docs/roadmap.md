@@ -8,6 +8,7 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
 | M2 Planner and trigram gate | `feat/m2-planner-trigram-gate` | merged (#4) |
 | M3 Sparse backend and second gate | `feat/m3-sparse-gate` | merged (#5) |
 | M4 Final comparison and ship | `exp/m4-comparison` | merged (#6) |
+| M5 Persistent session and a larger corpus | `feat/m5-session` | proposed (ADR-0007) |
 
 ## M1: done
 
@@ -124,8 +125,6 @@ Milestones from `docs/SPEC.md` §8. One branch and one pull request each.
 
 ## Future work (not scheduled)
 
-- A persistent query process, to remove interpreter start-up from every query:
-  the M4 wrapper control puts that cost at about 175 ms per query.
 - Another posting codec or intersection method.
 - Workload B (agent-informed pattern mix), spec §7.2.
 - Cold runs on a dedicated host with more than one repetition per query.

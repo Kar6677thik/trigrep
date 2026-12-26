@@ -4,8 +4,139 @@ The full specification is `docs/SPEC.md` (revision 3). This document is the
 working design for the current milestone, as `AGENTS.md` §4 requires, and
 points into the spec instead of repeating it.
 
-Current milestone: **M4, final comparison** (`docs/roadmap.md`). The M1 to M3
-designs below still hold; each section adds what its milestone changes.
+Current milestone: **M5, persistent session and a larger corpus**
+(`docs/roadmap.md`), **proposed and not yet approved**. The M1 to M4 designs
+below still hold; each section adds what its milestone changes.
+
+## M5: persistent session and a larger corpus (proposed)
+
+Claim under test: once start-up is paid only once, the index beats ripgrep on
+selective queries at every corpus size, and the gap grows with the corpus.
+Decision record: `docs/adr/0007-persistent-session.md`.
+
+Functional:
+
+- `trigrep serve`, `trigrep search --socket`, the `trigrep.client` module and
+  the optional C client, as in ADR-0007.
+- Shorter one-shot path: the composition root is split so that search imports
+  no build code. Each change is a `perf/` commit with before and after numbers.
+- Third corpus: Linux v7.4 at a pinned commit, with its own workload A drawn by
+  the existing generator and frozen before anything is timed.
+- `bench/run.py` gains the session systems and refuses to start or finish a
+  run on a coarse clock.
+
+Non-functional, with numbers:
+
+| Requirement | Target |
+| --- | --- |
+| Correctness | G1 through the session, both modes, all three corpora: 0 mismatches |
+| Selective queries (S1, S3, S4), C client, warm | median ratio to ripgrep below 1 on every corpus |
+| Full scans (S8), C client, warm | median within 10% of ripgrep |
+| Server memory | reported per corpus; no growth over 10,000 queries |
+| Build memory on Linux | at most 2 GiB, as for the other corpora |
+
+A missed latency target is reported as a finding; it does not block the merge.
+A missed correctness or memory target does.
+
+Data flow:
+
+```mermaid
+sequenceDiagram
+  participant C as client
+  participant S as trigrep serve
+  participant R as ripgrep
+  C->>S: arguments + stdout/stderr descriptors
+  S->>S: check ripgrep and index files are unchanged
+  S->>S: plan, look up, check candidates
+  S->>R: candidate paths, or a full scan
+  R-->>C: matches, written directly
+  R->>S: exit
+  S->>C: exit code
+```
+
+Failure modes added in M5:
+
+| Failure | Behaviour |
+| --- | --- |
+| No server at the socket, or it dies mid-query | client exits 2 with a message; no fallback |
+| Client disconnects or is interrupted | the ripgrep child is killed; the server takes the next request |
+| Client connects and sends nothing | dropped after a read timeout |
+| Many clients at once | bounded listen queue, served one at a time; no throughput claim |
+| Index rebuilt, or ripgrep replaced, under a running server | the server exits 2; restart it |
+| Request malformed or above 64 KiB | that request exits 2; the server continues |
+| Socket path already in use | refused if a server answers; a dead socket is replaced |
+| ripgrep hangs | the existing verify timeout; that request exits 2 |
+
+Capacity, measured on Kaggle with 3 workers (`results/build_cost/`): Linux v7.4
+has 97,261 files and 1.68 GB of text. Three trigram builds took 11 to 13 min and
+peaked at 590 to 593 MiB for an index of 10% of the text; two sparse builds took
+60 and 61 min and peaked at 885 and 890 MiB for 86%. All are inside the 2 GiB
+limit.
+
+Linux timing pilot (`results/session_pilot/`, 8 hand-picked queries, one Kaggle
+session, not a benchmark result): ripgrep 941 ms p50, the CLI 332 ms, the
+persistent process 120 ms with the C client and 112 ms for a caller already
+running. A query with no match takes that caller 4 ms, but rare literals take
+about 100 ms, so at this size trigrep's own work outweighs start-up. The M4
+gate data (`results/gate/20261213T150225Z-kubernetes-trigram/`) shows where:
+
+| Phase | Cost | Cause |
+| --- | --- | --- |
+| lookup | about 290 ns per decoded document id | varints decoded byte by byte in Python |
+| candidate check | about 43 us per candidate, 261 ms for 6,041 files | a `Path` built and made absolute for every `stat` |
+
+Both are fixed in `145c3da`, together with the search imports. Before
+(`640b674`) and after, interleaved in one Kaggle session per corpus, p50 over
+all samples in ms, trigram backend (`results/session_pilot/20261226T12[23]*`):
+
+| corpus | queries | one-shot CLI | prototype session, running caller | ripgrep |
+| --- | --- | --- | --- | --- |
+| CPython | 24 | 228 -> 183 | 20 -> 16 | 66 |
+| Kubernetes | 24 | 155 -> 128 | 22 -> 17 | 184 |
+| Linux | 8 | 328 -> 258 | 110 -> 69 | 810 |
+
+- The one-shot CLI is faster on every query. ripgrep still wins all 24 on
+  CPython.
+- The session gains where many ids are decoded or many files are checked, at
+  most about half (a rare Linux literal, 101 to 53 ms). Selective queries that already took a few milliseconds and
+  full scans do not change beyond noise.
+- What is left in broad and `-i` queries is mostly ripgrep verifying the
+  candidates (`child_s` in the gate stats), not trigrep.
+- In the Linux run, three consecutive C client samples of one query are 2 to 3
+  times the others. They are kept.
+- G1 at `145c3da`: 0 mismatches on CPython and Kubernetes (`results/gate/`).
+
+These are pilots, one session per corpus; the README figures stay those of M4
+until the final M5 runs.
+
+Linux sparse pilot (`results/session_pilot/20261226T130736Z-linux-sparse/`, same 8 queries, at
+`640b674`, before the faster decode). The two backends ran in different
+sessions, and the sessions differ in speed (ripgrep 903 against 941 ms), so this
+is an indication only. Prototype session, running caller, ms:
+
+| query | trigram at `640b674` | trigram at `145c3da` | sparse at `640b674` |
+| --- | --- | --- | --- |
+| rare literal (`kmem_cache_create_usercopy`) | 103 | 53 | 8 |
+| regex with a rare literal (`static int ..._probe_of\(`) | 114 | 72 | 70 |
+| all 8, p50 over all samples | 112 | 69 | 60 |
+
+On CPython and Kubernetes sparse was no faster end to end (M4). Here it may be,
+at about five times the build time and nine times the index size. The final
+Linux runs therefore include both backends, interleaved.
+
+Steps, each ending in green checks:
+
+1. Hot-path work (search imports, posting decode, candidate check), clock guard,
+   pilot results.
+2. Session server, Python client, contract and failure tests, G1 through the
+   session on CPython in CI.
+3. C client.
+4. Linux corpus: pin, manifest, workload freeze, gates.
+5. Final runs on Kaggle, three sessions per corpus; report and README.
+
+Out of scope: live edits, automatic server start, Windows sessions, concurrent
+queries, cold-cache runs (the only host that can drop its cache currently has
+an unreliable clock), and workload B.
 
 ## M4: final comparison
 

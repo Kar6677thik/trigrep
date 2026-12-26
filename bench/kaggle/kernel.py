@@ -2,11 +2,11 @@
 
 ``bench/kaggle/push.py`` fills in COMMIT and PLAN and pushes this file as a
 private kernel. The session clones the repository at COMMIT, installs the locked
-environment and the pinned ripgrep, and fetches both pinned corpora. The plan
+environment and the pinned ripgrep, and fetches the corpora the plan names. The plan
 then builds indexes (measured, with seal records kept outside the snapshot, as
 CI does: ADR-0002), gates them, and runs experiments inside trusted sessions.
-A session is a fresh boot, so each warm run gets its own. Everything is copied
-to /kaggle/working/out for download.
+A session is a fresh boot, so each warm run gets its own. The result files the
+session wrote are copied to /kaggle/working/out for download.
 """
 
 from __future__ import annotations
@@ -51,6 +51,20 @@ def can_drop_caches() -> bool:
     return True
 
 
+def copy_new_results(repo: Path) -> None:
+    """Copy the files under results/ that this session wrote, not the committed ones."""
+    listing = subprocess.run(
+        ["git", "ls-files", "-z", "--others", "results"],
+        cwd=repo,
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+    for name in filter(None, listing.split("\0")):
+        (OUT / name).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(repo / name, OUT / name)
+
+
 def main() -> int:
     """Set up, build, run the plan, collect."""
     t0 = time.time()
@@ -65,7 +79,7 @@ def main() -> int:
     sh(*uv, "sync", "--locked", "--python", "3.12", cwd=repo)
     py = str(repo / ".venv" / "bin" / "python")
     sh(py, "scripts/fetch_ripgrep.py", cwd=repo)
-    sh(py, "scripts/fetch_corpus.py", "--all", cwd=repo)
+    sh(py, "scripts/fetch_corpus.py", *sorted({step[1] for step in PLAN}), cwd=repo)
     setup = {"drop_caches": can_drop_caches(), "setup_s": time.time() - t0}
     (OUT / "setup.json").write_text(json.dumps(setup, indent=2))
 
@@ -80,7 +94,7 @@ def main() -> int:
             print("FAILED", exc, flush=True)
             ok = False
         status.append({"step": step, "ok": ok, "seconds": time.time() - r0})
-        shutil.copytree(repo / "results", OUT / "results", dirs_exist_ok=True)
+        copy_new_results(repo)
         if (repo / "kaggle-seals").exists():
             shutil.copytree(repo / "kaggle-seals", OUT / "seals", dirs_exist_ok=True)
         (OUT / "status.json").write_text(json.dumps(status, indent=2))
@@ -96,6 +110,7 @@ def step_argv(py: str, step: list[str]) -> list[str]:
     into indexes/<corpus>, its seal record written to kaggle-seals/; ``rep`` (default 1)
     numbers the session's build among the repetitions.
     ``["gate", corpus, backend]``: G1 on that index against that seal record.
+    ``["session_pilot", corpus, backend, *extra]``: ``scripts/pilot_session.py``.
     ``[experiment, corpus, run, *extra]``: ``bench/run.py``.
     """
     kind, corpus = step[0], step[1]
@@ -110,6 +125,10 @@ def step_argv(py: str, step: list[str]) -> list[str]:
         argv = [py, "scripts/gate.py", "--corpus", corpus, "--index", f"indexes/{corpus}"]
         argv += ["--backend", backend, "--expect", f"kaggle-seals/{corpus}-{backend}.json"]
         return [*argv, "--host-label", HOST]
+    if kind == "session_pilot":
+        argv = [py, "scripts/pilot_session.py", "--corpus", corpus, "--backend", step[2]]
+        argv += ["--index", f"indexes/{corpus}", "--seal-dir", "kaggle-seals"]
+        return [*argv, "--host-label", HOST, *step[3:]]
     run, extra = step[2], step[3:]
     argv = [py, "bench/run.py", "--experiment", f"experiments/{kind}.toml"]
     argv += ["--corpus", corpus, "--index", f"indexes/{corpus}", "--host-label", HOST]
