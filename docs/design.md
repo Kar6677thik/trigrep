@@ -68,15 +68,30 @@ Failure modes added in M5:
 | ripgrep hangs | the existing verify timeout; that request exits 2 |
 
 Capacity, measured on Kaggle with 3 workers (`results/build_cost/`): Linux v7.4
-has 97,261 files and 1.68 GB of text. One build each: trigram takes 11 min and 591 MiB
-at its peak for an index of 10% of the text; sparse takes 60 min and
-885 MiB for 86%. Both are inside the 2 GiB limit. The Linux timing pilot is
-still open; whether sparse joins the final Linux runs is decided from it, before
-the Linux workload is drawn.
+has 97,261 files and 1.68 GB of text. Two trigram builds took 11 and 13 min and
+peaked at 591 and 593 MiB for an index of 10% of the text; one sparse build took
+60 min and 885 MiB for 86%. All are inside the 2 GiB limit.
+
+Linux timing pilot (`results/session_pilot/`, 8 hand-picked queries, one Kaggle
+session, not a benchmark result): ripgrep 941 ms p50, the CLI 332 ms, the
+persistent process 120 ms with the C client and 112 ms for a caller already
+running. A query with no match takes that caller 4 ms, but rare literals take
+about 100 ms, so at this size trigrep's own work outweighs start-up. The M4
+gate data (`results/gate/20261213T150225Z-kubernetes-trigram/`) shows where:
+
+| Phase | Cost | Cause |
+| --- | --- | --- |
+| lookup | about 290 ns per decoded document id | varints decoded byte by byte in Python |
+| candidate check | about 43 us per candidate, 261 ms for 6,041 files | a `Path` built and made absolute for every `stat` |
+
+Both are fixed in step 1, with before and after in one session. Whether sparse
+joins the final Linux runs is decided from its own pilot, before the Linux
+workload is drawn.
 
 Steps, each ending in green checks:
 
-1. One-shot trim, clock guard, pilot results.
+1. Hot-path work (search imports, posting decode, candidate check), clock guard,
+   pilot results.
 2. Session server, Python client, contract and failure tests, G1 through the
    session on CPython in CI.
 3. C client.

@@ -24,6 +24,8 @@ sizes the work and is not a benchmark result.
 - Search imports the index writer, and with it `concurrent.futures` and
   `multiprocessing`, which it never uses.
 - Every query hashes the 5 MB ripgrep executable: 6 to 19 ms.
+- On Linux v7.4 (8 hand-picked queries) ripgrep takes 941 ms p50, the CLI 332 ms
+  and the persistent process 112 to 145 ms, depending on the client.
 - Full scans only reach parity with ripgrep. Some common literals on CPython
   stay slower than ripgrep in every form.
 
@@ -58,8 +60,9 @@ sizes the work and is not a benchmark result.
 - **Trim the one-shot CLI only.** Worth doing, but the interpreter floor and
   the remaining imports still precede every query.
 - **Rewrite the CLI in a compiled language.** It would remove start-up without
-  a server, at the price of a second planner to prove sound. Planning,
-  lookup and checks are not where the time goes.
+  a server, at the price of a second planner to prove sound. The costs left
+  after start-up (posting decode and candidate checks, `docs/design.md`) can be
+  cut in Python first.
 - **Start the server automatically on first use.** Hides the first query's
   cost and leaves processes behind. Not now.
 - **Send output back over the socket.** Portable, but copies every byte
