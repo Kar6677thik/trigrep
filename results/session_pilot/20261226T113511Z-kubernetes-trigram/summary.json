@@ -1,0 +1,227 @@
+{
+  "corpus": "kubernetes",
+  "backend": "trigram",
+  "queries": 24,
+  "floors_p50_ms": {
+    "python -I -S -c pass": 19.56,
+    "python -c pass (clean venv)": 23.44,
+    "python -c pass (dev venv)": 30.4,
+    "search imports (-I -S)": 167.55,
+    "search imports (clean venv)": 169.94,
+    "search imports (dev venv)": 171.48
+  },
+  "all_p50_ms": {
+    "cli": 234.84,
+    "cli_clean_venv": 234.41,
+    "rg": 239.96,
+    "session_c_client": 35.04,
+    "session_open_caller": 28.41,
+    "session_python_client": 63.43
+  },
+  "per_query_p50_ms": {
+    "kubernetes-S1-00": {
+      "cli": 215.9,
+      "cli_clean_venv": 213.06,
+      "rg": 229.32,
+      "session_c_client": 13.88,
+      "session_open_caller": 7.58,
+      "session_python_client": 43.43
+    },
+    "kubernetes-S1-01": {
+      "cli": 213.07,
+      "cli_clean_venv": 210.97,
+      "rg": 229.47,
+      "session_c_client": 12.08,
+      "session_open_caller": 6.43,
+      "session_python_client": 42.03
+    },
+    "kubernetes-S1-02": {
+      "cli": 215.64,
+      "cli_clean_venv": 214.22,
+      "rg": 227.29,
+      "session_c_client": 14.05,
+      "session_open_caller": 7.77,
+      "session_python_client": 43.1
+    },
+    "kubernetes-S2-00": {
+      "cli": 302.18,
+      "cli_clean_venv": 306.28,
+      "rg": 240.04,
+      "session_c_client": 105.06,
+      "session_open_caller": 100.43,
+      "session_python_client": 133.34
+    },
+    "kubernetes-S2-01": {
+      "cli": 472.47,
+      "cli_clean_venv": 462.45,
+      "rg": 252.28,
+      "session_c_client": 258.99,
+      "session_open_caller": 251.6,
+      "session_python_client": 286.65
+    },
+    "kubernetes-S2-02": {
+      "cli": 451.88,
+      "cli_clean_venv": 449.34,
+      "rg": 250.12,
+      "session_c_client": 251.24,
+      "session_open_caller": 244.36,
+      "session_python_client": 285.09
+    },
+    "kubernetes-S3-00": {
+      "cli": 215.64,
+      "cli_clean_venv": 210.98,
+      "rg": 231.12,
+      "session_c_client": 16.25,
+      "session_open_caller": 10.45,
+      "session_python_client": 45.09
+    },
+    "kubernetes-S3-01": {
+      "cli": 211.78,
+      "cli_clean_venv": 210.35,
+      "rg": 231.63,
+      "session_c_client": 12.74,
+      "session_open_caller": 6.73,
+      "session_python_client": 42.46
+    },
+    "kubernetes-S3-02": {
+      "cli": 436.65,
+      "cli_clean_venv": 440.3,
+      "rg": 244.97,
+      "session_c_client": 238.43,
+      "session_open_caller": 230.32,
+      "session_python_client": 266.13
+    },
+    "kubernetes-S4-00": {
+      "cli": 208.74,
+      "cli_clean_venv": 208.16,
+      "rg": 230.32,
+      "session_c_client": 9.43,
+      "session_open_caller": 3.46,
+      "session_python_client": 39.28
+    },
+    "kubernetes-S4-01": {
+      "cli": 209.51,
+      "cli_clean_venv": 209.47,
+      "rg": 231.2,
+      "session_c_client": 9.66,
+      "session_open_caller": 3.06,
+      "session_python_client": 38.62
+    },
+    "kubernetes-S4-02": {
+      "cli": 210.08,
+      "cli_clean_venv": 204.86,
+      "rg": 230.88,
+      "session_c_client": 8.89,
+      "session_open_caller": 2.79,
+      "session_python_client": 38.35
+    },
+    "kubernetes-S5-00": {
+      "cli": 241.7,
+      "cli_clean_venv": 236.76,
+      "rg": 242.61,
+      "session_c_client": 40.55,
+      "session_open_caller": 34.24,
+      "session_python_client": 70.34
+    },
+    "kubernetes-S5-01": {
+      "cli": 246.33,
+      "cli_clean_venv": 244.72,
+      "rg": 241.24,
+      "session_c_client": 45.5,
+      "session_open_caller": 38.62,
+      "session_python_client": 75.29
+    },
+    "kubernetes-S5-02": {
+      "cli": 228.71,
+      "cli_clean_venv": 224.89,
+      "rg": 249.98,
+      "session_c_client": 26.66,
+      "session_open_caller": 20.5,
+      "session_python_client": 55.99
+    },
+    "kubernetes-S6-00": {
+      "cli": 234.76,
+      "cli_clean_venv": 234.32,
+      "rg": 233.98,
+      "session_c_client": 35.15,
+      "session_open_caller": 29.77,
+      "session_python_client": 63.89
+    },
+    "kubernetes-S6-01": {
+      "cli": 464.34,
+      "cli_clean_venv": 460.25,
+      "rg": 260.62,
+      "session_c_client": 262.2,
+      "session_open_caller": 257.66,
+      "session_python_client": 292.6
+    },
+    "kubernetes-S6-02": {
+      "cli": 234.03,
+      "cli_clean_venv": 232.62,
+      "rg": 255.02,
+      "session_c_client": 35.03,
+      "session_open_caller": 28.31,
+      "session_python_client": 62.93
+    },
+    "kubernetes-S7-00": {
+      "cli": 220.68,
+      "cli_clean_venv": 221.64,
+      "rg": 240.58,
+      "session_c_client": 21.1,
+      "session_open_caller": 14.75,
+      "session_python_client": 50.86
+    },
+    "kubernetes-S7-01": {
+      "cli": 235.8,
+      "cli_clean_venv": 239.63,
+      "rg": 239.88,
+      "session_c_client": 38.82,
+      "session_open_caller": 31.69,
+      "session_python_client": 66.45
+    },
+    "kubernetes-S7-02": {
+      "cli": 214.48,
+      "cli_clean_venv": 212.25,
+      "rg": 240.78,
+      "session_c_client": 14.87,
+      "session_open_caller": 8.79,
+      "session_python_client": 44.62
+    },
+    "kubernetes-S8-00": {
+      "cli": 471.97,
+      "cli_clean_venv": 469.36,
+      "rg": 268.53,
+      "session_c_client": 269.62,
+      "session_open_caller": 264.26,
+      "session_python_client": 298.34
+    },
+    "kubernetes-S8-01": {
+      "cli": 611.92,
+      "cli_clean_venv": 612.64,
+      "rg": 411.7,
+      "session_c_client": 410.77,
+      "session_open_caller": 407.53,
+      "session_python_client": 442.78
+    },
+    "kubernetes-S8-02": {
+      "cli": 430.63,
+      "cli_clean_venv": 431.15,
+      "rg": 227.13,
+      "session_c_client": 229.47,
+      "session_open_caller": 224.43,
+      "session_python_client": 259.45
+    }
+  },
+  "trusted_verify_before": {
+    "trigram": {
+      "seconds": 10.713925356000004,
+      "files": 27022
+    }
+  },
+  "trusted_verify_after": {
+    "trigram": {
+      "seconds": 10.607057548999933,
+      "files": 27022
+    }
+  }
+}

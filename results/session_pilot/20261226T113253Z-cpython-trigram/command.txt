@@ -1,0 +1,1 @@
+python scripts/pilot_session.py --corpus cpython --backend trigram --index indexes/cpython --seal-dir kaggle-seals --host-label kaggle-cpu

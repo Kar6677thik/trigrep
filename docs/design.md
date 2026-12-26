@@ -4,8 +4,88 @@ The full specification is `docs/SPEC.md` (revision 3). This document is the
 working design for the current milestone, as `AGENTS.md` §4 requires, and
 points into the spec instead of repeating it.
 
-Current milestone: **M4, final comparison** (`docs/roadmap.md`). The M1 to M3
-designs below still hold; each section adds what its milestone changes.
+Current milestone: **M5, persistent session and a larger corpus**
+(`docs/roadmap.md`), **proposed and not yet approved**. The M1 to M4 designs
+below still hold; each section adds what its milestone changes.
+
+## M5: persistent session and a larger corpus (proposed)
+
+Claim under test: once start-up is paid only once, the index beats ripgrep on
+selective queries at every corpus size, and the gap grows with the corpus.
+Decision record: `docs/adr/0007-persistent-session.md`.
+
+Functional:
+
+- `trigrep serve`, `trigrep search --socket`, the `trigrep.client` module and
+  the optional C client, as in ADR-0007.
+- Shorter one-shot path: the composition root is split so that search imports
+  no build code. Each change is a `perf/` commit with before and after numbers.
+- Third corpus: Linux v7.4 at a pinned commit, with its own workload A drawn by
+  the existing generator and frozen before anything is timed.
+- `bench/run.py` gains the session systems and refuses to start or finish a
+  run on a coarse clock.
+
+Non-functional, with numbers:
+
+| Requirement | Target |
+| --- | --- |
+| Correctness | G1 through the session, both modes, all three corpora: 0 mismatches |
+| Selective queries (S1, S3, S4), C client, warm | median ratio to ripgrep below 1 on every corpus |
+| Full scans (S8), C client, warm | median within 10% of ripgrep |
+| Server memory | reported per corpus; no growth over 10,000 queries |
+| Build memory on Linux | at most 2 GiB, as for the other corpora |
+
+A missed latency target is reported as a finding; it does not block the merge.
+A missed correctness or memory target does.
+
+Data flow:
+
+```mermaid
+sequenceDiagram
+  participant C as client
+  participant S as trigrep serve
+  participant R as ripgrep
+  C->>S: arguments + stdout/stderr descriptors
+  S->>S: check ripgrep and index files are unchanged
+  S->>S: plan, look up, check candidates
+  S->>R: candidate paths, or a full scan
+  R-->>C: matches, written directly
+  R->>S: exit
+  S->>C: exit code
+```
+
+Failure modes added in M5:
+
+| Failure | Behaviour |
+| --- | --- |
+| No server at the socket, or it dies mid-query | client exits 2 with a message; no fallback |
+| Client disconnects or is interrupted | the ripgrep child is killed; the server takes the next request |
+| Client connects and sends nothing | dropped after a read timeout |
+| Many clients at once | bounded listen queue, served one at a time; no throughput claim |
+| Index rebuilt, or ripgrep replaced, under a running server | the server exits 2; restart it |
+| Request malformed or above 64 KiB | that request exits 2; the server continues |
+| Socket path already in use | refused if a server answers; a dead socket is replaced |
+| ripgrep hangs | the existing verify timeout; that request exits 2 |
+
+Capacity, measured on Kaggle with 3 workers (`results/build_cost/`): Linux v7.4
+has 97,261 files and 1.68 GB of text. One build each: trigram takes 11 min and 591 MiB
+at its peak for an index of 10% of the text; sparse takes 60 min and
+885 MiB for 86%. Both are inside the 2 GiB limit. The Linux timing pilot is
+still open; whether sparse joins the final Linux runs is decided from it, before
+the Linux workload is drawn.
+
+Steps, each ending in green checks:
+
+1. One-shot trim, clock guard, pilot results.
+2. Session server, Python client, contract and failure tests, G1 through the
+   session on CPython in CI.
+3. C client.
+4. Linux corpus: pin, manifest, workload freeze, gates.
+5. Final runs on Kaggle, three sessions per corpus; report and README.
+
+Out of scope: live edits, automatic server start, Windows sessions, concurrent
+queries, cold-cache runs (the only host that can drop its cache currently has
+an unreliable clock), and workload B.
 
 ## M4: final comparison
 
